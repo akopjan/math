@@ -1,0 +1,33 @@
+name: Lean CI
+on:
+  push:
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          use-github-cache: true
+          use-mathlib-cache: true
+      - name: Build project
+        run: lake build
+      - name: Run target audit
+        run: lake env lean Audit/TargetAudit.lean
+      - name: Run definition audit
+        run: lake env lean Audit/DefinitionAudit.lean
+      - name: Run odd-degree axiom check
+        run: |
+          lake env lean test/OddDegreeAxiomCheck.lean > odd_axioms.log
+          cat odd_axioms.log
+          ! grep -q "sorryAx" odd_axioms.log
+      - name: Run ham-sandwich axiom check
+        run: |
+          lake env lean test/HamSandwichAxiomCheck.lean > hs_axioms.log
+          cat hs_axioms.log
+          ! grep -q "sorryAx" hs_axioms.log
+      - name: Run placeholder scan
+        run: python3 scripts/check_no_active_placeholders.py
+      - name: Run final-cone placeholder scan
+        run: python3 scripts/check_final_cone_no_placeholders.py

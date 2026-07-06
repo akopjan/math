@@ -1,0 +1,22 @@
+# OS-specific files
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# Version control
+.git/
+
+# Lean build artifacts & packages
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.c
+*.o
+
+# Audit and build logs
+audit_build.log
+audit_target.log
+audit_definitions.log
+audit_grep.log
