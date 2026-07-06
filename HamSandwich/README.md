@@ -1,5 +1,8 @@
 # HamSandwich — A Formalization of Sphere Odd Degree, Borsuk-Ulam, and the Ham-Sandwich Theorem in Lean 4
 
+This project was developed with assistance from Aristotle by Harmonic and ChatGPT. Aristotle was used for Lean formalization work, proof engineering, and repository iteration; ChatGPT was used to prepare prompts, review audit strategy, and assist with publication checks.
+
+All final claims are intended to be independently checkable by Lean: the repository includes audit files, axiom checks, placeholder scans, and CI configuration.
 This repository contains a Lean 4 / Mathlib formalization of several theorems and constructions in topology and algebraic topology, including:
 1. **Odd-Degree Theorem for Spheres**: For `n ≥ 1`, every odd continuous self-map `f : S^n → S^n` has odd topological degree.
 2. **Borsuk-Ulam Theorem**: For any continuous function `f : S^n → ℝ^n`, there exists an antipodal pair `x, -x ∈ S^n` such that `f(x) = f(-x)`.
@@ -7,16 +10,6 @@ This repository contains a Lean 4 / Mathlib formalization of several theorems an
 4. **Discrete Point-Set Ham-Sandwich Theorem**: Given `n` finite point sets in `ℝ^n`, there exists a hyperplane that bisects all of them simultaneously.
 
 The active Lean library is `HamSandwich`. The root import `HamSandwich.lean` exposes the main modules.
-
----
-
-## ⚠️ Important Note: Hyperplane-Null Assumption
-
-The measure-theoretic Ham-Sandwich theorem in this repository assumes that every relevant affine hyperplane has measure zero for each input measure. Specifically:
-```lean
-hnull : ∀ j w c, w ≠ 0 → μ j {x | ⟪w, x⟫ = c} = 0
-```
-This is the **hyperplane-null hypothesis** used to obtain the continuity of bisections needed for the topological proof. This is not advertised as the most general measure-theoretic Ham-Sandwich theorem for arbitrary Borel measures with atoms on the cutting hyperplane (which would require an additional approximation or weak-convergence layer). 
 
 ---
 
