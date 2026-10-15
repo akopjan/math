@@ -34,7 +34,7 @@ theorem connectedSpace_sph (hn : 1 ≤ n) : ConnectedSpace (Sph n) := by
   have hrank : 1 < Module.rank ℝ (E n) := by
     rw [rank_eq_card_basis (EuclideanSpace.basisFun (Fin (n + 1)) ℝ).toBasis]
     simp
-    exact_mod_cast Nat.lt_succ_of_le hn
+    exact hn
   exact isConnected_iff_connectedSpace.1 (isConnected_sphere hrank 0 zero_le_one)
 
 theorem geoDist_self (x : Sph n) : geoDist x x = 0 :=
@@ -168,7 +168,7 @@ theorem exists_median (f : Sph n → ℝ) (hf : Continuous f) :
       eq_empty_of_forall_notMem fun x hx => absurd (lt_of_le_of_lt hx ht) (not_lt.2 (hm.2 (mem_univ x)))
     have h2 : sphereMeasure n univ / 2 ≤ σ {x | f x ≤ t} := htS
     rw [this, measure_empty] at h2
-    exact (ENNReal.half_pos hσ0).ne' (le_antisymm h2 (zero_le _))
+    exact (ENNReal.half_pos hσ0).ne' (le_antisymm h2 zero_le)
   have hbdd : BddBelow S := ⟨f m, fun t ht => le_of_not_gt fun h => hlow t h ht⟩
   set z := sInf S
   refine ⟨z, ?_, ?_⟩

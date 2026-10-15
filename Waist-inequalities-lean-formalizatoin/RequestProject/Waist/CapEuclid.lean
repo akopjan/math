@@ -70,9 +70,9 @@ theorem window_identity_1d {S : Set ℝ} (hS : MeasurableSet S) {h : ℝ} (hh : 
   have h2 := htr h
   simp only [← sub_eq_add_neg] at h1
   rw [h1, h2]
-  rw [measure_congr ((ae_eq_refl S).inter (Ioo_ae_eq_Ioc (a := c₂ - h) (b := c₂ + h))),
-    measure_congr ((ae_eq_refl S).inter (Ioo_ae_eq_Icc (a := c₁ - h) (b := c₁ + h))),
-    measure_congr ((ae_eq_refl S).inter (Ioc_ae_eq_Icc (a := c₁ + h) (b := c₂ + h))).symm,
+  rw [measure_congr (Filter.EventuallyEqSet.inter (ae_eq_refl S) (Ioo_ae_eq_Ioc (a := c₂ - h) (b := c₂ + h))),
+    measure_congr (Filter.EventuallyEqSet.inter (ae_eq_refl S) (Ioo_ae_eq_Icc (a := c₁ - h) (b := c₁ + h))),
+    measure_congr (Filter.EventuallyEqSet.inter (ae_eq_refl S) (Ioc_ae_eq_Icc (a := c₁ + h) (b := c₂ + h))).symm,
     add_comm, volume_inter_Icc_add_Ioc hS (by linarith) (by linarith),
     volume_inter_Icc_add_Ioc hS (by linarith) (by linarith)]
 
@@ -224,11 +224,13 @@ theorem volume_level_null (hq : 0 < q) {R α κ : ℝ} {L : EuclideanSpace ℝ (
     have hev : ∀ᶠ t : ℝ in 𝓝 0, p + t • v ∈ interior {p | g p ≤ c} ∧
         p - t • v ∈ interior {p | g p ≤ c} := by
       have h1 : Tendsto (fun t : ℝ => p + t • v) (𝓝 0) (𝓝 p) := by
-        simpa using ((continuous_const.add (continuous_id.smul continuous_const)).tendsto
-          (0 : ℝ) : Tendsto (fun t : ℝ => p + t • v) _ _)
+        have : Tendsto (fun t : ℝ => p + t • v) (𝓝 0) (𝓝 (p + (0 : ℝ) • v)) :=
+          tendsto_const_nhds.add (tendsto_id.smul tendsto_const_nhds)
+        simpa using this
       have h2 : Tendsto (fun t : ℝ => p - t • v) (𝓝 0) (𝓝 p) := by
-        simpa using ((continuous_const.sub (continuous_id.smul continuous_const)).tendsto
-          (0 : ℝ) : Tendsto (fun t : ℝ => p - t • v) _ _)
+        have : Tendsto (fun t : ℝ => p - t • v) (𝓝 0) (𝓝 (p - (0 : ℝ) • v)) :=
+          tendsto_const_nhds.sub (tendsto_id.smul tendsto_const_nhds)
+        simpa using this
       exact (h1.eventually (isOpen_interior.mem_nhds hint)).and
         (h2.eventually (isOpen_interior.mem_nhds hint))
     obtain ⟨t, ⟨h1, h2⟩, ht⟩ := ((hev.filter_mono nhdsWithin_le_nhds).and
@@ -338,6 +340,7 @@ theorem measurePreserving_splitHead :
       ((volume : Measure ℝ).prod (volume : Measure (EuclideanSpace ℝ (Fin q)))) :=
     (MeasurePreserving.id _).prod (PiLp.volume_preserving_toLp _)
   convert h2.comp h1 using 1
+  ext v <;> rfl
 
 theorem splitHead_add (v w : Fin (q + 1) → ℝ) : splitHead (v + w) = splitHead v + splitHead w := rfl
 theorem splitHead_smul (a : ℝ) (v : Fin (q + 1) → ℝ) : splitHead (a • v) = a • splitHead v := rfl
@@ -533,7 +536,7 @@ theorem frontVol_le_backVol_of_le (hq : 0 < q) {ι : Type*} {A : Finset ι} {a :
       ext p
       simp only [frontSec, mem_setOf_eq, mem_empty_iff_false, iff_false, not_and]
       intro hp; exact absurd (hp.trans_le hR) (not_lt.2 (norm_nonneg p))
-    rw [this, measure_empty]; exact zero_le _
+    rw [this, measure_empty]; exact zero_le
   rcases hτ.eq_or_lt with hτ0 | hτ0
   · subst hτ0; simpa using h
   have hKo : IsOpen K := isOpen_polyK A a L κ

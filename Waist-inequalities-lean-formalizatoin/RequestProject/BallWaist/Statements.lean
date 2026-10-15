@@ -46,7 +46,7 @@ theorem waist_spherical_ball {n k : ℕ} (hk : 0 < k) (hkn : k ≤ n) (c : Waist
         simp only [capOpen, mem_setOf_eq, mem_empty_iff_false, iff_false, not_lt]
         exact hR0.trans (Waist.geoDist_nonneg _ _)
       rw [this, measure_empty]
-      exact zero_le _
+      exact zero_le
     · exact waist_spherical_ball_main hk hlt c hR0 hR f hf
   · exact waist_spherical_ball_top c R f
 
@@ -68,7 +68,7 @@ theorem waist_hyperbolic_ball {n k : ℕ} (hk : 0 < k) (hkn : k ≤ n) (R : ℝ)
         simp only [hypBall, mem_setOf_eq, mem_empty_iff_false, iff_false, not_and, not_lt]
         exact fun hx => hR0.trans (HypMap.hypDist_nonneg hx (by simp))
       rw [this, measure_empty]
-      exact zero_le _
+      exact zero_le
     · exact waist_hyperbolic_ball_main hk hlt hR0 f hf
   · exact waist_hyperbolic_ball_top R f
 

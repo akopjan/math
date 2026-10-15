@@ -121,7 +121,7 @@ theorem continuous_embTail (k : ℕ) : Continuous (embTail k) := by
   refine (PiLp.continuous_toLp 2 _).comp (continuous_pi fun i => ?_)
   refine Fin.cases ?_ (fun j => ?_) i
   · simpa using continuous_const
-  · simpa using (continuous_apply j).comp (PiLp.continuous_ofLp 2 _)
+  · simpa using PiLp.continuous_apply 2 (fun _ => ℝ) j
 
 theorem embTail_smul {k : ℕ} (a : ℝ) (y : EuclideanSpace ℝ (Fin k)) :
     embTail k (a • y) = a • embTail k y := by
@@ -453,7 +453,7 @@ theorem dir_estimate {k : ℕ} (hk : 0 < k) {m : ℝ} (hm : 0 < m) {C : Set (E k
     · rw [← h0, mul_zero]; exact hnum
     · exact (le_div_iff₀ h0).1 h1
   · rw [ENNReal.ofReal_of_nonpos (not_le.1 hR0).le, zero_mul]
-    exact zero_le _
+    exact zero_le
 
 /-- **The `k`-dimensional local estimate** (model case `c = eHead k`). -/
 theorem local_estimate_cone_head {k : ℕ} (hk : 0 < k) {m : ℝ} (hm : 0 < m) {C : Set (E k)}

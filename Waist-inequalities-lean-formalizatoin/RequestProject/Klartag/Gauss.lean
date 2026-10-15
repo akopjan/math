@@ -111,7 +111,7 @@ theorem map_ofLp_gaussMeasure (n : ℕ) :
     · rw [Real.norm_eq_abs, Real.norm_eq_abs, abs_of_nonneg (Finset.prod_nonneg fun i _ =>
         indicator_nonneg (fun x _ => gaussianPDFReal_nonneg 0 1 x) _),
         abs_of_nonneg (Finset.prod_nonneg fun i _ => gaussianPDFReal_nonneg 0 1 _)]
-      exact Finset.prod_le_prod (fun i _ => indicator_nonneg (fun x _ =>
+      exact Finset.prod_le_prod₀ (fun i _ => indicator_nonneg (fun x _ =>
         gaussianPDFReal_nonneg 0 1 x) _) fun i _ =>
         indicator_le_self' (fun x _ => gaussianPDFReal_nonneg 0 1 x) _
   have hind : ∀ y : Fin n → ℝ, (Set.univ.pi s).indicator (fun y => ∏ i, gaussianPDFReal 0 1 (y i)) y

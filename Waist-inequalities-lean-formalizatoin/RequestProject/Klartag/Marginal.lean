@@ -104,6 +104,7 @@ theorem exists_coords {ℓ n : ℕ} (hℓn : ℓ ≤ n) (e : EE ℓ →ᵃⁱ[�
     have h4 := B.repr.symm.measurePreserving
     have h5 := measurePreserving_add_left (volume : Measure (EE n)) a
     convert h5.comp (h4.comp (h3.comp (h2.comp h1))) using 1
+    ext p <;> rfl
   · have hin : Continuous fun p : EE ℓ × (Fin m → ℝ) => Sum.elim (WithLp.ofLp p.1) p.2 := by
       refine continuous_pi fun k => ?_
       rcases k with i | j

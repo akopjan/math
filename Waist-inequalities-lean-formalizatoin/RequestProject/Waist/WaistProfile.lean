@@ -253,7 +253,6 @@ theorem lintegral_double_polar {p q : ℕ} (hp : 0 < p) (hq : 0 < q)
   refine lintegral_congr fun w => ?_
   have hX : ∀ a : ℝ, Measurable fun z : EuclideanSpace ℝ (Fin q) =>
       G (a • (w : EuclideanSpace ℝ (Fin p)), z) := fun a => hG.comp (by fun_prop)
-  dsimp only
   have h1 : ∀ a : ℝ,
       (∫⁻ z, G (a • (w : EuclideanSpace ℝ (Fin p)), z)) * ENNReal.ofReal (a ^ (p - 1)) =
       ∫⁻ u : sphere (0 : EuclideanSpace ℝ (Fin q)) 1, (∫⁻ b in Ioi (0 : ℝ),

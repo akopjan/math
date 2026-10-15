@@ -230,7 +230,8 @@ theorem hasDerivAt_rho (hR : 0 < R) (hRπ : R ≤ π) {t : ℝ} (ht : t ∈ Ioo 
     (hasDerivAt_Gs k t).const_mul _
   have := hGinv.comp t hin
   convert this using 1
-  field_simp
+  · rfl
+  · field_simp
 
 /-! ### Bounds on `G` near `0` -/
 

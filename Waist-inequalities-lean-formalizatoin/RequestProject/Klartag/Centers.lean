@@ -55,7 +55,7 @@ theorem core_center {ℓ : ℕ} (hℓn : ℓ ≤ n) {φ : EE n → ℝ} (hφm : 
   rcases eq_or_ne Z 0 with hZ0 | hZ0
   · refine ⟨0, fun r _ => ?_⟩
     rw [nonpos_iff_eq_zero.1 (hinf.trans hZ0.le), mul_zero]
-    exact zero_le _
+    exact zero_le
   obtain ⟨s₀, hs₀⟩ := hpeak e ψ hψ0 hψl hψu hψb (pos_iff_ne_zero.2 hZ0)
     (hsup.trans_lt hfin)
   refine ⟨e s₀, fun r hr => ?_⟩
@@ -81,7 +81,7 @@ theorem core_center {ℓ : ℕ} (hℓn : ℓ ≤ n) {φ : EE n → ℝ} (hφm : 
               _ = r + δ := add_comm _ _
           rw [indicator_of_mem hs, indicator_of_mem hxB]
           exact le_supB (hclose x hx)
-        · rw [indicator_of_notMem hs]; exact zero_le _
+        · rw [indicator_of_notMem hs]; exact zero_le
     _ = ∫⁻ x in Q ∩ closedBall (e s₀) (r + δ), supB φ δ x := by
         rw [lintegral_indicator measurableSet_closedBall,
           Measure.restrict_restrict measurableSet_closedBall, inter_comm]

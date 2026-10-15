@@ -226,7 +226,8 @@ theorem hasDerivAt_rhoH (hR : 0 < R) {t : ℝ} (ht : t ∈ Ioo 0 π) :
     (hasDerivAt_Gs k t).const_mul _
   have := hGinv.comp t hin
   convert this using 1
-  field_simp
+  · rfl
+  · field_simp
 
 /-! ### Bounds on `Gₕ` -/
 
@@ -236,7 +237,8 @@ theorem sinh_le_mul_cosh {u : ℝ} (hu : 0 ≤ u) : Real.sinh u ≤ u * Real.cos
     intro x
     have := ((hasDerivAt_id x).mul (Real.hasDerivAt_cosh x)).sub (Real.hasDerivAt_sinh x)
     convert this using 1
-    simp
+    · rfl
+    · dsimp; ring
   have hmono : MonotoneOn ψ (Ici 0) := by
     refine monotoneOn_of_deriv_nonneg (convex_Ici 0)
       (fun x _ => (hd x).continuousAt.continuousWithinAt)
@@ -283,16 +285,22 @@ theorem tendsto_rhoH_nhdsGT (hR : 0 < R) :
 theorem tendsto_rhoH_div_pow (hk : 0 < k) (hR : 0 < R) :
     Tendsto (fun t => (rhoH k R t / t) ^ k) (𝓝[>] 0) (𝓝 (aH k R)) := by
   have hs1 : Tendsto (fun t => Real.sinc t ^ (k - 1)) (𝓝[>] 0) (𝓝 1) := by
-    have := ((Real.continuous_sinc.pow (k - 1)).tendsto 0).mono_left
-      (nhdsWithin_le_nhds (s := Ioi (0:ℝ)))
-    simpa using this
+    have this := (Real.continuous_sinc.pow (k - 1)).continuousAt (x := 0)
+    dsimp only [ContinuousAt, Pi.pow_apply] at this
+    rw [Real.sinc_zero, one_pow] at this
+    exact this.mono_left nhdsWithin_le_nhds
   have hc1 : Tendsto (fun t => Real.cosh (rhoH k R t) ^ (k - 1)) (𝓝[>] 0) (𝓝 1) := by
-    have := ((Real.continuous_cosh.pow (k - 1)).tendsto 0).comp
-      ((tendsto_rhoH_nhdsGT (k := k) hR).mono_right nhdsWithin_le_nhds)
-    simpa using this
+    have hc : Tendsto (fun t => Real.cosh t ^ (k - 1)) (𝓝 0) (𝓝 1) := by
+      have this := (Real.continuous_cosh.pow (k - 1)).continuousAt (x := 0)
+      dsimp only [ContinuousAt, Pi.pow_apply] at this
+      rw [Real.cosh_zero, one_pow] at this
+      exact this
+    exact hc.comp ((tendsto_rhoH_nhdsGT (k := k) hR).mono_right nhdsWithin_le_nhds)
   have hlow : Tendsto (fun t => aH k R * Real.sinc t ^ (k - 1) / Real.cosh (rhoH k R t) ^ (k - 1))
       (𝓝[>] 0) (𝓝 (aH k R)) := by
-    simpa using (hs1.const_mul (aH k R)).div hc1 one_ne_zero
+    have := (hs1.const_mul (aH k R)).div hc1 one_ne_zero
+    rw [mul_one, div_one] at this
+    exact this
   refine tendsto_of_tendsto_of_tendsto_of_le_of_le' hlow tendsto_const_nhds ?_ ?_
   · filter_upwards [Ioo_mem_nhdsGT pi_pos] with t ht
     obtain ⟨h1, h2⟩ := rhoH_spec (k := k) hR ⟨ht.1.le, ht.2.le⟩
@@ -419,8 +427,8 @@ theorem Gh_le_sinh_pow (hk : 0 < k) {r : ℝ} (hr : 0 ≤ r) : k * Gh k r ≤ Re
   set ψ : ℝ → ℝ := fun r => Real.sinh r ^ k - k * Gh k r with hψ
   have hd : ∀ x, HasDerivAt ψ (k * Real.sinh x ^ (k - 1) * (Real.cosh x - 1)) x := by
     intro x
-    have h1 : HasDerivAt (fun r => Real.sinh r ^ k) (k * Real.sinh x ^ (k - 1) * Real.cosh x) x := by
-      simpa using (Real.hasDerivAt_sinh x).pow k
+    have h1 : HasDerivAt (Real.sinh ^ k) (k * Real.sinh x ^ (k - 1) * Real.cosh x) x :=
+      (Real.hasDerivAt_sinh x).pow k
     have h2 := (hasDerivAt_Gh k x).const_mul (k : ℝ)
     convert h1.sub h2 using 1
     ring
@@ -442,8 +450,8 @@ theorem sin_pow_le_Gs (hk : 0 < k) {r : ℝ} (hr : r ∈ Icc 0 π) : Real.sin r 
   set ψ : ℝ → ℝ := fun r => k * Gs k r - Real.sin r ^ k with hψ
   have hd : ∀ x, HasDerivAt ψ (k * Real.sin x ^ (k - 1) * (1 - Real.cos x)) x := by
     intro x
-    have h1 : HasDerivAt (fun r => Real.sin r ^ k) (k * Real.sin x ^ (k - 1) * Real.cos x) x := by
-      simpa using (Real.hasDerivAt_sin x).pow k
+    have h1 : HasDerivAt (Real.sin ^ k) (k * Real.sin x ^ (k - 1) * Real.cos x) x :=
+      (Real.hasDerivAt_sin x).pow k
     have h2 := (hasDerivAt_Gs k x).const_mul (k : ℝ)
     convert h2.sub h1 using 1
     ring

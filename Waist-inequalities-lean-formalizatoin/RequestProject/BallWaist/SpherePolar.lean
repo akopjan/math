@@ -41,18 +41,18 @@ theorem proj_smul {n : ℕ} (x : E n) {s : ℝ} (hs : 0 < s) : proj (s • x) = 
 
 theorem measurable_proj {n : ℕ} : Measurable (proj (n := n)) := by
   refine measurable_of_continuousOn_compl_singleton 0 ?_
-  refine continuousOn_iff_continuous_restrict.2 ?_
-  have : ({0}ᶜ : Set (E n)).restrict proj = fun x : ({0}ᶜ : Set (E n)) =>
+  refine continuousOn_iff_continuous_domRestrict.2 ?_
+  have : ({0}ᶜ : Set (E n)).domRestrict proj = fun x : ({0}ᶜ : Set (E n)) =>
       (⟨‖(x : E n)‖⁻¹ • (x : E n), by
-        have : (x : E n) ≠ 0 := x.2
+        have : (x : E n) ≠ 0 := Set.mem_compl_singleton_iff.1 x.2
         simp [norm_smul, this]⟩ : Sph n) := by
     funext x
-    have : (x : E n) ≠ 0 := x.2
-    simp [proj, this]
+    have : (x : E n) ≠ 0 := Set.mem_compl_singleton_iff.1 x.2
+    simp [Set.domRestrict_apply, proj, this]
   rw [this]
-  refine Continuous.subtype_mk ?_ _
-  refine Continuous.smul ?_ continuous_subtype_val
-  exact (continuous_subtype_val.norm).inv₀ fun x => norm_ne_zero_iff.2 x.2
+  have h_norm : Continuous (fun x : ({0}ᶜ : Set (E n)) => ‖(x : E n)‖⁻¹) :=
+    (continuous_subtype_val.norm).inv₀ fun x => norm_ne_zero_iff.2 (Set.mem_compl_singleton_iff.1 x.2)
+  exact (h_norm.smul continuous_subtype_val).subtype_mk _
 
 theorem natCast_mul_lintegral_pow (n : ℕ) :
     (n + 1 : ℝ≥0∞) * ∫⁻ s in Ioo (0 : ℝ) 1, ENNReal.ofReal (s ^ n) = 1 := by
@@ -93,6 +93,8 @@ theorem lintegral_sphere_polar {n : ℕ} (hn : 0 < n) (F : Sph n → ℝ≥0∞)
   have h1 := lintegral_euclid_polar (Nat.succ_pos n) h hh
   have h2 := lintegral_polar_head hn h hh
   rw [h1] at h2
+  have h_meas : Measurable (fun s : ℝ => phiW n s * ENNReal.ofReal (s ^ n)) :=
+    (measurable_phiW n).mul (ENNReal.measurable_ofReal.comp (continuous_pow n).measurable)
   have e1 : ∫⁻ v : sphere (0 : EuclideanSpace ℝ (Fin (n + 1))) 1,
       (∫⁻ ρ in Ioi (0 : ℝ), h (ρ • (v : EuclideanSpace ℝ (Fin (n + 1)))) *
         ENNReal.ofReal (ρ ^ (n + 1 - 1)))
@@ -103,7 +105,7 @@ theorem lintegral_sphere_polar {n : ℕ} (hn : 0 < n) (F : Sph n → ℝ≥0∞)
     rw [Nat.add_sub_cancel]
     rw [setLIntegral_congr_fun measurableSet_Ioi (g := fun ρ => F v * (phiW n ρ *
       ENNReal.ofReal (ρ ^ n))) fun ρ hρ => ?_]
-    · rw [lintegral_const_mul _ ((measurable_phiW n).mul (by fun_prop)), lintegral_phiW, mul_one]
+    · rw [lintegral_const_mul _ h_meas, lintegral_phiW, mul_one]
     · have hρ' : (0 : ℝ) < ρ := hρ
       simp only [hh_def, proj_smul _ hρ', proj_of_norm_eq_one hv, norm_smul, Real.norm_eq_abs,
         abs_of_pos hρ', hv, mul_one]
@@ -117,7 +119,7 @@ theorem lintegral_sphere_polar {n : ℕ} (hn : 0 < n) (F : Sph n → ℝ≥0∞)
       ENNReal.ofReal (s ^ n)) * ∫⁻ t in Ioo 0 Real.pi,
         F (proj (polarPt (v : EuclideanSpace ℝ (Fin n)) t)) *
           ENNReal.ofReal (Real.sin t ^ (n - 1))) fun s hs => ?_]
-  · rw [lintegral_mul_const _ ((measurable_phiW n).mul (by fun_prop)), lintegral_phiW, one_mul]
+  · rw [lintegral_mul_const _ h_meas, lintegral_phiW, one_mul]
   · have hs' : (0 : ℝ) < s := hs
     have hne : phiW n s * ENNReal.ofReal (s ^ n) ≠ ⊤ := by
       refine ENNReal.mul_ne_top ?_ ENNReal.ofReal_ne_top

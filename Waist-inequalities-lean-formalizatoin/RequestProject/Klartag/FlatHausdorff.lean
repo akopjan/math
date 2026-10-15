@@ -95,7 +95,7 @@ theorem centerMeasure_closedBall_le {φ : EE n → ℝ} {I : ℝ → ℝ} {δ ε
           refine closedBall_subset_closedBall' ?_
           rw [mem_closedBall] at hcw
           linarith
-        · rw [indicator_of_notMem hcw, mul_zero, mul_zero]; exact zero_le _
+        · rw [indicator_of_notMem hcw, mul_zero, mul_zero]; exact zero_le
     _ = ∫⁻ y in ⋃ w ∈ H, T w ∩ closedBall x (2 * r), supB φ δ y :=
         (lintegral_biUnion_finset (hTd.mono fun w => inter_subset_left)
           (fun w hw => (hTm w hw).inter measurableSet_closedBall) _).symm
@@ -159,7 +159,7 @@ theorem flat_centers {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < n) {K : Set (
     by_contra hc
     have h1 := hcen w hw r hr
     have h2 : ∫⁻ y in T w ∩ closedBall (c w) r, supB (flatDens K) δ y = 0 := by
-      refine le_antisymm ?_ (zero_le _)
+      refine le_antisymm ?_ zero_le
       have hempty : cthickening δ K ∩ (T w ∩ closedBall (c w) r) = ∅ := by
         ext y
         simp only [mem_inter_iff, mem_empty_iff_false, iff_false, not_and]
@@ -260,7 +260,9 @@ theorem exists_fiber_measure_flat {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < 
   have hεlim : Tendsto εs atTop (𝓝 0) := by
     have h1 : Tendsto (fun j : ℕ => (j : ℝ) + N₀) atTop atTop :=
       tendsto_atTop_add_const_right _ _ tendsto_natCast_atTop_atTop
-    simpa [hεs, one_div] using h1.inv_tendsto_atTop
+    have h2 := h1.inv_tendsto_atTop
+    simp_rw [hεs, one_div]
+    exact h2
   -- the localizations
   choose z H c wt hz h3 h1 hfr hnear using fun j =>
     flat_centers hℓ hℓn hKc hKv hK0 hD hKD F hF ⟨M, hM⟩ (hεpos j) (hε3 j)
@@ -285,7 +287,7 @@ theorem exists_fiber_measure_flat {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < 
   have hPzero : ∀ j G, MeasurableSet G → (∀ w ∈ H j, c j w ∉ G) →
       (P j : Measure (EE n)) G = 0 := fun j G hG h =>
     le_antisymm ((hPle j G).trans (by rw [centerMeasure_eq_zero _ _ _ hG h, mul_zero]))
-      (zero_le _)
+      zero_le
   -- all centers lie in a fixed compact set
   set Ccpt := cthickening (D + 1) K with hCcpt
   have hCc : IsCompact Ccpt := hKc.cthickening
@@ -306,7 +308,7 @@ theorem exists_fiber_measure_flat {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < 
     intro η _
     refine ⟨Ccpt, hCc, ?_⟩
     rintro _ ⟨_, ⟨j, rfl⟩, rfl⟩
-    rw [hPC j]; exact zero_le _
+    rw [hPC j]; exact zero_le
   have hcomp := isCompact_closure_of_isTightMeasureSet htight
   have hzM : ∀ j, z j ∈ closedBall (0 : EE ℓ) M := by
     intro j
@@ -422,7 +424,7 @@ theorem measure_le_ediam_pow_of_frostman {ℓ : ℕ} (hℓn : ℓ < n) {D : ℝ}
       filter_upwards [Ioo_mem_nhdsGT (by linarith : (0 : ℝ) < 2 * D)] with r hr
       exact (measure_mono (hsx.trans (singleton_subset_iff.2 (mem_ball_self hr.1)))).trans
         (hfr x r hr.1 hr.2.le)
-    exact hle.trans (zero_le _)
+    exact hle.trans zero_le
   · set d := (ediam s).toReal with hd
     have hd0' : 0 < d := ENNReal.toReal_pos hd0 hdt
     have hdD : d ≤ D := ENNReal.toReal_le_of_le_ofReal hD.le hs
@@ -493,7 +495,7 @@ theorem hausdorffMeasure_fiber_ge {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < 
     ∃ y : EE ℓ, fiberConst n ℓ K ≤ μH[((n - ℓ : ℕ) : ℝ)] (K ∩ f ⁻¹' {y}) := by
   have hK0 : volume K ≠ 0 := (Measure.measure_pos_of_nonempty_interior _ hKi).ne'
   have hD : 0 < diam K + 1 := by linarith [diam_nonneg (s := K)]
-  obtain ⟨g, hg⟩ := ContinuousMap.exists_restrict_eq hKc.isClosed ⟨K.restrict f, hf.restrict⟩
+  obtain ⟨g, hg⟩ := ContinuousMap.exists_restrict_eq hKc.isClosed ⟨K.domRestrict f, hf.domRestrict⟩
   have hgf : ∀ x ∈ K, g x = f x := fun x hx => by
     have := congrArg (fun h : C(K, EE ℓ) => h ⟨x, hx⟩) hg
     simpa using this

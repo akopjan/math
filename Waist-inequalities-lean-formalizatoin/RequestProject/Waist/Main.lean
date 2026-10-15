@@ -130,7 +130,7 @@ theorem borsuk_ulam_of_le_one {n k : ℕ} (hk : k ≤ 1) (hkn : k ≤ n)
       have hrank : 1 < Module.rank ℝ (E n) := by
         rw [rank_eq_card_basis (EuclideanSpace.basisFun (Fin (n + 1)) ℝ).toBasis]
         simp
-        exact_mod_cast Nat.lt_succ_of_le hn
+        exact hn
       exact isConnected_iff_connectedSpace.1 (isConnected_sphere hrank 0 zero_le_one)
     set g : Sph n → ℝ := fun x => (f x).ofLp 0 - (f (-x)).ofLp 0 with hg
     have hgc : Continuous g := by

@@ -161,9 +161,11 @@ theorem hasDerivAt_sig (r : ℝ) : HasDerivAt sig (1 / (1 + Real.cosh r)) r := b
   have h := one_add_cosh_pos r
   have := (Real.hasDerivAt_sinh r).div ((Real.hasDerivAt_cosh r).const_add 1) h.ne'
   convert this using 1
-  have hs := Real.cosh_sq_sub_sinh_sq r
-  field_simp
-  nlinarith
+  · rfl
+  · have hs := Real.cosh_sq_sub_sinh_sq r
+    have h1 : 1 + Real.cosh r ≠ 0 := h.ne'
+    field_simp
+    linear_combination -hs
 
 theorem strictMono_sig : StrictMono sig := by
   refine strictMono_of_deriv_pos fun r => ?_
@@ -248,11 +250,14 @@ theorem hypDist_Hh_zero (hR : 0 < R) {x : Sph n} (hx : d0 x < Real.pi) :
 theorem continuousOn_Hh (hk : 0 < k) (hR : 0 < R) {θ : ℝ} (hθ : 0 < θ) :
     ContinuousOn (Hh (n := n) k R) {x | d0 x ≤ Real.pi - θ} := by
   have hd : Continuous (d0 (n := n)) := measurable_d0'.1
-  refine ContinuousOn.smul ?_ (continuous_tl.comp continuous_subtype_val).continuousOn
-  refine ContinuousOn.div ?_ ((continuous_const.add (Real.continuous_cosh.comp
-    ((continuous_rhoH k R).comp hd))).continuousOn) fun x _ => (one_add_cosh_pos _).ne'
-  exact (continuousOn_kapH hk hR).comp hd.continuousOn fun x hx =>
-    ⟨d0_nonneg x, by have : d0 x ≤ Real.pi - θ := hx; linarith⟩
+  have h_kap : ContinuousOn (fun x : Sph n => kapH k R (d0 x)) {x | d0 x ≤ Real.pi - θ} :=
+    (continuousOn_kapH hk hR).comp hd.continuousOn fun x hx =>
+      ⟨d0_nonneg x, by have : d0 x ≤ Real.pi - θ := hx; linarith⟩
+  have h_denom : ContinuousOn (fun x : Sph n => 1 + Real.cosh (rhoH k R (d0 x))) {x | d0 x ≤ Real.pi - θ} :=
+    (continuous_const.add (Real.continuous_cosh.comp ((continuous_rhoH k R).comp hd))).continuousOn
+  have h_scalar : ContinuousOn (fun x : Sph n => kapH k R (d0 x) / (1 + Real.cosh (rhoH k R (d0 x)))) {x | d0 x ≤ Real.pi - θ} :=
+    h_kap.div h_denom fun x _ => (one_add_cosh_pos _).ne'
+  exact h_scalar.smul (continuous_tl.comp continuous_subtype_val).continuousOn
 
 /-! ### The local Lipschitz estimate -/
 

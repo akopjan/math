@@ -169,8 +169,15 @@ theorem mem_pieceE_iff (q : List Bool → E n) (y : E n) :
       | zero => simpa using h0
       | succ j => simpa [List.append_assoc] using h j (by simpa using hj)
     · intro h
-      refine ⟨by simpa using h 0 (by simp), fun j hj => ?_⟩
-      simpa [List.append_assoc] using h (j + 1) (by simpa using hj)
+      constructor
+      · have h0 := h 0 (Nat.succ_pos _)
+        simp only [List.getElem_cons_zero, List.take_zero, List.append_nil] at h0
+        exact h0
+      · intro j hj
+        have hj' := h (j + 1) (Nat.succ_lt_succ hj)
+        simp only [List.getElem_cons_succ, List.take_succ_cons] at hj'
+        rw [List.append_assoc, List.singleton_append]
+        exact hj'
 
 /-- **Flipping at `u` permutes the pieces.** -/
 theorem piece_flipAt {N : ℕ} (u : List Bool) (p : PartitionSpace n N) (w : List Bool) :

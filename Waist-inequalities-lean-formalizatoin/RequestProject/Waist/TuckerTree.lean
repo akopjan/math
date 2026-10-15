@@ -926,6 +926,7 @@ theorem even_deg (s b : C → ℤ) (π : List C) (hv : Valid M s b π) (hn : 1 �
   unfold deg
   rw [hf]
   convert key
+  rfl
 
 omit [Fintype C] [DecidableEq C] in
 theorem valid_origin : Valid M (0 : C → ℤ) 0 [] := by

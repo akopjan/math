@@ -702,7 +702,7 @@ theorem klartag_centers_sphere {k : ℕ} (hk0 : 0 < k) (hk : k < n) {ε : ℝ} (
   have hloc : ∀ S : X, ∃ v, ∀ᶠ T in 𝓝 S, v ∈ t T := by
     rintro ⟨S₀, hSpoly, hSc, hSp, hSη⟩
     have hSo := hSpoly.isOpen
-    have hS0pos : 0 < sphereMeasure n S₀.toSet := lt_of_le_of_lt (zero_le _) hSη
+    have hS0pos : 0 < sphereMeasure n S₀.toSet := lt_of_le_of_lt zero_le hSη
     obtain ⟨x, hxS, hxg⟩ := hgood S₀.toSet hSo.measurableSet hSc
       (hSp.mono (min_le_left _ _)) hS0pos
     obtain ⟨τ, hτ, hmem⟩ := mem_of_measure_diff_lt hSo hxS hn
@@ -777,7 +777,7 @@ theorem klartag_centers_sphere {k : ℕ} (hk0 : 0 < k) (hk : k < n) {ε : ℝ} (
     simp only [hc_def, dif_pos h]
     exact this.2
   refine ⟨c, fun w hw => ?_, fun p hp w hw hηle r => ?_⟩
-  · rw [continuousOn_iff_continuous_restrict]
+  · rw [continuousOn_iff_continuous_domRestrict]
     set U := {p : {p : PartitionSpace n N // IsConstrained V p} |
       η / 2 < sphereMeasure n (piece p.1 w)}
     have hφ : Continuous fun q : U => VolSets.ofSet (piece q.1.1 w) := by
@@ -790,11 +790,11 @@ theorem klartag_centers_sphere {k : ℕ} (hk0 : 0 < k) (hk : k < n) {ε : ℝ} (
       simpa [VolSets.dist_def, Function.comp_def] using h3
     have hφX : Continuous fun q : U => (⟨VolSets.ofSet (piece q.1.1 w),
         hmemX q.1.1 q.1.2 w hw q.2⟩ : X) := hφ.subtype_mk _
-    have heq : U.restrict (fun p : {p : PartitionSpace n N // IsConstrained V p} =>
+    have heq : U.domRestrict (fun p : {p : PartitionSpace n N // IsConstrained V p} =>
         c (piece p.1 w)) = fun q : U => sphNormalize (g ⟨VolSets.ofSet (piece q.1.1 w),
           hmemX q.1.1 q.1.2 w hw q.2⟩) := by
       funext q
-      simp only [Set.restrict_apply, hc_def, dif_pos (hmemX q.1.1 q.1.2 w hw q.2)]
+      simp only [Set.domRestrict_apply, hc_def, dif_pos (hmemX q.1.1 q.1.2 w hw q.2)]
     rw [heq, continuous_iff_continuousAt]
     intro q
     exact ContinuousAt.comp (g := sphNormalize)

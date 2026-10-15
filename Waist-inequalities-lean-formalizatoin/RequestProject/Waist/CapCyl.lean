@@ -151,6 +151,7 @@ theorem exists_frameQ {e₁ e₂ : E (q + 1)} (h : Hemi.Ortho e₁ e₂) :
   have hv : Orthonormal ℝ (({0, 1} : Set (Fin (q + 1 + 1))).restrict v) := by
     rw [orthonormal_iff_ite]
     rintro ⟨i, hi⟩ ⟨j, hj⟩
+    dsimp only [Set.restrict]
     simp only [mem_insert_iff, mem_singleton_iff] at hi hj
     rcases hi with rfl | rfl <;> rcases hj with rfl | rfl <;>
       simp [v, h10, h.inner₁₂, h.norm₁, h.norm₂, real_inner_comm e₁ e₂]

@@ -1,6 +1,8 @@
 module
 
 public import RequestProject.Waist.Localization
+public import Mathlib.Analysis.Normed.Operator.NormedSpace
+public import Mathlib.Analysis.Normed.Ring.Units
 
 /-!
 # Klartag's pancake proposition on the sphere
@@ -157,8 +159,11 @@ theorem isClosed_spread (k : ℕ) (s : ℝ) : IsClosed {X : ℕ → Sph n | Spre
       exact hX i hi c
   rw [h]
   refine isClosed_biInter fun i _ => isClosed_iInter fun c => isClosed_le continuous_const ?_
-  exact ((continuous_subtype_val.comp (continuous_apply i)).sub (continuous_finset_sum _
-    fun j _ => continuous_const.smul (continuous_subtype_val.comp (continuous_apply _)))).norm
+  have hc : Continuous fun (X : ℕ → Sph n) => (X i : E n) - ∑ j : Fin i, c j • (X j : E n) := by
+    refine (continuous_subtype_val.comp (continuous_apply i)).sub ?_
+    refine continuous_finsetSum _ fun (j : Fin i) _ => ?_
+    exact (continuous_subtype_val.comp (continuous_apply (j : ℕ))).const_smul (c j)
+  exact hc.norm
 
 theorem linearIndependent_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ → Sph n}
     (hX : Spread k s X) : LinearIndependent ℝ (fun i : Fin (k + 2) => (X i : E n)) := by
@@ -174,7 +179,7 @@ theorem linearIndependent_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ �
         refine Fin.lastCases ?_ (fun j => ?_) i
         · simp [Fin.snoc_last]
         · simp [Fin.snoc_castSucc]
-      rw [heq, linearIndependent_fin_snoc]
+      rw [heq, linearIndependent_finSnoc]
       refine ⟨ih (by omega), fun hmem => ?_⟩
       rw [← image_Iio_eq_range] at hmem
       have := hX m (by omega) _ hmem
@@ -212,12 +217,16 @@ theorem local_net_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ → Sph n}
     rw [real_inner_comm]
     exact Submodule.inner_right_of_mem_orthogonal (Submodule.mem_span_singleton_self b)
       (Submodule.mem_inf.1 hu).1
-  set Q : E n →L[ℝ] U := U.orthogonalProjection with hQ_def
+  have : FiniteDimensional ℝ U := inferInstance
+  have : CompleteSpace U := inferInstance
+  have : CompleteSpace (U →L[ℝ] U) := ContinuousLinearMap.instCompleteSpace
+  have : HasSummableGeomSeries (U →L[ℝ] U) := inferInstance
+  set Q : E n →L[ℝ] U := U.orthogonalProjectionOnto with hQ_def
   set Φ : (Fin (k + 2) → E n) → (Fin (k + 2) → ℝ) →L[ℝ] U := fun y =>
     ∑ i, (ContinuousLinearMap.proj i).smulRight (Q (y i)) with hΦ_def
   have hΦ : ∀ y c, Φ y c = ∑ i, c i • Q (y i) := by
     intro y c
-    simp [hΦ_def, ContinuousLinearMap.sum_apply]
+    simp [hΦ_def, sum_apply]
   -- surjectivity of `Φ x`
   have hsurj : (Φ x : (Fin (k + 2) → ℝ) →ₗ[ℝ] U).range = ⊤ := by
     rw [LinearMap.range_eq_top]
@@ -228,7 +237,7 @@ theorem local_net_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ → Sph n}
     change Φ x c = u
     rw [hΦ]
     simp_rw [← map_smul, ← map_sum, hc]
-    exact Submodule.orthogonalProjection_mem_subspace_eq_self u
+    exact Submodule.orthogonalProjectionOnto_mem_subspace_eq_self u
   obtain ⟨R, hR⟩ := LinearMap.exists_rightInverse_of_surjective _ hsurj
   set Rc : U →L[ℝ] (Fin (k + 2) → ℝ) := LinearMap.toContinuousLinearMap R with hRc_def
   have hΦR : ∀ u, Φ x (Rc u) = u := fun u => by
@@ -242,17 +251,17 @@ theorem local_net_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ → Sph n}
     rw [continuous_clm_apply]
     intro u
     simp only [hM_def, ContinuousLinearMap.comp_apply, hΦ]
-    exact continuous_finset_sum _ fun i _ => continuous_const.smul
-      (Q.continuous.comp (continuous_apply i))
+    exact continuous_finsetSum _ fun i _ =>
+      (Q.continuous.comp (continuous_apply i)).const_smul (Rc u i)
   set one : Fin (k + 2) → ℝ := fun _ => 1 with hone
   have hv : Continuous fun y => Φ y one := by
     simp only [hΦ]
-    exact continuous_finset_sum _ fun i _ => continuous_const.smul
-      (Q.continuous.comp (continuous_apply i))
+    exact continuous_finsetSum _ fun i _ =>
+      (Q.continuous.comp (continuous_apply i)).const_smul (one i)
   set lam : (Fin (k + 2) → E n) → (Fin (k + 2) → ℝ) := fun y =>
     one - Rc (Ring.inverse (M y) (Φ y one)) with hlam_def
   have hinv : ContinuousAt (fun y => Ring.inverse (M y)) x := by
-    have h1 := NormedRing.inverse_continuousAt (1 : (U →L[ℝ] U)ˣ)
+    have h1 := NormedRing.inverse_continuousAt (R := U →L[ℝ] U) 1
     rw [Units.val_one, ← hMx] at h1
     exact h1.comp hMc.continuousAt
   have hlamc : ContinuousAt lam x :=
@@ -260,27 +269,26 @@ theorem local_net_of_spread {k : ℕ} {s : ℝ} (hs : 0 < s) {X : ℕ → Sph n}
   have hΦx1 : Φ x one = 0 := by
     rw [hΦ]
     simp only [hone, one_smul]
-    rw [← map_sum, Submodule.orthogonalProjection_eq_zero_iff]
+    rw [← map_sum, Submodule.orthogonalProjectionOnto_eq_zero_iff]
     exact hbU
   have hlamx : lam x = one := by
     simp [hlam_def, hΦx1]
   have hev : ∀ᶠ y in 𝓝 x, IsUnit (M y) ∧ ∀ i, 0 < lam y i := by
-    have hux : IsUnit (M x) := by rw [hMx]; exact isUnit_one
     have hu : ∀ᶠ y in 𝓝 x, IsUnit (M y) :=
-      hMc.continuousAt.eventually (Units.isOpen.mem_nhds hux)
+      hMc.continuousAt.eventually (Units.isOpen (R := U →L[ℝ] U).mem_nhds (by rw [hMx]; exact isUnit_one))
     refine hu.and ?_
     · refine eventually_all.2 fun i => ?_
       have hi : ContinuousAt (fun y => lam y i) x := (continuous_apply i).continuousAt.comp hlamc
       have : (0 : ℝ) < lam x i := by rw [hlamx]; simp [hone]
       exact hi.eventually (lt_mem_nhds this)
   have hπ : Continuous fun X' : ℕ → Sph n => fun i : Fin (k + 2) => (X' i : E n) :=
-    continuous_pi fun i => continuous_subtype_val.comp (continuous_apply _)
+    continuous_pi fun i => continuous_subtype_val.comp (continuous_apply (i : ℕ))
   have hev' := hπ.continuousAt.eventually (show ∀ᶠ y in 𝓝 x, _ from hev)
   filter_upwards [hev'] with X' hX'
   obtain ⟨hunit, hpos⟩ := hX'
   set y : Fin (k + 2) → E n := fun i => (X' i : E n)
   refine ⟨lam y, hpos, ?_⟩
-  rw [← Submodule.orthogonalProjection_eq_zero_iff]
+  rw [← Submodule.orthogonalProjectionOnto_eq_zero_iff]
   have h1 : Q (∑ i, lam y i • (X' i : E n)) = Φ y (lam y) := by
     rw [hΦ, map_sum]; simp [y]
   have h2 : Φ y (lam y) = 0 := by

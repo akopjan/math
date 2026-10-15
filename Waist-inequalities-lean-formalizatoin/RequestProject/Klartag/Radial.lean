@@ -93,8 +93,7 @@ theorem antitone_of_logConcave_ray {G : ℝ → ℝ} (h0 : ∀ t, 0 ≤ t → 0 
         rw [← Real.rpow_add hpos, sub_add_cancel, Real.rpow_one]
     _ ≤ G 0 ^ (1 - l) * G u ^ l := by
         gcongr
-        · linarith
-        · exact hle u hu0.le
+        exact hle u hu0.le
     _ ≤ G t := h
 
 /-- **Single-crossing inequality** on a ray. -/

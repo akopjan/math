@@ -10,7 +10,7 @@ The mathematical source was retrieved from the arXiv LaTeX source. All code resi
 | Theorem 1.1 for $k = 0$ | `Waist.gromov_waist_zero` (`BorsukUlam.lean`) | **Proved** |
 | Theorem 1.1 for $k = 1$ (via median and Lévy's isoperimetric inequality) | `Waist.gromov_waist_one` (`WaistOne.lean`) | **Proved** |
 | Theorem 1.1 for $k \le 1$ or $k = n$; in particular for $\mathbb{S}^1$ and $\mathbb{S}^2$ ($k \le n \le 2$) | `Waist.gromov_waist_of_le_one_or_eq`, `Waist.gromov_waist_of_le_two` (`Main.lean`) | **Proved** |
-| Lévy's isoperimetric inequality on the sphere (half-volume case: if $\operatorname{vol} A \ge \operatorname{vol} \text{hemisphere}$, then $\operatorname{vol}(A+\varepsilon) \ge \operatorname{vol}(\text{hemisphere}+\varepsilon)$) | `Waist.levy_hemi` (`Levy.lean`, two-point symmetrization) | **Proved** |
+| Lévy's isoperimetric inequality on the sphere (half-volume case: if $\mathrm{vol} A \ge \mathrm{vol} \text{hemisphere}$, then $\mathrm{vol}(A+\varepsilon) \ge \mathrm{vol}(\text{hemisphere}+\varepsilon)$) | `Waist.levy_hemi` (`Levy.lean`, two-point symmetrization) | **Proved** |
 | Theorem 1.1 for $k = n$ (via Borsuk–Ulam and rotational invariance of measure) | `Waist.gromov_waist_top` | **Proved** |
 | Theorem 1.1, "for each $\varepsilon$" variant obtained at the end of the paper | `Waist.gromov_waist_eps` | Deduced from `gromov_waist` |
 | Theorem 2 (Borsuk–Ulam) | `Waist.borsuk_ulam`, `Waist.borsuk_ulam'` | **Proved** (`Waist.borsuk_ulam_sph` in `Waist/BorsukUlamTucker.lean`, derived from a Tucker-type lemma `Waist.Tucker.exists_zero_of_equivariant` without external libraries) |
@@ -38,16 +38,16 @@ The mathematical source was retrieved from the arXiv LaTeX source. All code resi
 | Limit $\varepsilon \to 0$ | `Waist.waist_of_waist_approx` | **Proved** |
 | Derivation of spherical Klartag Theorem 3.1 from tree Borsuk–Ulam (Klartag Theorem 2.1) | `Waist.klartag_partition_of_tree_borsuk_ulam` (`TreeBorsukUlam.lean`) | **Proved** |
 | Tree Borsuk–Ulam theorem | `Waist.tree_borsuk_ulam` | **Proved** for arbitrary depth (Tucker-type combinatorial lemma `Waist.Tucker.exists_complementary`, `TuckerTree.lean`; continuous version `Waist.Tucker.exists_zero_of_equivariant`, `TuckerContinuous.lean`) |
-| Multidimensional local estimate (model analytic step): for a closed convex cone $C \subseteq \mathbb{R}^{k+1}$ and non-negative concave 1-homogeneous $\psi$ maximized at $c$ on the unit sphere, $\psi^m dx$ gives angular cap of radius $r$ fraction at least $\operatorname{capFraction} m k r$ | `Waist.local_estimate_cone` (`LocalEstimate.lean`) | **Proved** |
+| Multidimensional local estimate (model analytic step): for a closed convex cone $C \subseteq \mathbb{R}^{k+1}$ and non-negative concave 1-homogeneous $\psi$ maximized at $c$ on the unit sphere, $\psi^m dx$ gives angular cap of radius $r$ fraction at least $\mathrm{capFraction} m k r$ | `Waist.local_estimate_cone` (`LocalEstimate.lean`) | **Proved** |
 | Polar coordinates around a point on the sphere, double polar coordinates for $\mathbb{R}^{n+1} = \mathbb{R}^{n-k+1} \times \mathbb{R}^k$ | `Waist.lintegral_polar_head` (`LocalEstimate.lean`), `Waist.lintegral_double_polar` (`WaistProfile.lean`) | **Proved** |
-| Waist profile: $\operatorname{vol}(\mathbb{S}^{n-k} + r) = \operatorname{capFraction} (n-k) k r \cdot \operatorname{vol}(\mathbb{S}^n)$ for $0 < k \le n$, $r \ge 0$ | `Waist.sphereMeasure_tube_equator` (`WaistProfile.lean`) | **Proved** |
+| Waist profile: $\mathrm{vol}(\mathbb{S}^{n-k} + r) = \mathrm{capFraction} (n-k) k r \cdot \mathrm{vol}(\mathbb{S}^n)$ for $0 < k \le n$, $r \ge 0$ | `Waist.sphereMeasure_tube_equator` (`WaistProfile.lean`) | **Proved** |
 | Prékopa–Leindler on $\mathbb{R}$ and $\mathbb{R}^n$; Brunn–Minkowski inequality | `Waist.prekopa_leindler_one`, `Waist.prekopa_leindler_pi`, `Waist.brunn_minkowski_mul_pi` (`BrunnMinkowski.lean`), `Waist.brunn_minkowski_pi` (`Brunn.lean`) | **Proved** |
-| Brunn's concavity principle: for a convex cone $K \subseteq V \times \mathbb{R}^b$, $x \mapsto \operatorname{vol}(K_x)^{1/b}$ is concave and 1-homogeneous | `Waist.brunn_concaveOn_cone` (`Brunn.lean`) | **Proved** |
-| Local estimate for convex cones $K \subseteq \mathbb{R}^{k+1} \times \mathbb{R}^b$: volume fraction over cap of radius $r$ around maximum section direction is at least $\operatorname{capFraction} b k r$ | `Waist.local_estimate_convex_cone` (`ConeLocalEstimate.lean`) | **Proved** |
+| Brunn's concavity principle: for a convex cone $K \subseteq V \times \mathbb{R}^b$, $x \mapsto \mathrm{vol}(K_x)^{1/b}$ is concave and 1-homogeneous | `Waist.brunn_concaveOn_cone` (`Brunn.lean`) | **Proved** |
+| Local estimate for convex cones $K \subseteq \mathbb{R}^{k+1} \times \mathbb{R}^b$: volume fraction over cap of radius $r$ around maximum section direction is at least $\mathrm{capFraction} b k r$ | `Waist.local_estimate_convex_cone` (`ConeLocalEstimate.lean`) | **Proved** |
 | Section 2.3: partition space $P_i$ and its pieces | `Waist.PartitionSpace`, `Waist.piece` (`Partitions.lean`) | Definitions |
 | Pieces are open, pairwise disjoint, spherically convex, and partition the full measure | `isOpen_piece`, `disjoint_piece`, `sphConvex_piece`, `sum_sphereMeasure_piece` | **Proved** |
-| Section 2.5: $|\operatorname{Aut}(T_i)| = 2^{2^i - 1}$ | `Waist.card_treeAut` (`TreeAut.lean`) | **Proved** |
-| Wreath product consequence $\operatorname{Aut}(T_{i+1}) = \operatorname{Aut}(T_i) \wr \mathbb{Z}_2$ on cardinality | `Waist.card_treeAut_succ` | **Proved** |
+| Section 2.5: $|\mathrm{Aut}(T_i)| = 2^{2^i - 1}$ | `Waist.card_treeAut` (`TreeAut.lean`) | **Proved** |
+| Wreath product consequence $\mathrm{Aut}(T_{i+1}) = \mathrm{Aut}(T_i) \wr \mathbb{Z}_2$ on cardinality | `Waist.card_treeAut_succ` | **Proved** |
 | Section 4: definitions of $\sin$- and $\sin^\kappa$-concavity | `SinConcaveOn`, `SinPowConcaveOn` (`SinConcave.lean`) | Definitions |
 | Example: $\sin$ is $\sin$-concave | `sinConcaveOn_sin` | **Proved** |
 | Lemma `minima` (uniqueness of maximum; absence of local minima) | `SinPowConcaveOn.eq_of_isMax`, `SinPowConcaveOn.eq_zero_of_isLocalMin` | **Proved** (corrected formulation) |
@@ -61,9 +61,9 @@ All proved results have been checked with `#print axioms` and depend strictly on
 
 ## Mathematical Conventions
 
-* $\mathbb{S}^n$ is the unit sphere in $\mathbb{R}^{n+1} = \operatorname{EuclideanSpace} \mathbb{R} (\operatorname{Fin}(n+1))$.
+* $\mathbb{S}^n$ is the unit sphere in $\mathbb{R}^{n+1} = \mathrm{EuclideanSpace} \mathbb{R} (\mathrm{Fin}(n+1))$.
 * Measure on the sphere (`sphereMeasure`) is defined via the cone construction from §4.1:
-  $\sigma(H) = (n+1) \cdot \operatorname{Leb}(\operatorname{cone}(H))$ (`Measure.toSphere` in Mathlib).
+  $\sigma(H) = (n+1) \cdot \mathrm{Leb}(\mathrm{cone}(H))$ (`Measure.toSphere` in Mathlib).
 * `geoDist` denotes angular/geodesic distance; `tube A ε` denotes the closed $\varepsilon$-neighborhood $A + \varepsilon$; `equator n k` denotes the equatorial $(n-k)$-sphere where the last $k$ coordinates vanish.
 * Nodes of the binary tree $T_i$ are represented as lists of booleans (paths from the root). A point $p \in P_i$ assigns a unit normal vector to each internal node. The piece corresponding to a leaf $w$ is the intersection of open hemispheres along the path to $w$.
 * A pancake $(k, \varepsilon)$ (`IsPancake`) is a subset contained within the $\varepsilon$-neighborhood of a convex set of dimension at most $k$.
@@ -83,5 +83,5 @@ All proved results have been checked with `#print axioms` and depend strictly on
 In Memarian's proof of Theorem 4 (§3):
 1. For each level $j$ of the tree, an $(n-k-1)$-plane $L_j$ is selected, and all hyperplanes of level $j$ contain $L_j$. The open piece lies on one side of each cut, avoiding all $L_j$ (`Waist.piece_avoids_levels` in `Localization.lean`, following Klartag arXiv:1608.04121).
 2. The dimension counting in lemma `knet` in the paper has an obstruction: an $(n-k-1)$-plane and a $(k+2)$-subspace in $\mathbb{R}^{n+1}$ in general position intersect only at the origin. Consequently, a net of $(n-k-2)$-spheres can only trap $(k+2)$-balls, producing $(k+1)$-pancakes rather than $k$-pancakes.
-3. Following Klartag (§3), the equal-volume condition can be discarded: summing the local estimates over all pieces whose centers share the same fiber $f^{-1}(z)$ already yields $\operatorname{vol}(f^{-1}(z) + \varepsilon) \ge \rho \cdot \operatorname{vol}(\mathbb{S}^n)$ (`Waist.measure_le_tube_of_local`). The freed degree of freedom allows taking $L_j$ of dimension $n-k$, giving $k$ parameters for $k$ conditions, resolving the dimension issue.
+3. Following Klartag (§3), the equal-volume condition can be discarded: summing the local estimates over all pieces whose centers share the same fiber $f^{-1}(z)$ already yields $\mathrm{vol}(f^{-1}(z) + \varepsilon) \ge \rho \cdot \mathrm{vol}(\mathbb{S}^n)$ (`Waist.measure_le_tube_of_local`). The freed degree of freedom allows taking $L_j$ of dimension $n-k$, giving $k$ parameters for $k$ conditions, resolving the dimension issue.
 4. The key lemma on center selection `sphereMeasure_inter_tube_quasiconcave` is established in `CenterSelection.lean`, `HemisphereCase.lean`, and `CapQuasiconcave.lean`.

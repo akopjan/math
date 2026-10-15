@@ -139,11 +139,11 @@ theorem sphere_hausdorff_waist {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) (f : S
   let F : E n → E k := fun x =>
     if h : hemiGraph n x ∈ sphere (0 : E (n + 1)) 1 then f ⟨hemiGraph n x, h⟩ else 0
   have hF : ContinuousOn F K := by
-    rw [continuousOn_iff_continuous_restrict]
-    have : K.restrict F =
+    rw [continuousOn_iff_continuous_domRestrict]
+    have : K.domRestrict F =
         f ∘ (fun x : K => (⟨hemiGraph n x, hemiGraph_mem_sphere x.2⟩ : S n)) :=
       funext fun x => by
-        simp only [Set.restrict_apply, Function.comp_apply, F, dif_pos (hemiGraph_mem_sphere x.2)]
+        simp only [Set.domRestrict_apply, Function.comp_apply, F, dif_pos (hemiGraph_mem_sphere x.2)]
     rw [this]
     exact hf.comp (((continuous_hemiGraph n).comp continuous_subtype_val).subtype_mk _)
   have hKi : (interior K).Nonempty := by

@@ -172,7 +172,7 @@ theorem peak_of_bdd {ℓ : ℕ} (hℓ : 1 ≤ ℓ) {D : ℝ} (hD : 0 < D) {g : E
       refine ENNReal.ofReal_le_ofReal ?_
       have := half_le_logConcave_homothety hg0 hgl hM hs₀ ht0 ht1.le u
       linarith
-    · rw [hsupp u hu, mul_zero]; exact zero_le _
+    · rw [hsupp u hu, mul_zero]; exact zero_le
   calc ENNReal.ofReal (flatI ℓ D r) * ∫⁻ s, G s
       = ENNReal.ofReal (t ^ ℓ) * (ENNReal.ofReal (1 / 2) * ∫⁻ s, G s) := by
         rw [hI, ← mul_assoc, ← ENNReal.ofReal_mul hpow.le]; ring_nf
@@ -245,14 +245,14 @@ theorem supB_flatDens_eq {K : Set (EE n)} (hKc : IsCompact K) {δ : ℝ} (hδ : 
     calc ENNReal.ofReal (volume K).toReal⁻¹ = ENNReal.ofReal (flatDens K y) := by
           simp [flatDens, hyK]
       _ ≤ _ := le_supB (by rw [dist_comm]; exact mem_closedBall.1 hxy)
-  · rw [indicator_of_notMem hx]; exact zero_le _
+  · rw [indicator_of_notMem hx]; exact zero_le
 
 theorem measurable_supB_flatDens {K : Set (EE n)} (hKc : IsCompact K) (δ : ℝ) :
     Measurable (supB (flatDens K) δ) := by
   rcases lt_or_ge δ 0 with hδ | hδ
   · have : supB (flatDens K) δ = fun _ => 0 := by
       funext x
-      refine le_antisymm (iSup₂_le fun y hy => ?_) (zero_le _)
+      refine le_antisymm (iSup₂_le fun y hy => ?_) zero_le
       rw [closedBall_eq_empty.2 hδ] at hy
       exact absurd hy (notMem_empty y)
     rw [this]; exact measurable_const
@@ -293,7 +293,7 @@ theorem supB_le_infB_add_flatDens (K : Set (EE n)) {δ : ℝ} (x : EE n) :
       exact le_add_left (supB_flatDens_le_const K δ x)
     · have h := supB_flatDens_le K δ x
       rw [indicator_of_notMem hx] at h
-      rw [nonpos_iff_eq_zero.1 h]; exact zero_le _
+      rw [nonpos_iff_eq_zero.1 h]; exact zero_le
 
 /-- **Klartag's smoothing lemma for the flat density** of a compact convex set. -/
 theorem flatDens_smoothing {K : Set (EE n)} (hKc : IsCompact K) (hKv : Convex ℝ K) {ε : ℝ}

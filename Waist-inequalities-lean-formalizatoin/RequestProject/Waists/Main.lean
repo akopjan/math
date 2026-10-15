@@ -103,7 +103,8 @@ theorem gauss_waist {n k : ℕ} (hk : k ≤ n) (f : E n → E k) (hf : Continuou
     rw [this, eq_univ_of_univ_subset (subset_nbhd (fun x => dist_self x) univ ht.le), gauss_univ]
     exact (measure_mono (subset_univ _)).trans_eq (gauss_univ 0)
   obtain ⟨y, hy⟩ := Klartag.gaussian_waist hk0 hk f hf
-  exact ⟨y, fun t ht => by simpa [add_closedBall_eq_nbhd] using hy t ht⟩
+  have hg : ∀ m, gauss m = Klartag.gaussMeasure m := fun _ => rfl
+  exact ⟨y, fun t ht => by simpa [hg, add_closedBall_eq_nbhd] using hy t ht⟩
 
 /-! ### The cube -/
 
@@ -125,8 +126,8 @@ theorem cube_waist {n k : ℕ} (hk : k ≤ n) (f : E n → E k) (hf : Continuous
     have : f ⁻¹' {0} = univ := eq_univ_of_forall fun x => Subsingleton.elim _ _
     rw [this, inter_univ, ← volume_cube n]
     exact le_minkowski_zero _ (fun x => dist_self x) _
-  obtain ⟨y, hy⟩ := Klartag.cube_waist hk0 hk ((cube n).restrict f)
-    (continuousOn_iff_continuous_restrict.1 hf)
+  obtain ⟨y, hy⟩ := Klartag.cube_waist hk0 hk ((cube n).domRestrict f)
+    (continuousOn_iff_continuous_domRestrict.1 hf)
   refine ⟨y, ?_⟩
   have hy' : 1 ≤ Klartag.lowerMinkowski k (cube n ∩ f ⁻¹' {y}) := by
     convert hy using 2
@@ -149,7 +150,7 @@ theorem ball_waist {n k : ℕ} (hk : k ≤ n) (c : E n) (R : ℝ) (f : E n → E
       rw [volume_closedBall_E _ le_rfl, h0, volume_unitBall_E]; simp
     · refine ⟨0, ?_⟩
       rw [volume_closedBall_E _ le_rfl, zero_pow h0.ne', ENNReal.ofReal_zero, zero_mul]
-      exact zero_le _
+      exact zero_le
   rcases Nat.eq_zero_or_pos k with rfl | hk0
   · refine ⟨0, ?_⟩
     have : f ⁻¹' {0} = univ := eq_univ_of_forall fun x => Subsingleton.elim _ _
@@ -197,7 +198,7 @@ theorem sphereVol_cap_eq_capOpen {m : ℕ} (hm : 0 < m) (R : ℝ) :
           ({R} : Set ℝ).indicator (fun t => ENNReal.ofReal (Real.sin t ^ (m - 1))) t := by
         intro t; by_cases h : t ∈ ({R} : Set ℝ) <;> simp [h]
       simp_rw [this]
-      refine le_antisymm ((setLIntegral_le_lintegral _ _).trans_eq ?_) (zero_le _)
+      refine le_antisymm ((setLIntegral_le_lintegral _ _).trans_eq ?_) zero_le
       rw [lintegral_indicator (measurableSet_singleton R),
         setLIntegral_measure_zero _ _ Real.volume_singleton]
     rw [h0, mul_zero]

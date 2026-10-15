@@ -72,7 +72,7 @@ theorem tendsto_measure_symmDiff_tpiece {N : ℕ} {w : List Bool} (hw : w.length
     {ν : Measure (EE n)} [IsFiniteMeasure ν] (hν : ν ≪ volume) (R : ℝ) (p₀ : PartitionSpace n N) :
     Tendsto (fun p => ν (symmDiff (tpiece R p w) (tpiece R p₀ w))) (𝓝 p₀) (𝓝 0) := by
   refine tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds
-    (tendsto_measure_symmDiff_eucl_piece hw hν p₀) (fun _ => zero_le _) (fun p => ?_)
+    (tendsto_measure_symmDiff_eucl_piece hw hν p₀) (fun _ => zero_le) (fun p => ?_)
   refine measure_mono ?_
   rw [tpiece, tpiece, ← Set.inter_symmDiff_distrib_right]
   exact inter_subset_left
@@ -152,7 +152,7 @@ theorem euclid_centers {ℓ : ℕ} (hℓn : ℓ ≤ n) {φ : EE n → ℝ} (hφm
         (convex_eucl_piece p w).closure.inter (convex_closedBall _ _), hpan p hp w hw,
         measure_symmDiff_closure_tpiece hνac R p w⟩, hlt⟩
   refine ⟨c, fun w hw => ?_, fun p hp w hw hlt => ?_⟩
-  · rw [continuousOn_iff_continuous_restrict]
+  · rw [continuousOn_iff_continuous_domRestrict]
     set U := {p : {p : PartitionSpace n N // IsConstrained V p} |
       θ < ∫⁻ x in tpiece R p.1 w, infB φ δ x}
     have hφ : Continuous fun q : U => MSets.ofSet (ν := ν) (tpiece R q.1.1 w) := by
@@ -166,11 +166,11 @@ theorem euclid_centers {ℓ : ℕ} (hℓn : ℓ ≤ n) {φ : EE n → ℝ} (hφm
       simpa [MSets.dist_def, Function.comp_def] using h3
     have hφX : Continuous fun q : U => (⟨MSets.ofSet (tpiece R q.1.1 w),
         hmemX q.1.1 q.1.2 w hw q.2⟩ : X) := hφ.subtype_mk _
-    have heq : U.restrict (fun p : {p : PartitionSpace n N // IsConstrained V p} =>
+    have heq : U.domRestrict (fun p : {p : PartitionSpace n N // IsConstrained V p} =>
         c (tpiece R p.1 w)) = fun q : U => g ⟨MSets.ofSet (tpiece R q.1.1 w),
           hmemX q.1.1 q.1.2 w hw q.2⟩ := by
       funext q
-      simp only [Set.restrict_apply, hc_def, dif_pos (hmemX q.1.1 q.1.2 w hw q.2)]
+      simp only [Set.domRestrict_apply, hc_def, dif_pos (hmemX q.1.1 q.1.2 w hw q.2)]
     rw [heq]
     exact g.continuous.comp hφX
   · have := hg ⟨MSets.ofSet (tpiece R p w), hmemX p hp w hw hlt⟩

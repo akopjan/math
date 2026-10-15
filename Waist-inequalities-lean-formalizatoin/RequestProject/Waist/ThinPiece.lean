@@ -113,7 +113,7 @@ theorem upperSemicontinuous_volume_section {K : Set (E k × (Fin b → ℝ))} (h
     measurable_one.indicator (measurable_prodMk_left hKm)
   have hfg : ∀ j, f j ≤ᵐ[volume] B.indicator 1 := fun j =>
     Eventually.of_forall fun w => indicator_le_indicator_of_subset (hsec_sub j)
-      (fun _ => zero_le _) w
+      (fun _ => zero_le) w
   have hlim := limsup_lintegral_le (B.indicator 1) hfm hfg
     (by rw [lintegral_indicator_one hBm]; exact hBfin)
   have hptw : ∀ w, limsup (fun j => f j w) atTop ≤ (Prod.mk x ⁻¹' K).indicator 1 w := by
@@ -122,7 +122,7 @@ theorem upperSemicontinuous_volume_section {K : Set (E k × (Fin b → ℝ))} (h
     · rw [indicator_of_mem hw]
       refine limsup_le_of_le (by isBoundedDefault) (Eventually.of_forall fun j => ?_)
       simp only [hf_def]
-      exact indicator_le_self' (fun _ _ => zero_le _) w |>.trans (by simp)
+      exact indicator_le_self' (fun _ _ => zero_le) w |>.trans (by simp)
     · rw [indicator_of_notMem hw]
       have hopen : IsOpen Kᶜ := hK.isOpen_compl
       have hev : ∀ᶠ j in atTop, (v j, w) ∈ Kᶜ :=
@@ -217,7 +217,7 @@ theorem thin_cone_estimate (hk0 : 0 < k) (hb : 0 < b) (h : (k + 1) + b = n + 1)
   by_cases h0 : volume (K' ∩ ball (0 : E k) 1 ×ˢ univ) = 0
   · refine ⟨EuclideanSpace.single 0 1, by simp, fun r _ => ?_⟩
     rw [htrans _ measurableSet_ball, h0, mul_zero]
-    exact zero_le _
+    exact zero_le
   · rw [volume_inter_prod_univ hK'm measurableSet_ball] at h0
     have hex : ∃ x, volume (Prod.mk x ⁻¹' K') ≠ 0 := by
       by_contra hne
@@ -246,7 +246,7 @@ theorem thin_cone_estimate (hk0 : 0 < k) (hb : 0 < b) (h : (k + 1) + b = n + 1)
     have hmax : ∀ x : E k, ‖x‖ = 1 → volume (Prod.mk x ⁻¹' K') ≤ volume (Prod.mk c ⁻¹' K') :=
       fun x hx1 => hcmax (by simpa using hx1)
     have hc0 : volume (Prod.mk c ⁻¹' K') ≠ 0 := fun h0' =>
-      hu0 (le_antisymm ((hmax u hu1).trans h0'.le) (zero_le _))
+      hu0 (le_antisymm ((hmax u hu1).trans h0'.le) zero_le)
     refine ⟨c, hc1, fun r hr => ?_⟩
     rw [htrans _ measurableSet_ball, htrans _ (hcapm c r)]
     exact local_estimate_convex_cone hk0 hb hK'conv hK'm hK'cone hfin hCcl hc1 hc0 hmax hr

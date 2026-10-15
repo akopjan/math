@@ -108,10 +108,11 @@ theorem measurable_kapH (k : ℕ) (R : ℝ) : Measurable (kapH k R) := by
 
 theorem measurable_Hh (k : ℕ) (R : ℝ) : Measurable (Hh (n := n) k R) := by
   unfold Hh psi
-  refine Measurable.smul ?_ (continuous_tl.comp continuous_subtype_val).measurable
-  refine ((measurable_kapH k R).comp measurable_d0).div ?_
-  exact (continuous_const.add (Real.continuous_cosh.comp (continuous_rhoH k R))).measurable.comp
-    measurable_d0
+  have h_scalar : Measurable (fun x : Sph n => kapH k R (d0 x) / (1 + Real.cosh (rhoH k R (d0 x)))) := by
+    refine ((measurable_kapH k R).comp measurable_d0).div ?_
+    exact (continuous_const.add (Real.continuous_cosh.comp (continuous_rhoH k R))).measurable.comp
+      measurable_d0
+  exact h_scalar.smul (continuous_tl.comp continuous_subtype_val).measurable
 
 theorem strictMonoOn_rhoH (hR : 0 < R) : StrictMonoOn (rhoH k R) (Icc 0 Real.pi) := by
   intro s hs t ht hst

@@ -616,11 +616,11 @@ theorem cap_fiber (hF : CylFrame e₁ e₂ ι) (hA : Archimedes e₁ e₂ ι)
     rw [setLIntegral_congr_fun measurableSet_Ioo hset, lintegral_indicator_one
       ((hS w).inter measurableSet_Icc), Measure.restrict_apply ((hS w).inter measurableSet_Icc),
       inter_eq_left.2 (inter_subset_right.trans (Icc_subset_Ioo (by linarith) (by linarith)))]
-    exact measure_congr ((ae_eq_refl _).inter Ioo_ae_eq_Icc.symm)
+    exact measure_congr (Filter.EventuallyEqSet.inter (ae_eq_refl _) Ioo_ae_eq_Icc.symm)
   · rw [indicator_of_notMem (fun h => hwr (mem_ball_zero_iff.1 h))]
     dsimp only
     refine le_antisymm (le_trans (setLIntegral_mono' measurableSet_Ioo
-      (g := ({θ} : Set ℝ).indicator (1 : ℝ → ℝ≥0∞)) fun φ hφ => ?_) ?_) (zero_le _)
+      (g := ({θ} : Set ℝ).indicator (1 : ℝ → ℝ≥0∞)) fun φ hφ => ?_) ?_) zero_le
     · by_cases hm : cylPt e₁ e₂ ι φ w ∈ ((↑) : Sph (q + 1) → E (q + 1)) '' (P ∩ tube {c} r)
       · have h2 := ((mem_cap_iff hF hc hr0 hrπ φ hw1).1 hm).2
         have hx : |φ - θ| < 2 * Real.pi := by
@@ -629,7 +629,7 @@ theorem cap_fiber (hF : CylFrame e₁ e₂ ι) (hA : Archimedes e₁ e₂ ι)
         rw [indicator_of_mem hm, indicator_of_mem (show φ ∈ ({θ} : Set ℝ) by
           rw [mem_singleton_iff]; linarith)]
         simp
-      · rw [indicator_of_notMem hm]; exact zero_le _
+      · rw [indicator_of_notMem hm]; exact zero_le
     · rw [lintegral_indicator_one (measurableSet_singleton θ)]
       exact (Measure.restrict_apply_le _ _).trans (by simp)
 

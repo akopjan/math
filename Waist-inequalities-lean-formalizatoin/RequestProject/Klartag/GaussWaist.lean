@@ -139,7 +139,7 @@ theorem waist_of_peak_bdd {ℓ : ℕ} (hℓn : ℓ < n) {φ : EE n → ℝ} (hφ
       refine ⟨f 0, by simpa using hfb 0, fun r hr => ?_⟩
       have := hbound r hr
       rw [hempty, Set.empty_add, measure_empty] at this
-      exact this.trans (zero_le _)
+      exact this.trans zero_le
   choose tk htkM htk using hstep
   obtain ⟨t, -, ψ, hψ, hlim⟩ := tendsto_subseq_of_bounded isBounded_closedBall htkM
   refine ⟨t, fun r hr => ?_⟩
@@ -289,7 +289,7 @@ theorem waist_of_peak {ℓ : ℕ} (hℓn : ℓ < n) {φ : EE n → ℝ} (hφc : 
     refine ⟨0, fun r hr => ?_⟩
     have := ht' r hr
     rw [hempty, Set.empty_add, measure_empty] at this
-    exact this.trans (zero_le _)
+    exact this.trans zero_le
 
 /-- **The Gaussian waist inequality.** -/
 theorem gaussian_waist' {ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ ≤ n) (f : EE n → EE ℓ)

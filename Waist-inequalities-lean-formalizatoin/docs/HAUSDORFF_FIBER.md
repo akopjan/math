@@ -12,7 +12,7 @@ theorem Klartag.hausdorffMeasure_fiber_lower_bound {n ℓ : ℕ} (hℓ : 1 ≤ �
 Explicit quantitative version: `hausdorffMeasure_fiber_ge` with constant `fiberConst n ℓ K`:
 
 \[
-c(n,\ell,K)=\frac{\operatorname{vol}(K)}{12\cdot 4^{n}\,(\operatorname{diam}K+1)^{\ell}\,\operatorname{vol}(B^n)}.
+c(n,\ell,K)=\frac{\mathrm{vol}(K)}{12\cdot 4^{n}\,(\mathrm{diam}K+1)^{\ell}\,\mathrm{vol}(B^n)}.
 \]
 
 Checking `#print axioms` verifies that it depends only on `propext`, `Classical.choice`, and `Quot.sound`.
@@ -32,7 +32,7 @@ This transition occurs in `Klartag.prop42` (`Klartag/Prop42.lean`):
 Everything above is localization: smoothing, large balls, the pancake net `euclid_pancake_net`, center selection `euclid_centers`, and the topological step `klartag_partition_sphere`. Everything below bounds the volume of the tube $f^{-1}(z) + B_r$.
 
 In this development, `prop42` is separated at this junction:
-* `prop42_pieces` — Localization without the tube estimate. Produces the value $z$, a finite family of disjoint measurable heavy pieces $T_w$ ($w \in H$), and centers $c_w$ with $f(c_w) = z$, $c_w \in \operatorname{centerSet} \varphi I \delta \varepsilon (T_w)$, and $1 \le 2\varepsilon + \sum \int_{T_w} \varphi_\delta$;
+* `prop42_pieces` — Localization without the tube estimate. Produces the value $z$, a finite family of disjoint measurable heavy pieces $T_w$ ($w \in H$), and centers $c_w$ with $f(c_w) = z$, $c_w \in \mathrm{centerSet} \varphi I \delta \varepsilon (T_w)$, and $1 \le 2\varepsilon + \sum \int_{T_w} \varphi_\delta$;
 * `prop42` is then deduced from `prop42_pieces` via the tubular estimate.
 
 ## 2. Minimal Hypothesis Adjustments
@@ -72,7 +72,7 @@ $$\nu_j = \sum_w \left(\int_{T_w} \varphi_\delta\right) \delta_{c_w}$$
 
 ## 5. Technical Details and Hypotheses
 
-1. **Center peak property:** A general center in the support only yields an $n$-th power scaling under homothety rather than the target $\ell$-th power. The center must satisfy density lower bounds; `peakProperty_flat` ensures this with profile $\operatorname{flatI} \ell D r = \frac{1}{2}\min(1, r/D)^\ell$.
+1. **Center peak property:** A general center in the support only yields an $n$-th power scaling under homothety rather than the target $\ell$-th power. The center must satisfy density lower bounds; `peakProperty_flat` ensures this with profile $\mathrm{flatI} \ell D r = \frac{1}{2}\min(1, r/D)^\ell$.
 2. **Discrete Frostman bounds:** On the discrete level, Frostman bounds hold on scales $r \gtrsim \varepsilon_j$; the Portmanteau theorem for open balls extends the bound to all $r \in (0, 2D]$ for the weak limit measure.
 3. **Map extension:** Continuous maps $f : K \to \mathbb{R}^\ell$ are extended to $\mathbb{R}^n$ via Tietze extension (`ContinuousMap.exists_restrict_eq`) and composed with an injective bounded `squash` map to satisfy localization requirements while preserving fibers on $K$.
 4. **Dimension requirements:** Requires $1 \le \ell < n$. The condition $\ell < n$ is needed for `euclid_pancake_net`. The case $\ell = 0$ is trivial (the fiber is the entire body $K$).

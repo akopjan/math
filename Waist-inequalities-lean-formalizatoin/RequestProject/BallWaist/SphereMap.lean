@@ -122,11 +122,11 @@ theorem Hmap_mem (hR : 0 < R) (hRπ : R ≤ Real.pi) {x : Sph n} (hx : d0 x < Re
 theorem continuousOn_hvec (hk : 0 < k) (hR : 0 < R) (hRπ : R ≤ Real.pi) {θ : ℝ} (hθ : 0 < θ) :
     ContinuousOn (hvec (n := n) k R) {x | d0 x ≤ Real.pi - θ} := by
   have hd : Continuous (d0 (n := n)) := measurable_d0'.1
-  refine ContinuousOn.add ((Real.continuous_cos.comp ((continuous_rho k R).comp hd)).smul
-    continuous_const).continuousOn ?_
-  refine ContinuousOn.smul ?_ continuous_uvec.continuousOn
-  exact (continuousOn_kap hk hR hRπ).comp hd.continuousOn fun x hx =>
-    ⟨d0_nonneg x, by have : d0 x ≤ Real.pi - θ := hx; linarith⟩
+  have h_kap : ContinuousOn (fun x : Sph n => kap k R (d0 x)) {x | d0 x ≤ Real.pi - θ} :=
+    (continuousOn_kap hk hR hRπ).comp hd.continuousOn fun x hx =>
+      ⟨d0_nonneg x, by have : d0 x ≤ Real.pi - θ := hx; linarith⟩
+  exact ContinuousOn.add ((Real.continuous_cos.comp ((continuous_rho k R).comp hd)).smul
+    continuous_const).continuousOn (h_kap.smul continuous_uvec.continuousOn)
 
 theorem continuousOn_Hmap (hk : 0 < k) (hR : 0 < R) (hRπ : R ≤ Real.pi) {θ : ℝ} (hθ : 0 < θ) :
     ContinuousOn (Hmap (n := n) k R) {x | d0 x ≤ Real.pi - θ} := by

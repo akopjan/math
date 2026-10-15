@@ -105,7 +105,7 @@ theorem tendsto_Phi_atTop : Tendsto Phi atTop (𝓝 1) := by
   have := tendsto_measure_Iic_atTop (gaussianReal 0 1)
   rw [measure_univ] at this
   have h := (ENNReal.tendsto_toReal ENNReal.one_ne_top).comp this
-  simpa [Function.comp_def] using h
+  exact h
 
 theorem tendsto_Phi_atBot : Tendsto Phi atBot (𝓝 0) := by
   have := tendsto_measure_iInter_atBot (μ := gaussianReal 0 1) (s := Iic)
@@ -117,7 +117,7 @@ theorem tendsto_Phi_atBot : Tendsto Phi atBot (𝓝 0) := by
     exact ⟨x - 1, by linarith⟩
   rw [hI, measure_empty] at this
   have h := (ENNReal.tendsto_toReal ENNReal.zero_ne_top).comp this
-  simpa [Function.comp_def, Phi] using h
+  exact h
 
 theorem surjOn_Phi : SurjOn Phi univ (Ioo 0 1) := by
   intro c hc
@@ -196,7 +196,7 @@ theorem map_gaussMeasure_Gmap (n : ℕ) :
   have hG : Gmap n = WithLp.toLp 2 ∘ (fun y : Fin n → ℝ => fun i => Phi (y i)) ∘ WithLp.ofLp :=
     rfl
   have hmPhi : Measurable (fun y : Fin n → ℝ => fun i => Phi (y i)) :=
-    measurable_pi_lambda _ fun i => continuous_Phi.measurable.comp (measurable_pi_apply i)
+    measurable_pi_iff.2 fun i => continuous_Phi.measurable.comp (measurable_pi_apply i)
   have hto : Measurable (WithLp.toLp 2 : (Fin n → ℝ) → EE n) := (PiLp.continuous_toLp 2 _).measurable
   have hof : Measurable (WithLp.ofLp : EE n → (Fin n → ℝ)) := (PiLp.continuous_ofLp 2 _).measurable
   rw [hG, ← Measure.map_map hto (hmPhi.comp hof), ← Measure.map_map hmPhi hof,

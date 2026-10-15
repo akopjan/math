@@ -414,7 +414,7 @@ theorem exists_density_point {P : Set (Sph n)} (hP : MeasurableSet P) (hP0 : σ 
     measure_mono inter_subset_right
   have hb0 : μ (closedBall (x : E n) r) ≠ 0 := by
     intro h0
-    have hs0 : μ (s ∩ closedBall (x : E n) r) = 0 := le_antisymm (h0 ▸ hsub) (zero_le _)
+    have hs0 : μ (s ∩ closedBall (x : E n) r) = 0 := le_antisymm (h0 ▸ hsub) zero_le
     rw [h0, hs0, ENNReal.zero_div] at hr
     exact absurd hr (by norm_num)
   have hbt : μ (closedBall (x : E n) r) ≠ ⊤ := measure_ne_top _ _

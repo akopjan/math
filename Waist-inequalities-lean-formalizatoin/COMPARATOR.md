@@ -20,7 +20,7 @@ This repository uses [Comparator](https://github.com/leanprover/comparator) to m
 | 5 | `ball_waist` | Waist of the Euclidean ball $B^n(R)$ | Akopyan–Karasev (arXiv:1608.06279) |
 | 6 | `sphere_ball_waist` | Waist of a spherical ball ($R < \pi$ in $\mathbb{S}^n$) | Akopyan–Karasev (arXiv:1702.07513) |
 | 7 | `hyp_ball_waist` | Waist of a hyperbolic ball in $\mathbb{H}^n$ | Akopyan–Karasev (arXiv:1702.07513) |
-| 8 | `ellipsoid_waist` | Waist of an ellipsoid ($\mathcal{M}_*^k \ge a_1 \cdots a_{n-k} \operatorname{vol} B^{n-k}(1)$) | Akopyan–Karasev (arXiv:1608.06279, Corollary 1) |
+| 8 | `ellipsoid_waist` | Waist of an ellipsoid ($\mathcal{M}_*^k \ge a_1 \cdots a_{n-k} \mathrm{vol} B^{n-k}(1)$) | Akopyan–Karasev (arXiv:1608.06279, Corollary 1) |
 | 9 | `box_waist` | Waist of a box / parallelotope ($\mathcal{M}_*^k \ge a_1 \cdots a_{n-k}$) | Akopyan–Karasev (arXiv:1608.06279, Corollary 2) |
 
 ## Running the Verification

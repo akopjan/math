@@ -90,8 +90,7 @@ theorem fiberLen_eq_iff {a b : ℝ} (hb : 0 < b) (hba : b < a) (α θ : ℝ) :
     have hs : √(b ^ 2 + (a ^ 2 - b ^ 2) * sin (θ - α) ^ 2) = b := by
       have h' : a * √(b ^ 2 + (a ^ 2 - b ^ 2) * sin (θ - α) ^ 2) = a * b := by linarith
       exact mul_left_cancel₀ ha.ne' h'
-    have := congrArg (· ^ 2) hs
-    simp only at this
+    have this := congrArg (· ^ 2) hs
     rw [Real.sq_sqrt (by positivity)] at this
     have h2 : (a ^ 2 - b ^ 2) * sin (θ - α) ^ 2 = 0 := by linarith
     have hab : a ^ 2 - b ^ 2 ≠ 0 := by nlinarith

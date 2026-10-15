@@ -101,7 +101,7 @@ theorem dist_convex_comb_le {x y a b : EE n} {l δ : ℝ} (hl0 : 0 ≤ l) (hl1 :
     _ = (1 - l) * dist a x + l * dist b y := by
         rw [norm_smul, norm_smul, Real.norm_of_nonneg (by linarith), Real.norm_of_nonneg hl0,
           dist_eq_norm, dist_eq_norm]
-    _ ≤ (1 - l) * δ + l * δ := by gcongr; linarith
+    _ ≤ (1 - l) * δ + l * δ := by gcongr
     _ = δ := by ring
 
 theorem ofReal_logConcave {V : Type*} [AddCommGroup V] [Module ℝ V] {φ : V → ℝ}
@@ -160,7 +160,6 @@ theorem logConcaveE_infB {φ : EE n → ℝ} (hφ0 : ∀ x, 0 ≤ φ x) (hφ : L
   calc infB φ δ x ^ (1 - l) * infB φ δ y ^ l
       ≤ ENNReal.ofReal (φ (x + w)) ^ (1 - l) * ENNReal.ofReal (φ (y + w)) ^ l := by
         gcongr
-        · linarith
     _ ≤ ENNReal.ofReal (φ c) := by
         rw [hc']; exact ofReal_logConcave hφ0 hφ _ _ hl0 hl1
 
@@ -268,9 +267,9 @@ theorem measure_inter_closedBall_logConcave {ρ : EE n → ℝ≥0∞} (hρm : M
       rw [indicator_of_mem hu, indicator_of_mem hv, indicator_of_mem hw]
       exact hρ u v l hl0 hl1
     · rw [indicator_of_notMem hv, ENNReal.zero_rpow_of_pos hl0, mul_zero]
-      exact zero_le _
+      exact zero_le
   · rw [indicator_of_notMem hu, ENNReal.zero_rpow_of_pos (by linarith), zero_mul]
-    exact zero_le _
+    exact zero_le
 
 theorem min_le_measure_inter_closedBall {ρ : EE n → ℝ≥0∞} (hρm : Measurable ρ)
     (hρ : LogConcaveE ρ) {S : Set (EE n)} (hSm : MeasurableSet S) (hSc : Convex ℝ S)
@@ -288,9 +287,8 @@ theorem min_le_measure_inter_closedBall {ρ : EE n → ℝ≥0∞} (hρm : Measu
           ENNReal.rpow_one]
     _ ≤ a ^ (1 - l) * b ^ l := by
         gcongr
-        · linarith
-        · exact min_le_left _ _
-        · exact min_le_right _ _
+        · exact min_le_left a b
+        · exact min_le_right a b
     _ ≤ _ := measure_inter_closedBall_logConcave hρm hρ hSm hSc x y r hl0' hl1' 
 
 end Klartag

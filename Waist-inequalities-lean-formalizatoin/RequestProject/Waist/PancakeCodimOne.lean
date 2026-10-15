@@ -72,7 +72,7 @@ theorem exists_pos_combination_of_cramerFn_pos {k : ℕ} {X : Fin (k + 2) → E 
     congrArg (fun g => g y) (e.det_smul_mk_coord_eq_det_update hb.1 (by rw [hb.2]) i)
   refine ⟨fun i => b.coord i y, fun i => ?_, ?_⟩
   · have h1 : e.det X * b.coord i y = e.det (Function.update X i y) := by
-      simpa using key i
+      exact key i
     have h2 := hy i
     unfold cramerFn at h2
     rw [← h1] at h2

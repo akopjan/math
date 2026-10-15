@@ -13,10 +13,10 @@ The project formalizes nine headline waist inequalities, stated in [`Challenge.l
 | `sphere_hausdorff_waist` | Round sphere $\mathbb{S}^n$ | $\frac{1}{12 \cdot 4^n \cdot 3^k}$ ($(n-k)$-dim Hausdorff measure $\mathcal{H}^{n-k}$) | M. Gromov (2003, conjecture); Akopyan modification of Klartag's argument |
 | `gauss_waist` | Gaussian space $(\mathbb{R}^n, \gamma_n)$ | $\mathbb{R}^{n-k}$ (Gaussian measure of every $t$-neighborhood) | M. Gromov (2003); B. Klartag (arXiv:1608.04121) |
 | `cube_waist` | Open unit cube $(0,1)^n$ | $1$ (Minkowski content) | B. Klartag (arXiv:1608.04121) |
-| `ball_waist` | Euclidean ball $B^n(R) \subset \mathbb{R}^n$ | $\operatorname{vol} B^{n-k}(R)$ in $\mathbb{R}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1608.06279) |
-| `sphere_ball_waist` | Spherical ball of radius $R < \pi$ in $\mathbb{S}^n$ | $\operatorname{vol} B^{n-k}(R)$ in $\mathbb{S}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1702.07513) |
-| `hyp_ball_waist` | Hyperbolic ball of radius $R$ in $\mathbb{H}^n$ | $\operatorname{vol} B^{n-k}(R)$ in $\mathbb{H}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1702.07513) |
-| `ellipsoid_waist` | Ellipsoid with semi-axes $a_1 \le \dots \le a_n$ | $a_1 \cdots a_{n-k} \operatorname{vol} B^{n-k}(1)$ | A. Akopyan, R. Karasev (arXiv:1608.06279, Corollary 1) |
+| `ball_waist` | Euclidean ball $B^n(R) \subset \mathbb{R}^n$ | $\mathrm{vol} B^{n-k}(R)$ in $\mathbb{R}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1608.06279) |
+| `sphere_ball_waist` | Spherical ball of radius $R < \pi$ in $\mathbb{S}^n$ | $\mathrm{vol} B^{n-k}(R)$ in $\mathbb{S}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1702.07513) |
+| `hyp_ball_waist` | Hyperbolic ball of radius $R$ in $\mathbb{H}^n$ | $\mathrm{vol} B^{n-k}(R)$ in $\mathbb{H}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1702.07513) |
+| `ellipsoid_waist` | Ellipsoid with semi-axes $a_1 \le \dots \le a_n$ | $a_1 \cdots a_{n-k} \mathrm{vol} B^{n-k}(1)$ | A. Akopyan, R. Karasev (arXiv:1608.06279, Corollary 1) |
 | `box_waist` | Box $(0, a_1) \times \dots \times (0, a_n)$ | $a_1 \cdots a_{n-k}$ | A. Akopyan, R. Karasev (arXiv:1608.06279, Corollary 2) |
 
 ---
@@ -25,7 +25,7 @@ The project formalizes nine headline waist inequalities, stated in [`Challenge.l
 
 **Theorem** (M. Gromov, 2003; Y. Memarian, 2009, based on Klartag):
 For every continuous map $f : \mathbb{S}^n \to \mathbb{R}^k$ ($k \le n$), there exists a fiber $f^{-1}(y)$ whose $t$-neighborhood has spherical volume at least that of the $t$-neighborhood of the equator $\mathbb{S}^{n-k} \subset \mathbb{S}^n$ for all $t > 0$:
-$$\operatorname{vol}_{\mathbb{S}^n}(U_t(f^{-1}(y))) \ge \operatorname{vol}_{\mathbb{S}^n}(U_t(\mathbb{S}^{n-k})).$$
+$$\mathrm{vol}_{\mathbb{S}^n}(U_t(f^{-1}(y))) \ge \mathrm{vol}_{\mathbb{S}^n}(U_t(\mathbb{S}^{n-k})).$$
 
 ```lean
 theorem sphere_waist {n k : ℕ} (hk : k ≤ n) (f : S n → E k) (hf : Continuous f) :
@@ -78,7 +78,7 @@ theorem cube_waist {n k : ℕ} (hk : k ≤ n) (f : E n → E k) (hf : Continuous
 
 **Theorem** (A. Akopyan, R. Karasev, 2016, arXiv:1608.06279):
 For every closed ball $B^n(c, R) \subset \mathbb{R}^n$ and any map $f : \mathbb{R}^n \to \mathbb{R}^k$ continuous on $B^n(c, R)$ ($k \le n$), there exists a fiber whose lower Minkowski content is at least the volume of an equatorial $(n-k)$-ball:
-$$\mathcal{M}_*^k(B^n(c, R) \cap f^{-1}(y)) \ge \operatorname{vol} B^{n-k}(R).$$
+$$\mathcal{M}_*^k(B^n(c, R) \cap f^{-1}(y)) \ge \mathrm{vol} B^{n-k}(R).$$
 
 ```lean
 theorem ball_waist {n k : ℕ} (hk : k ≤ n) (c : E n) (R : ℝ) (f : E n → E k)
@@ -92,7 +92,7 @@ theorem ball_waist {n k : ℕ} (hk : k ≤ n) (c : E n) (R : ℝ) (f : E n → E
 
 **Theorem** (A. Akopyan, R. Karasev, 2017, arXiv:1702.07513):
 For every spherical cap $B_{\mathbb{S}^n}(c, R)$ of radius $R < \pi$ on $\mathbb{S}^n$ and any map $f : \mathbb{S}^n \to \mathbb{R}^k$ continuous on the cap ($k < n$), there exists a fiber whose lower Minkowski content is at least the volume of an equatorial cap $B_{\mathbb{S}^{n-k}}(R)$:
-$$\mathcal{M}_*^k(B_{\mathbb{S}^n}(c, R) \cap f^{-1}(y)) \ge \operatorname{vol}_{\mathbb{S}^{n-k}}(B_{\mathbb{S}^{n-k}}(R)).$$
+$$\mathcal{M}_*^k(B_{\mathbb{S}^n}(c, R) \cap f^{-1}(y)) \ge \mathrm{vol}_{\mathbb{S}^{n-k}}(B_{\mathbb{S}^{n-k}}(R)).$$
 
 ```lean
 theorem sphere_ball_waist {n k : ℕ} (hk : k < n) (c : S n) (c' : S (n - k)) {R : ℝ} (hR : R < Real.pi)
@@ -106,7 +106,7 @@ theorem sphere_ball_waist {n k : ℕ} (hk : k < n) (c : S n) (c' : S (n - k)) {R
 
 **Theorem** (A. Akopyan, R. Karasev, 2017, arXiv:1702.07513):
 For every closed hyperbolic ball $B_{\mathbb{H}^n}(R) \subset \mathbb{H}^n$ (Poincaré model) and any map $f : \mathbb{R}^n \to \mathbb{R}^k$ continuous on the ball ($k < n$), there exists a fiber whose lower Minkowski content is at least the volume of a hyperbolic ball $B_{\mathbb{H}^{n-k}}(R)$:
-$$\mathcal{M}_*^k(B_{\mathbb{H}^n}(R) \cap f^{-1}(y)) \ge \operatorname{vol}_{\mathbb{H}^{n-k}}(B_{\mathbb{H}^{n-k}}(R)).$$
+$$\mathcal{M}_*^k(B_{\mathbb{H}^n}(R) \cap f^{-1}(y)) \ge \mathrm{vol}_{\mathbb{H}^{n-k}}(B_{\mathbb{H}^{n-k}}(R)).$$
 
 ```lean
 theorem hyp_ball_waist {n k : ℕ} (hk : k < n) (R : ℝ) (f : E n → E k) (hf : ContinuousOn f (hypBall n R)) :
@@ -119,7 +119,7 @@ theorem hyp_ball_waist {n k : ℕ} (hk : k < n) (R : ℝ) (f : E n → E k) (hf 
 
 **Theorem** (A. Akopyan, R. Karasev, 2016, arXiv:1608.06279, Corollary 1):
 For an ellipsoid $\mathcal{E} = \{x \in \mathbb{R}^n \mid \sum_{i=1}^n (x_i / a_i)^2 \le 1\}$ with semi-axes $0 < a_1 \le \dots \le a_n$ and any map $f : \mathbb{R}^n \to \mathbb{R}^k$ continuous on $\mathcal{E}$ ($k < n$), there exists a fiber whose lower Minkowski content is bounded below by the volume of an equatorial slice scaled by the smallest $n-k$ semi-axes:
-$$\mathcal{M}_*^k(\mathcal{E} \cap f^{-1}(y)) \ge a_1 \cdots a_{n-k} \operatorname{vol} B^{n-k}(1).$$
+$$\mathcal{M}_*^k(\mathcal{E} \cap f^{-1}(y)) \ge a_1 \cdots a_{n-k} \mathrm{vol} B^{n-k}(1).$$
 
 ```lean
 theorem ellipsoid_waist {n k : ℕ} (hk : k < n) {a : Fin n → ℝ} (ha : ∀ i, 0 < a i)
@@ -149,7 +149,7 @@ theorem box_waist {n k : ℕ} (hk : k < n) {a : Fin n → ℝ} (ha : ∀ i, 0 < 
 ### Key Technical Tool: Diagonal Operators and Minkowski Content
 
 `RequestProject/Waists/Ellipsoid.lean` formalizes Theorem 2 of Akopyan–Karasev (arXiv:1608.06279):
-* **`minkowski_diag_bounds`**: Behavior of lower Minkowski content under a diagonal operator $\operatorname{diag}(a_1, \dots, a_n)$ ($0 < a_1 \le \dots \le a_n$). For any Borel set $X \subset \mathbb{R}^n$ and $A = \operatorname{diag}(a)$,
+* **`minkowski_diag_bounds`**: Behavior of lower Minkowski content under a diagonal operator $\mathrm{diag}(a_1, \dots, a_n)$ ($0 < a_1 \le \dots \le a_n$). For any Borel set $X \subset \mathbb{R}^n$ and $A = \mathrm{diag}(a)$,
   $$\mathcal{M}_*^k(AX) \ge a_1 \cdots a_{n-k} \mathcal{M}_*^k(X).$$
   From this general bound, both `ellipsoid_waist` (from `ball_waist`) and `box_waist` (from `cube_waist`) follow as immediate corollaries.
 

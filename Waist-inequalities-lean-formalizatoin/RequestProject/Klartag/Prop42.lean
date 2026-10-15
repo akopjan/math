@@ -252,7 +252,7 @@ theorem prop42 {ℓ : ℕ} (hℓn : ℓ < n) {φ : EE n → ℝ} (hφc : Continu
   set F := f ⁻¹' {z} + closedBall (0 : EE n) r with hF_def
   set β : ℝ := I (r - ε) - ε with hβ_def
   by_cases hβ : β ≤ 0
-  · rw [ENNReal.ofReal_of_nonpos (by linarith)]; exact zero_le _
+  · rw [ENNReal.ofReal_of_nonpos (by linarith)]; exact zero_le
   push_neg at hβ
   -- the local estimates at the centers, which all lie in `f⁻¹(z)`
   have hloc : ∀ w ∈ H, ENNReal.ofReal β * m (T w) ≤ ν (T w ∩ F) := by
