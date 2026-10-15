@@ -1,0 +1,21 @@
+{
+    "challenge_module": "Challenge",
+    "solution_module": "Solution",
+    "theorem_names": [
+        "Waists.sphere_waist",
+        "Waists.sphere_hausdorff_waist",
+        "Waists.gauss_waist",
+        "Waists.cube_waist",
+        "Waists.ball_waist",
+        "Waists.sphere_ball_waist",
+        "Waists.hyp_ball_waist",
+        "Waists.ellipsoid_waist",
+        "Waists.box_waist"
+    ],
+    "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+    ],
+    "enable_nanoda": false
+}
