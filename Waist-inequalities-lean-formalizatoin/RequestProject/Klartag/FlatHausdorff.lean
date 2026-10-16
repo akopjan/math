@@ -5,10 +5,13 @@ public import RequestProject.Klartag.FlatDensity
 public import RequestProject.Klartag.GaussWaist
 
 /-!
-# A lower bound for the Hausdorff measure of a fibre (flat measure on a convex body)
+# A lower bound for the unnormalized Hausdorff measure of a fibre (flat measure on a convex body)
 
 Let `K ⊂ ℝⁿ` be a convex body and `f : K → ℝˡ` continuous, `1 ≤ ℓ < n`.  We prove that some fibre
-satisfies `μH[n - ℓ] (K ∩ f⁻¹(y)) ≥ c(n, ℓ, K) > 0` (`hausdorffMeasure_fiber_lower_bound`).
+satisfies `μH[n - ℓ] (K ∩ f⁻¹(y)) ≥ c(n, ℓ, K) > 0` (`hausdorffMeasure_fiber_lower_bound`), where
+`μH[d]` (`MeasureTheory.Measure.hausdorffMeasure d`) denotes Mathlib's unnormalized `d`-dimensional
+Hausdorff measure (defined via `∑ (ediam Sᵢ) ^ d` without the unit-ball normalization factor
+`ω_d / 2^d`).
 
 The proof reuses the localization step of the waist inequality (`prop42_pieces`, i.e. Klartag's
 corrected form of the pancake localization of Gromov–Memarian) for the flat density

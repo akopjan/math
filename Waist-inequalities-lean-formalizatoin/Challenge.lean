@@ -11,7 +11,7 @@ This file states nine of them; `Solution.lean` proves them all.
 | space `X`                         | size of the fibre `f⁻¹(y)`          | is at least                |
 |-----------------------------------|-------------------------------------|----------------------------|
 | round sphere `𝕊ⁿ`                 | volume of every `t`-neighbourhood   | same for `𝕊ⁿ⁻ᵏ ⊂ 𝕊ⁿ`       |
-| round sphere `𝕊ⁿ` (Hausdorff)     | `(n-k)`-dim Hausdorff measure `μH`  | `1 / (12 · 4ⁿ · 3ᵏ)`       |
+| round sphere `𝕊ⁿ` (Hausdorff)     | unnormalized `(n-k)`-dim `μH`       | `1 / (12 · 4ⁿ · 3ᵏ)`       |
 | Gaussian space `(ℝⁿ, γₙ)`         | measure of every `t`-neighbourhood  | same for `ℝⁿ⁻ᵏ ⊂ ℝⁿ`       |
 | open unit cube `(0,1)ⁿ`           | Minkowski content                   | `1`                        |
 | ball of radius `R` in `ℝⁿ`        | Minkowski content                   | `vol B^{n-k}(R)` in `ℝⁿ⁻ᵏ` |
@@ -22,8 +22,9 @@ This file states nine of them; `Solution.lean` proves them all.
 
 References: Gromov (2003) and Memarian (arXiv:0911.3972) based on Klartag for the sphere; Gromov (2003, §1.2)
 for the Hausdorff waist problem on the sphere (where the sharp constant vol(𝕊ⁿ⁻ᵏ) was conjectured), for which
-an explicit positive lower bound is proved via Akopyan's modification of Klartag's argument
-(arXiv:1608.04121) combining localization with Frostman measures and hemispherical projection;
+an explicit positive lower bound on the unnormalized Hausdorff measure `μH[n - k]` is proved via Akopyan's
+modification of Klartag's argument (arXiv:1608.04121) combining localization with Frostman measures and
+hemispherical projection;
 Gromov and Klartag (arXiv:1608.04121) for the Gaussian space and the cube;
 Akopyan–Karasev (arXiv:1608.06279) for the Euclidean ball, ellipsoid, and box;
 Akopyan–Karasev (arXiv:1702.07513) for the spherical and hyperbolic balls.
@@ -104,10 +105,18 @@ theorem sphere_waist {n k : ℕ} (hk : k ≤ n) (f : S n → E k) (hf : Continuo
     ∃ y, ∀ t > 0, sphereVol n (nbhd angle (equator n k) t) ≤ sphereVol n (nbhd angle (f ⁻¹' {y}) t) := by
   sorry
 
-/-- **Explicit Hausdorff-measure lower bound on spherical fibers** (Akopyan modification of Klartag's argument).
+/-- **Explicit unnormalized Hausdorff-measure lower bound on spherical fibers**
+(Akopyan modification of Klartag's argument).
 For every continuous `f : 𝕊ⁿ → ℝᵏ` with `1 ≤ k ≤ n`, there exists a fibre whose
-`(n - k)`-dimensional Hausdorff measure is bounded below by the explicit positive constant
-`1 / (12 · 4ⁿ · 3ᵏ)`.
+unnormalized `(n - k)`-dimensional Hausdorff measure `μH[n - k]` (in the chordal metric induced from
+`ℝⁿ⁺¹`) is bounded below by the explicit positive constant `1 / (12 · 4ⁿ · 3ᵏ)`.
+
+Here `μH[d]` (`MeasureTheory.Measure.hausdorffMeasure d`) is Mathlib's unnormalized Hausdorff measure,
+defined directly from coverings via `∑ (ediam Sᵢ) ^ d` without the unit-ball normalization factor
+`ω_d / 2^d = vol(B^d(1/2))` (for instance, in dimension `d = 2` the conventionally normalized
+Hausdorff measure is `(π / 4) · μH[2]`). Multiplying by `ω_{n-k} / 2^{n-k}` yields the corresponding
+explicit positive lower bound for conventionally normalized Hausdorff measure; moreover, since geodesic
+distance on `𝕊ⁿ` is at least chordal distance, the geodesic Hausdorff measure is at least as large.
 
 Gromov (2003, §1.2) conjectured the sharp lower bound `vol 𝕊ⁿ⁻ᵏ` for the Hausdorff measure of fibers.
 While the sharp constant remains open for `1 < k < n`, this theorem establishes an explicit, positive

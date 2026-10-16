@@ -4,15 +4,19 @@ public import RequestProject.Waists.Defs
 public import RequestProject.Klartag.FlatHausdorff
 
 /-!
-# Explicit Hausdorff-measure lower bound on spherical fibers
+# Explicit unnormalized Hausdorff-measure lower bound on spherical fibers
 
 For every continuous `f : 𝕊ⁿ → ℝᵏ`, `1 ≤ k ≤ n`, some fibre satisfies
 `μH[n - k] (f⁻¹(y)) ≥ 1 / (12 · 4ⁿ · 3ᵏ)` (`sphere_hausdorff_waist`).
 Gromov (2003, §1.2) conjectured the sharp lower bound `vol(𝕊ⁿ⁻ᵏ)`; while the sharp constant remains
 open for `1 < k < n`, this module establishes an explicit positive lower bound independent of `f`.
 
-Here `μH` is the Hausdorff measure of the sphere `S n` with its own (chordal, i.e. induced from
-`ℝⁿ⁺¹`) metric; the geodesic distance is larger, so its Hausdorff measure is larger as well.
+Here `μH[d]` (`MeasureTheory.Measure.hausdorffMeasure d`) is Mathlib's **unnormalized** `d`-dimensional
+Hausdorff measure (defined directly from coverings via `∑ (ediam Sᵢ) ^ d` without the unit-ball
+normalization factor `ω_d / 2^d = vol(B^d(1/2))`, e.g. `π / 4` when `d = 2`) on the sphere `S n`
+equipped with its chordal metric induced from `ℝⁿ⁺¹`. Multiplying by `ω_{n-k} / 2^{n-k}` gives the
+corresponding positive lower bound for conventionally normalized Hausdorff measure, and since the
+geodesic distance is at least the chordal distance, the geodesic Hausdorff measure is at least as large.
 
 Proof: using Akopyan's modification of Klartag's argument, the upper hemisphere is the
 graph `x ↦ (x, √(1 - ‖x‖²))` over the unit ball `Bⁿ`, and the projection `ℝⁿ⁺¹ → ℝⁿ` forgetting the
@@ -88,7 +92,7 @@ theorem hemiGraph_mem_sphere {n : ℕ} {x : E n} (hx : x ∈ closedBall (0 : E n
   rw [mem_sphere_zero_iff_norm]
   exact norm_hemiGraph (by simpa using hx)
 
-/-- The explicit constant of the Hausdorff-measure fibre bound for the unit ball. -/
+/-- The explicit constant of the unnormalized Hausdorff-measure fibre bound for the unit ball. -/
 theorem fiberConst_unitBall {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) :
     Klartag.fiberConst n k (closedBall (0 : E n) 1) = ((12 : ℝ≥0∞) * 4 ^ n * 3 ^ k)⁻¹ := by
   haveI : Nontrivial (E n) := by
@@ -119,11 +123,13 @@ theorem fiberConst_unitBall {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) :
   congr 1
   exact_mod_cast h2
 
-/-- **Explicit Hausdorff-measure lower bound on spherical fibers.**  For every continuous
-`f : 𝕊ⁿ → ℝᵏ` with `1 ≤ k ≤ n` there is `y` whose fibre has `(n - k)`-dimensional Hausdorff measure
-at least `1 / (12 · 4ⁿ · 3ᵏ)`.  (Motivated by Gromov's waist problem; Akopyan modification of
-Klartag's argument; Gromov conjectured the sharp constant `vol 𝕊ⁿ⁻ᵏ`, while this theorem establishes
-an explicit positive lower bound.) -/
+/-- **Explicit unnormalized Hausdorff-measure lower bound on spherical fibers.**  For every
+continuous `f : 𝕊ⁿ → ℝᵏ` with `1 ≤ k ≤ n` there is `y` whose fibre has unnormalized
+`(n - k)`-dimensional Hausdorff measure `μH[n - k]` (defined from `(ediam Sᵢ)^{n-k}` without the
+unit-ball normalization factor `ω_{n-k} / 2^{n-k}`, in the chordal metric on `𝕊ⁿ`) at least
+`1 / (12 · 4ⁿ · 3ᵏ)`.  (Motivated by Gromov's waist problem; Akopyan modification of Klartag's
+argument; Gromov conjectured the sharp constant `vol 𝕊ⁿ⁻ᵏ`, while this theorem establishes an
+explicit positive lower bound.) -/
 theorem sphere_hausdorff_waist {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) (f : S n → E k)
     (hf : Continuous f) :
     ∃ y, ((12 : ℝ≥0∞) * 4 ^ n * 3 ^ k)⁻¹ ≤ μH[((n - k : ℕ) : ℝ)] (f ⁻¹' {y}) := by

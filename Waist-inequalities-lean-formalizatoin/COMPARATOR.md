@@ -14,7 +14,7 @@ This repository uses [Comparator](https://github.com/leanprover/comparator) to m
 | # | Declaration in `namespace Waists` | Mathematical Statement | Classical Reference |
 |---|---|---|---|
 | 1 | `sphere_waist` | Waist of the round sphere $\mathbb{S}^n$ (tubular volume) | Gromov (2003); Memarian (arXiv:0911.3972) based on Klartag |
-| 2 | `sphere_hausdorff_waist` | Explicit Hausdorff bound on $\mathbb{S}^n$ ($\mathcal{H}^{n-k} \ge \frac{1}{12 \cdot 4^n \cdot 3^k}$) | Akopyan modification of Klartag's argument (motivated by Gromov 2003) |
+| 2 | `sphere_hausdorff_waist` | Explicit unnormalized Hausdorff bound on $\mathbb{S}^n$ ($\mu_H[n-k] \ge \frac{1}{12 \cdot 4^n \cdot 3^k}$) | Akopyan modification of Klartag's argument (motivated by Gromov 2003) |
 | 3 | `gauss_waist` | Gaussian waist inequality on $(\mathbb{R}^n, \gamma_n)$ | Gromov (2003); Klartag (arXiv:1608.04121) |
 | 4 | `cube_waist` | Waist of the unit cube $(0,1)^n$ (Minkowski content $\ge 1$) | Klartag (arXiv:1608.04121) |
 | 5 | `ball_waist` | Waist of the Euclidean ball $B^n(R)$ | Akopyan–Karasev (arXiv:1608.06279) |

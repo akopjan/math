@@ -1,6 +1,6 @@
-# Lower Bound on the Hausdorff Measure of a Fiber (Flat Measure on a Convex Body)
+# Lower Bound on the Unnormalized Hausdorff Measure of a Fiber (Flat Measure on a Convex Body)
 
-Headline theorem (`RequestProject/Klartag/FlatHausdorff.lean`):
+Headline theorem (`RequestProject/Klartag/FlatHausdorff.lean`), stated for Mathlib's unnormalized Hausdorff measure `μH[d]` (defined via $\sum (\mathrm{ediam}\, S_i)^d$ without the unit-ball normalization factor $\omega_d / 2^d$):
 
 ```lean
 theorem Klartag.hausdorffMeasure_fiber_lower_bound {n ℓ : ℕ} (hℓ : 1 ≤ ℓ) (hℓn : ℓ < n)
@@ -17,7 +17,7 @@ c(n,\ell,K)=\frac{\mathrm{vol}(K)}{12\cdot 4^{n}\,(\mathrm{diam}K+1)^{\ell}\,\ma
 
 Checking `#print axioms` verifies that it depends only on `propext`, `Classical.choice`, and `Quot.sound`.
 
-*The Hausdorff-measure bounds on fibers for continuous maps via atomic center measures, discrete Frostman inequalities, and Prokhorov compactness are obtained via Akopyan's modification of Klartag's argument.*
+*The unnormalized Hausdorff-measure bounds on fibers for continuous maps via atomic center measures, discrete Frostman inequalities, and Prokhorov compactness are obtained via Akopyan's modification of Klartag's argument.*
 
 ## 1. Where Localization Separates from the Neighborhood Estimate
 
