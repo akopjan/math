@@ -6,9 +6,9 @@ project:
   description: >-
     Formalization of waist inequalities for different settings:
     (1) Gromov's waist theorem for the round sphere S^n (the original proof in Memarian arXiv:0911.3972 has gaps; here a spherical adaptation of Klartag's proof is used);
-    (2) The Hausdorff-measure waist of the round sphere S^n with explicit bound
-    H^{n-k}(f^{-1}(y)) >= 1 / (12 * 4^n * 3^k), resolving Gromov's conjecture via
-    Akopyan modification of Klartag's argument (Waists.sphere_hausdorff_waist);
+    (2) An explicit positive lower bound on the (n-k)-dimensional Hausdorff measure of a fiber on the round sphere S^n:
+    H^{n-k}(f^{-1}(y)) >= 1 / (12 * 4^n * 3^k) (motivated by Gromov's 2003 conjecture of the sharp bound vol(S^{n-k}),
+    which remains open for 1 < k < n; proved via Akopyan modification of Klartag's argument, Waists.sphere_hausdorff_waist);
     (3) The Gaussian waist inequality on (R^n, gamma_n) (Gromov 2003, Klartag arXiv:1608.04121);
     (4) The waist of the open unit cube (0,1)^n (Klartag arXiv:1608.04121);
     (5) The waist of the Euclidean ball B^n(R) with arbitrary center and radius (Akopyan-Karasev, arXiv:1608.06279);
@@ -83,7 +83,8 @@ related_formalizations: []
 status:
   scope: >-
     The library proves nine headline waist inequalities completely without sorry:
-    for the round sphere S^n (both tubular neighborhood and Hausdorff measure),
+    for the round sphere S^n (both the sharp tubular neighborhood inequality and an explicit
+    positive Hausdorff-measure lower bound on fibers),
     Gaussian space (R^n, gamma_n), the unit cube (0,1)^n,
     balls in Euclidean, spherical, and hyperbolic spaces, ellipsoids, and boxes/parallelotopes.
     All nine headline results are stated in Challenge.lean and proved in Solution.lean,
@@ -173,13 +174,17 @@ fidelity:
     quasiconcavity (sphereMeasure_inter_tube_quasiconcave) and using continuous selection.
     The equal-volume piece condition in Memarian's Theorem 4 is discarded following Klartag's approach,
     as the global estimate follows by summing local estimates.
+    For the Hausdorff measure of spherical fibers (Waists.sphere_hausdorff_waist), Gromov (2003, §1.2)
+    conjectured the sharp lower bound H^{n-k}(f^{-1}(y)) >= vol(S^{n-k}); the formalization establishes
+    the explicit positive lower bound 1 / (12 * 4^n * 3^k) via Akopyan's modification of Klartag's
+    localization argument, without claiming the sharp constant.
     The topological steps (Borsuk-Ulam and tree Borsuk-Ulam) are proved constructively from combinatorial
     Tucker-type lemmas without requiring external algebraic topology libraries.
 
 review:
   status: "self-assessed"
   reviewers: []
-  notes: "Checked with Lean 4 kernel and NanoDa kernel via Comparator."
+  notes: "Checked with Lean 4 kernel and Comparator."
 
 alignment:
   namespace: "Waists"
@@ -189,17 +194,17 @@ alignment:
       module: "Challenge"
       status: "proved"
       note: "Waist of the round sphere S^n"
-    - source: "Gromov (2003, GAFA 13, §1.2, conjecture); Akopyan modification of Klartag's argument (using Klartag arXiv:1608.04121)"
+    - source: "Akopyan modification of Klartag's argument (using Klartag arXiv:1608.04121); motivated by Gromov (2003, GAFA 13, §1.2, which conjectured the sharp constant vol(S^{n-k}))"
       lean: "Waists.sphere_hausdorff_waist"
       module: "Challenge"
       status: "proved"
-      note: "Hausdorff-measure waist of the round sphere S^n"
+      note: "Explicit positive lower bound 1 / (12 * 4^n * 3^k) on the (n-k)-dimensional Hausdorff measure of a fiber on S^n (without claiming Gromov's conjectured sharp constant vol(S^{n-k}))"
     - source: "Gromov (2003) / Klartag (arXiv:1608.04121), Theorem 1.1"
       lean: "Waists.gauss_waist"
       module: "Challenge"
       status: "proved"
       note: "Gaussian waist theorem"
-    - source: "Klartag (arXiv:1608.04121), Theorem 1.3"
+    - source: "Klartag (arXiv:1608.04121), Theorem 1.4"
       lean: "Waists.cube_waist"
       module: "Challenge"
       status: "proved"

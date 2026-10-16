@@ -63,12 +63,13 @@ maximal-density center is not continuous, for two reasons.
   So this approach proves the lemma only when that arc reaches at least `r` beyond both `x`
   and `y`. That is not the general case.
 
-## Status
+## Historical Status (Now Resolved)
 
-The key lemma is still unproved, and it is the only `sorry` in the proof of Theorem 1.1 for
-`1 < k < n`.
+At the time this note was originally drafted, the key lemma was the only remaining `sorry` in the
+proof of Theorem 1.1 for `1 < k < n`. As noted at the top of this file, `sphereMeasure_inter_tube_quasiconcave`
+has since been completely proved in Lean (`HemisphereCase.lean` and `CapQuasiconcave.lean`), and the
+project is now `sorry`-free.
 
-I also searched numerically for counterexamples on 𝕊² (exact 1-D quadrature with local
-optimization) and on 𝕊³ (Monte Carlo) and found none. Apparent violations from coarse grids
-turned out to be numerical artifacts. These experiments are not formalized and are not a
-verification.
+Prior to the formal proof, numerical searches for counterexamples on 𝕊² (exact 1-D quadrature with local
+optimization) and on 𝕊³ (Monte Carlo) found none; apparent violations from coarse grids
+turned out to be numerical artifacts.

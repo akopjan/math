@@ -20,8 +20,9 @@ This file states nine of them; `Solution.lean` proves them all.
 | ellipsoid with axes `a₁ ≤ … ≤ aₙ` | Minkowski content                   | `a₁ ⋯ a_{n-k} vol B^{n-k}` |
 | box `(0, a₁) × ⋯ × (0, aₙ)`       | Minkowski content                   | `a₁ ⋯ a_{n-k}`             |
 
-References: Gromov (2003) and Memarian (arXiv:0911.3972) based on Klartag for the sphere; Gromov (2003) for the
-Hausdorff waist conjecture on the sphere, resolved via Akopyan modification of Klartag's argument
+References: Gromov (2003) and Memarian (arXiv:0911.3972) based on Klartag for the sphere; Gromov (2003, §1.2)
+for the Hausdorff waist problem on the sphere (where the sharp constant vol(𝕊ⁿ⁻ᵏ) was conjectured), for which
+an explicit positive lower bound is proved via Akopyan's modification of Klartag's argument
 (arXiv:1608.04121) combining localization with Frostman measures and hemispherical projection;
 Gromov and Klartag (arXiv:1608.04121) for the Gaussian space and the cube;
 Akopyan–Karasev (arXiv:1608.06279) for the Euclidean ball, ellipsoid, and box;
@@ -103,9 +104,14 @@ theorem sphere_waist {n k : ℕ} (hk : k ≤ n) (f : S n → E k) (hf : Continuo
     ∃ y, ∀ t > 0, sphereVol n (nbhd angle (equator n k) t) ≤ sphereVol n (nbhd angle (f ⁻¹' {y}) t) := by
   sorry
 
-/-- **Hausdorff waist of the sphere** (Gromov's conjecture; Akopyan modification of Klartag's argument).
+/-- **Explicit Hausdorff-measure lower bound on spherical fibers** (Akopyan modification of Klartag's argument).
 For every continuous `f : 𝕊ⁿ → ℝᵏ` with `1 ≤ k ≤ n`, there exists a fibre whose
-`(n - k)`-dimensional Hausdorff measure is at least `1 / (12 · 4ⁿ · 3ᵏ)`.
+`(n - k)`-dimensional Hausdorff measure is bounded below by the explicit positive constant
+`1 / (12 · 4ⁿ · 3ᵏ)`.
+
+Gromov (2003, §1.2) conjectured the sharp lower bound `vol 𝕊ⁿ⁻ᵏ` for the Hausdorff measure of fibers.
+While the sharp constant remains open for `1 < k < n`, this theorem establishes an explicit, positive
+lower bound depending only on `n` and `k`, without claiming the sharp constant of Gromov's conjecture.
 
 Unlike the tubular neighborhood estimate (`sphere_waist`), this provides an unconditional lower bound
 on the Hausdorff measure itself, which does not follow from tubular limits because Hausdorff measure

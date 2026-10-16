@@ -1,7 +1,7 @@
 # Waist Inequalities in Lean 4
 
 A *waist inequality* states that for every continuous map $f : X \to \mathbb{R}^k$, there exists a fiber $f^{-1}(y)$ whose size (measured by tubular neighborhood volume, lower Minkowski content, or Hausdorff measure) is bounded from below.
-This project formalizes nine waist inequalities: for the round sphere (both tubular neighborhood volume and $(n-k)$-dimensional Hausdorff measure), Gaussian space, the unit cube, balls in Euclidean, spherical, and hyperbolic spaces, ellipsoids, and boxes/parallelotopes.
+This project formalizes nine waist inequalities: for the round sphere (both the sharp tubular neighborhood inequality and an explicit positive lower bound on the $(n-k)$-dimensional Hausdorff measure of a fiber), Gaussian space, the unit cube, balls in Euclidean, spherical, and hyperbolic spaces, ellipsoids, and boxes/parallelotopes.
 
 ## Main Results and Formulations
 
@@ -10,7 +10,7 @@ The project formalizes nine headline waist inequalities, stated in [`Challenge.l
 | Theorem | Space $X$ | Fiber size lower bound | Reference |
 |---|---|---|---|
 | `sphere_waist` | Round sphere $\mathbb{S}^n$ | Equator $\mathbb{S}^{n-k}$ (volume of every $t$-neighborhood) | M. Gromov (2003); Y. Memarian (arXiv:0911.3972) based on Klartag |
-| `sphere_hausdorff_waist` | Round sphere $\mathbb{S}^n$ | $\frac{1}{12 \cdot 4^n \cdot 3^k}$ ($(n-k)$-dim Hausdorff measure $\mathcal{H}^{n-k}$) | M. Gromov (2003, conjecture); Akopyan modification of Klartag's argument |
+| `sphere_hausdorff_waist` | Round sphere $\mathbb{S}^n$ | $\frac{1}{12 \cdot 4^n \cdot 3^k}$ ($(n-k)$-dim Hausdorff measure $\mathcal{H}^{n-k}$) | Explicit positive bound (motivated by Gromov 2003); Akopyan modification of Klartag |
 | `gauss_waist` | Gaussian space $(\mathbb{R}^n, \gamma_n)$ | $\mathbb{R}^{n-k}$ (Gaussian measure of every $t$-neighborhood) | M. Gromov (2003); B. Klartag (arXiv:1608.04121) |
 | `cube_waist` | Open unit cube $(0,1)^n$ | $1$ (Minkowski content) | B. Klartag (arXiv:1608.04121) |
 | `ball_waist` | Euclidean ball $B^n(R) \subset \mathbb{R}^n$ | $\mathrm{vol} B^{n-k}(R)$ in $\mathbb{R}^{n-k}$ | A. Akopyan, R. Karasev (arXiv:1608.06279) |
@@ -34,11 +34,14 @@ theorem sphere_waist {n k : ℕ} (hk : k ≤ n) (f : S n → E k) (hf : Continuo
 
 ---
 
-### 2. Hausdorff Waist of the Sphere (`sphere_hausdorff_waist`)
+### 2. Explicit Hausdorff-Measure Lower Bound on the Sphere (`sphere_hausdorff_waist`)
 
-**Theorem** (M. Gromov, 2003, conjecture; Akopyan modification of Klartag's argument):
+**Theorem** (Akopyan modification of Klartag's argument; motivated by Gromov, 2003):
 For every continuous map $f : \mathbb{S}^n \to \mathbb{R}^k$ ($1 \le k \le n$), there exists a fiber whose $(n-k)$-dimensional Hausdorff measure is bounded below by an explicit positive constant:
 $$\mathcal{H}^{n-k}(f^{-1}(y)) \ge \frac{1}{12 \cdot 4^n \cdot 3^k}.$$
+
+> [!NOTE]
+> Gromov (2003, §1.2) conjectured the sharp lower bound $\mathcal{H}^{n-k}(f^{-1}(y)) \ge \mathrm{vol}(\mathbb{S}^{n-k})$. The sharp constant remains open for $1 < k < n$; the theorem formalized here establishes an explicit positive lower bound independent of $f$, without claiming to achieve Gromov's conjectured sharp constant.
 
 ```lean
 theorem sphere_hausdorff_waist {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) (f : S n → E k)

@@ -4,10 +4,12 @@ public import RequestProject.Waists.Defs
 public import RequestProject.Klartag.FlatHausdorff
 
 /-!
-# Hausdorff-measure waist of the sphere
+# Explicit Hausdorff-measure lower bound on spherical fibers
 
 For every continuous `f : 𝕊ⁿ → ℝᵏ`, `1 ≤ k ≤ n`, some fibre satisfies
 `μH[n - k] (f⁻¹(y)) ≥ 1 / (12 · 4ⁿ · 3ᵏ)` (`sphere_hausdorff_waist`).
+Gromov (2003, §1.2) conjectured the sharp lower bound `vol(𝕊ⁿ⁻ᵏ)`; while the sharp constant remains
+open for `1 < k < n`, this module establishes an explicit positive lower bound independent of `f`.
 
 Here `μH` is the Hausdorff measure of the sphere `S n` with its own (chordal, i.e. induced from
 `ℝⁿ⁺¹`) metric; the geodesic distance is larger, so its Hausdorff measure is larger as well.
@@ -117,10 +119,11 @@ theorem fiberConst_unitBall {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) :
   congr 1
   exact_mod_cast h2
 
-/-- **Hausdorff-measure waist of the sphere.**  For every continuous `f : 𝕊ⁿ → ℝᵏ` with
-`1 ≤ k ≤ n` there is `y` whose fibre has `(n - k)`-dimensional Hausdorff measure at least
-`1 / (12 · 4ⁿ · 3ᵏ)`.  (Conjectured by Gromov; Akopyan modification of Klartag's argument;
-the sharp constant conjectured by Gromov is `vol 𝕊ⁿ⁻ᵏ`.) -/
+/-- **Explicit Hausdorff-measure lower bound on spherical fibers.**  For every continuous
+`f : 𝕊ⁿ → ℝᵏ` with `1 ≤ k ≤ n` there is `y` whose fibre has `(n - k)`-dimensional Hausdorff measure
+at least `1 / (12 · 4ⁿ · 3ᵏ)`.  (Motivated by Gromov's waist problem; Akopyan modification of
+Klartag's argument; Gromov conjectured the sharp constant `vol 𝕊ⁿ⁻ᵏ`, while this theorem establishes
+an explicit positive lower bound.) -/
 theorem sphere_hausdorff_waist {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) (f : S n → E k)
     (hf : Continuous f) :
     ∃ y, ((12 : ℝ≥0∞) * 4 ^ n * 3 ^ k)⁻¹ ≤ μH[((n - k : ℕ) : ℝ)] (f ⁻¹' {y}) := by
