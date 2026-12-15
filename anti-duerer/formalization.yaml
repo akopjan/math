@@ -1,0 +1,278 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Anti-Dürer Theorem"
+  description: >-
+    The Anti-Dürer conjecture, proposed by Nikolai Dolbilin in 2006,
+    states that for every natural number n there exists a convex
+    polyhedron that cannot be unfolded along its edges into at most
+    n nonoverlapping pieces.
+    Building on Robert D. Barish's counterexample to Dürer's conjecture,
+    we prove the Anti-Dürer conjecture in Lean and show that
+    4393 * ceil(n/24) + 1 vertices suffice for n >= 1.
+    For n = 1, Erik Demaine's construction improves this bound to
+    70 vertices. All vertices can be chosen to have rational coordinates.
+  authors: ["Arseniy Akopyan"]
+  responsible_maintainers: ["Arseniy Akopyan"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.MG", "cs.CG"]
+  msc2020: ["52B10", "52B05", "05C10", "68V20"]
+
+sources:
+  - title: "Convex amplification of a certified local non-unfolding obstruction"
+    type: "original-proof"
+    relationship: "other"
+    note: >-
+      The replication and component-counting argument is presented in this
+      development. This description makes no claim of priority or external
+      human review. It uses the fully formalized Barish local obstruction
+      identified below; that result is proved in the included source, not
+      assumed as an additional axiom.
+  - title: "Problem A.4, B. Point 1: the anti-Dürer conjecture"
+    authors: ["Nikolay P. Dolbilin"]
+    contributors:
+      - name: "Nikolay P. Dolbilin"
+        role: "problem-proposer"
+    id: "https://aimath.org/WWN/polyhedralcomb/polyhedralcomb.pdf"
+    type: "workshop problem list"
+    location: "Rigidity and Polyhedral Combinatorics, AIM, 3–7 December 2007, p. 4"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Dolbilin's contribution dates the proposal to 2006 and asks for
+      unboundedness of the minimum number of unfolding components.
+  - title: "Anti-Dürer conjecture for non-convex polyhedra"
+    authors: ["A. A. Glazyrin", "A. S. Tarasov"]
+    id: "doi:10.1070/RM2009v064n03ABEH004623"
+    type: "article"
+    location: "Russian Mathematical Surveys 64 (2009), no. 3, 573–574"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Proves the nonconvex counterpart for polyhedra with convex faces."
+  - title: "Polyhedra with no natural unfoldings"
+    authors: ["A. S. Tarasov"]
+    id: "doi:10.1070/rm1999v054n03ABEH000171"
+    type: "article"
+    location: "Russian Mathematical Surveys 54 (1999), no. 3, 656–657"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Earlier nonconvex examples with convex faces."
+  - title: "Ununfoldable polyhedra with convex faces"
+    authors:
+      - "Marshall Bern"
+      - "Erik D. Demaine"
+      - "David Eppstein"
+      - "Eric Kuo"
+      - "Andrea Mantler"
+      - "Jack Snoeyink"
+    id: "doi:10.1016/S0925-7721(02)00091-3"
+    type: "article"
+    location: "Computational Geometry 24 (2003), no. 2, 51–62"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Nonconvex examples with convex faces, including one with 36 triangular faces."
+  - title: "Ununfoldable polyhedra with 6 vertices or 6 faces"
+    authors:
+      - "Hugo A. Akitaya"
+      - "Erik D. Demaine"
+      - "David Eppstein"
+      - "Tomohiro Tachi"
+      - "Ryuhei Uehara"
+    id: "doi:10.1016/j.comgeo.2021.101857"
+    type: "article"
+    location: "Computational Geometry 103 (2022), article 101857"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      The six-vertex and six-face examples are geometrically nonconvex and
+      include concave faces. Their topological convexity does not make them
+      convex polyhedra in the sense of this challenge. They do not supply a
+      six-vertex bound here.
+  - title: "Convex polytopes with convex nets"
+    authors: ["G. C. Shephard"]
+    id: "doi:10.1017/S0305004100051860"
+    type: "article"
+    location: "Math. Proc. Cambridge Philos. Soc. 78 (1975), no. 3, 389–403"
+    relationship: "background"
+    author_endorsement: "n/a"
+  - title: "Geometric Folding Algorithms: Linkages, Origami, Polyhedra"
+    authors: ["Erik D. Demaine", "Joseph O'Rourke"]
+    id: "doi:10.1017/CBO9780511735172"
+    type: "book"
+    location: "Cambridge University Press, 2007, Part III"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+  - title: "Affine unfoldings of convex polyhedra"
+    authors: ["Mohammad Ghomi"]
+    id: "doi:10.2140/gt.2014.18.3055"
+    type: "article"
+    location: "Geometry & Topology 18 (2014), no. 5, 3055–3090"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "A suitable affine stretching makes every convex polyhedron unfoldable."
+  - title: "Edge-Unfolding Nearly Flat Convex Caps"
+    authors: ["Joseph O'Rourke"]
+    id: "doi:10.4230/LIPIcs.SoCG.2018.64"
+    type: "article"
+    location: "SoCG 2018, LIPIcs 99, 64:1–64:14"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "The positive theorem requires acute triangulation; the present cells do not."
+  - title: "Durer-Counterexample-Lean4: convex polyhedra with no edge unfolding"
+    authors: ["Robert D. Barish"]
+    id: "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/tree/132dd0d232c418237538c28371c514cc646e8d7a"
+    type: "Lean source repository"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Source of the 71-vertex, 137-triangle local obstruction and its exact
+      geometric and propositional certificates. The FlatDurer proof modules
+      are included unchanged at the pinned commit. Barish is credited for this
+      substantive proof dependency, separately from the new amplification.
+
+  - title: "Ununfoldable Convex Polyhedra: More Counterexamples to Dürer's Conjecture"
+    authors: ["Erik D. Demaine"]
+    id: "https://github.com/edemaine/ununfoldable-convex/tree/4b8b13921afae12db4207e5b34499f81e5137086"
+    type: "Lean source repository"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Substantive source of the seventy-vertex witness used when n=1.
+      The selected Tet70ZeroDeg3 proof and its complete 68-module dependency
+      closure are included unchanged and have been rebuilt under the pinned
+      source toolchain. It proves existence of a rational convex polyhedron
+      with 70 genuine vertices, 136 triangular facets, and no net in the
+      relaxed overlap convention. Demaine credits Shiota and Kamata's
+      two-strong/two-weak arrangement; his cap templates and Lean proof supply
+      the imported result. Other smaller examples in that repository are
+      cited as related work, not as further imported proof dependencies.
+      Its 28-vertex cap has a different footprint from the template used in
+      the present amplification. No optimality claim is made.
+  - title: "Convex Ununfoldable Polyhedra"
+    authors: ["Takumi Shiota", "Tonan Kamata"]
+    id: "doi:10.5281/zenodo.25008386"
+    type: "software and proof archive"
+    location: "Version 1.0.0, 9 December 2026"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      A computer-assisted whole-solid proof for a rational convex polyhedron
+      with 70 vertices and 88 polygonal facets, at the fixed height factor
+      2^-528. This proof does not use Lean.
+
+related_formalizations:
+  - id: "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/tree/132dd0d232c418237538c28371c514cc646e8d7a"
+    relationship: "builds-on"
+    note: >-
+      Pinned upstream commit, 13 December 2026. The unmodified FlatDurer proof
+      library supplies the local certified obstruction. AntiDurer adds ordinary
+      polygonal facets, a genuine minimum, geometric realization, rational
+      replication, component counting, quantitative bounds, and semantic bridges.
+  - id: "https://github.com/edemaine/ununfoldable-convex/tree/4b8b13921afae12db4207e5b34499f81e5137086"
+    relationship: "builds-on"
+    note: >-
+      The unchanged Tet70ZeroDeg3 source and its selected dependency closure
+      supply the seventy-vertex case. The DemaineCompatibility and Demaine70
+      modules transfer its no-net theorem to the present maximal-facet sheet
+      minimum and geometric polyhedron representation. The two developments'
+      underlying rigid-development and overlap predicates agree definitionally.
+
+status:
+  scope: >-
+    The three standalone Challenge statements have corresponding proofs in
+    Solution.lean. Challenge placeholders are deliberate and are never imported
+    by the Solution. There are no definition holes: fixed definition bodies are
+    compared recursively. Detailed local verification outcomes and environmental
+    limitations are recorded in VERIFICATION.md.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "AntiDurer.unbounded_sheet_number"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "AntiDurer.rational_vertex_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "AntiDurer.finite_sheet_number"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+
+fidelity:
+  divergences: >-
+    The conclusion is for bounded full-dimensional convex polyhedra in ordinary
+    Euclidean three-space. Every facet is included, and the displayed finite set
+    consists of actual extreme points. Sheets are connected rigid planar layouts
+    of whole facets with disjoint interiors. Boundary contacts, reflected faces,
+    and cycles of retained hinges are allowed. Every ordinary edge unfolding
+    supplies such data, so the lower bound also applies to more restrictive
+    conventions. A separate strict predicate imposes a boundary-identification
+    condition but does not assert disk topology; no equality with a disk-unfolding
+    minimum is claimed. Rationality is existential; no bound on coordinate
+    denominators is supplied. The finite local obstruction is computer-assisted.
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6 Astra Pro"]
+      framework: "ChatGPT"
+      tool_setup: >-
+        Parallel mathematical and semantic analysis, Lean 4.35.0-rc2 and pinned
+        Mathlib, local source compilation, axiom inspection, proof export,
+        fresh Lean kernel replay, and independent proof checkers. The exact
+        completed checks are listed in VERIFICATION.md.
+      prompting_notes: >-
+        The user requested the anti-Dürer theorem, Lean formalization, a clear
+        standalone English Palomar challenge, attribution to Arseniy Akopyan,
+        relevant historical references, and an improved vertex bound.
+  notes: >-
+    Prepared by Arseniy Akopyan with AI-assisted mathematical and Lean development.
+    The imported Barish proof has its own authorship and automation provenance,
+    retained in provenance/upstream_formalization.yaml.txt. Demaine's selected
+    source is independently attributed and kept unchanged. The generation of
+    these imported certificates is not represented as work performed in this
+    session; their source compilation and proof replay are separate checks.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["GPT-6 Astra Pro: independent semantic and proof audits"]
+  notes: >-
+    Independent agent reviews checked the geometric meaning of facets, rigid
+    developments, genuine vertices, all-facet coverage, the minimum and its
+    representation invariance, the placement argument, and component counting.
+    This is not external human peer review or Palomar acceptance. Local kernel
+    checks and any blocked workflow steps are reported explicitly in
+    VERIFICATION.md. No public submission or repository push has been made.
+
+alignment:
+  namespace: "AntiDurer"
+  statements:
+    - source: "Dolbilin's unboundedness question for convex polyhedra"
+      lean: "AntiDurer.unbounded_sheet_number"
+      module: "Solution"
+      status: "proved"
+    - source: "Quantitative rational construction in this development"
+      lean: "AntiDurer.rational_vertex_bound"
+      module: "Solution"
+      status: "proved"
+    - source: "Existence of the sheet minimum"
+      lean: "AntiDurer.finite_sheet_number"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  Prepared by Arseniy Akopyan. Robert D. Barish's local obstruction and certified
+  Lean development are essential dependencies. Erik D. Demaine's certified
+  seventy-vertex example improves the first positive case, using the
+  two-strong/two-weak arrangement of Takumi Shiota and Tonan Kamata. The problem
+  is due to Nikolay P. Dolbilin; Glazyrin and Tarasov proved the earlier nonconvex
+  counterpart. The project uses Lean 4, Mathlib, and the Palomar Challenge/Solution
+  format.

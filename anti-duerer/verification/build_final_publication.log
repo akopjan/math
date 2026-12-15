@@ -1,0 +1,843 @@
+COMMAND: lake build Challenge Solution AntiDurer Durer
+START UTC: 2026-12-15T18:33:13.687163+00:00
+⚠ [2422/2427] Built Challenge (1.7s)
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:172:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+⚠ [3163/3178] Replayed AntiDurer.Embedding
+warning: AntiDurer/Embedding.lean:55:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:61:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:69:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:106:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:109:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:133:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:154:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/Embedding.lean:183:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3190/3227] Replayed FlatDurer.AllAxes.FaceList
+warning: FlatDurer/AllAxes/FaceList.lean:153:62: Variable name `hFS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hFS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3192/3227] Replayed FlatDurer.AllAxes.Stereo
+warning: FlatDurer/AllAxes/Stereo.lean:146:69: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3195/3227] Replayed AntiDurer.Similarity
+warning: AntiDurer/Similarity.lean:83:4: This simp argument is unused:
+  PiLp.toLp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [det3, inner_three, crossE, PiLp.smul_apply, smul_eq_mul, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val_two, Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: AntiDurer/Similarity.lean:130:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3268/3277] Replayed FlatDurer.AllAxes.ConstructionDefs
+warning: FlatDurer/AllAxes/ConstructionDefs.lean:170:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FlatDurer/AllAxes/ConstructionDefs.lean:171:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FlatDurer/AllAxes/ConstructionDefs.lean:173:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FlatDurer/AllAxes/ConstructionDefs.lean:174:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FlatDurer/AllAxes/ConstructionDefs.lean:273:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3273/3303] Replayed FlatDurer.AllAxes.Proof_ax_protected
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:309:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:311:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:313:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:315:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:335:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:337:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:339:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:351:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:361:114: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:309:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:311:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:313:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:315:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:335:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:337:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:339:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:351:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:361:114: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:353:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:355:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:357:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: FlatDurer/AllAxes/Proof_ax_protected.lean:359:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3274/3303] Replayed FlatDurer.AllAxes.PointInjBase
+warning: FlatDurer/AllAxes/PointInjBase.lean:160:54: exponent 296 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3276/3303] Replayed FlatDurer.AllAxes.Proof_ax_protected_final
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:18:13: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:18:18: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:18:23: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:18:25: Variable name `t'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:19:13: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:19:18: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:20:14: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:20:19: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:21:14: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_protected_final.lean:21:19: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3278/3303] Replayed FlatDurer.AllAxes.Proof_ax_isFace_cells_Geom
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells_Geom.lean:241:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sub_self, mul_zero, add_zero, neg_zero, zero_div] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3282/3303] Replayed FlatDurer.AllAxes.Proof_ax_isFace_cells_Star
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells_Star.lean:100:5: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells_Star.lean:135:21: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells_Star.lean:135:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3283/3303] Replayed FlatDurer.AllAxes.Proof_ax_isFace_cells
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells.lean:42:63: This simp argument is unused:
+  dual1_a2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_right, real_inner_smul_right, dual1_a1, dual1_n, dual2_a1, dual2_a2, dual2_n,
+    inner_cross_left, inner_cross_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells.lean:42:73: This simp argument is unused:
+  dual1_n
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_right, real_inner_smul_right, dual1_a1, dual1_a2, dual2_a1, dual2_a2, dual2_n,
+    inner_cross_left, inner_cross_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells.lean:42:82: This simp argument is unused:
+  dual2_a1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_right, real_inner_smul_right, dual1_a1, dual1_a2, dual1_n, dual2_a2, dual2_n,
+    inner_cross_left, inner_cross_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells.lean:43:14: This simp argument is unused:
+  dual2_n
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_right, real_inner_smul_right, dual1_a1, dual1_a2, dual1_n, dual2_a1, dual2_a2,
+    inner_cross_left, inner_cross_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FlatDurer/AllAxes/Proof_ax_isFace_cells.lean:262:4: exponent 336 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3285/3303] Replayed FlatDurer.AllAxes.GeoAux
+warning: FlatDurer/AllAxes/GeoAux.lean:50:54: exponent 297 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3286/3303] Replayed AntiDurer.VerticalGeometry
+warning: AntiDurer/VerticalGeometry.lean:375:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:377:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:379:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:381:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:401:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:403:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:405:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:417:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:427:112: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AntiDurer/VerticalGeometry.lean:375:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:377:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:379:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:381:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:401:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:403:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:405:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:417:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:427:112: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AntiDurer/VerticalGeometry.lean:419:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/VerticalGeometry.lean:421:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/VerticalGeometry.lean:423:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: AntiDurer/VerticalGeometry.lean:425:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3364/3396] Replayed FlatDurer.Analysis.Frames
+warning: FlatDurer/Analysis/Frames.lean:327:62: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3365/3396] Replayed FlatDurer.Analysis.FirstOrder
+warning: FlatDurer/Analysis/FirstOrder.lean:68:38: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3369/3396] Replayed FlatDurer.Analysis.Witness
+warning: FlatDurer/Analysis/Witness.lean:339:63: exponent 34236 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3370/3396] Replayed FlatDurer.Analysis.HubWitness
+warning: FlatDurer/Analysis/HubWitness.lean:596:35: exponent 34272 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3376/3423] Replayed FlatDurer.Analysis.Main
+warning: FlatDurer/Analysis/Main.lean:34:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3379/3423] Replayed FlatDurer.AllAxes.LemmaP.Basic
+warning: FlatDurer/AllAxes/LemmaP/Basic.lean:50:30: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/LemmaP/Basic.lean:50:43: Variable name `hη` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3385/3423] Replayed FlatDurer.AllAxes.Proof_LinearFrames
+warning: FlatDurer/AllAxes/Proof_LinearFrames.lean:235:63: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3386/3423] Replayed FlatDurer.AllAxes.Proof_LinearFirstOrder
+warning: FlatDurer/AllAxes/Proof_LinearFirstOrder.lean:53:39: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FlatDurer/AllAxes/Proof_LinearFirstOrder.lean:318:43: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3387/3423] Replayed FlatDurer.AllAxes.Proof_LinearEdge
+warning: FlatDurer/AllAxes/Proof_LinearEdge.lean:295:46: exponent 34400 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3388/3423] Replayed FlatDurer.AllAxes.Proof_LinearHub
+warning: FlatDurer/AllAxes/Proof_LinearHub.lean:566:35: exponent 34406 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3419/3448] Replayed AntiDurer.Counting
+warning: AntiDurer/Counting.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3420/3448] Replayed AntiDurer.Sheets
+warning: AntiDurer/Sheets.lean:154:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AntiDurer/Sheets.lean:160:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AntiDurer/Sheets.lean:163:17: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: AntiDurer/Sheets.lean:268:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3422/3448] Replayed AntiDurer.Minimum
+warning: AntiDurer/Minimum.lean:56:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: AntiDurer/Minimum.lean:56:43: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3562/3565] Built Durer.Defs (2.1s)
+✔ [3564/3566] Built AntiDurer.DemaineCompatibility (2.1s)
+✔ [3565/3568] Built Durer.Polytope (54s)
+✔ [3566/3569] Built Durer.Forest.Graph (7.0s)
+✔ [3567/3569] Built Durer.Forest (43s)
+✔ [3568/3579] Built Durer.Lrat (629ms)
+✔ [3608/3615] Built Durer.Finite3DCapBridge.TetCongruence (13s)
+✔ [3609/3616] Built Durer.Finite3D.Rigid2D (73s)
+✔ [3610/3619] Built Durer.Asymptotic.FlatCap (26s)
+✔ [3611/3619] Built Durer.Interval (16s)
+✔ [3612/3620] Built Durer.Asymptotic.Frames (54s)
+✔ [3613/3620] Built Durer.Finite3D.RotationProduct (6.6s)
+✔ [3614/3621] Built Durer.Asymptotic.Witnesses (40s)
+✔ [3615/3626] Built Durer.Finite3DOverlap (14s)
+✔ [3616/3626] Built Durer.AsymptoticOverlap (16s)
+⚠ [3617/3626] Built Durer.Finite3DCapBridge.CutTreeBuild (27s)
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:373:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:380:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:401:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:401:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:402:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:402:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:405:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:405:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:408:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:408:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:425:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/CutTreeBuild.lean:428:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3618/3627] Built Durer.AsymptoticCapBridge.SqueezeAndPoly (93s)
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:644:43: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:644:53: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:648:43: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:648:53: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:777:30: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.or_eq_true, beq_iff_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1235:61: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1235:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1346:33: This simp argument is unused:
+  crossR_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_one, crossR_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1346:46: This simp argument is unused:
+  crossR_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_zero, crossR_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1346:58: This simp argument is unused:
+  crossR_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_zero, crossR_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1550:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1563:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1610:68: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1837:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1838:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1847:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1848:10: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1916:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:2164:14: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/SqueezeAndPoly.lean:1627:23: Variable name `hRim3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hRim3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3619/3628] Built Durer.Finite3DCapBridge.RefUnfolding (63s)
+⚠ [3620/3628] Built Durer.Finite3DCapBridge.CapGeomCert (121s)
+warning: Durer/Finite3DCapBridge/CapGeomCert.lean:508:15: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq] at hk
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/CapGeomCert.lean:1011:30: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab.symm, hbc, hbc.symm, hca, hca.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/CapGeomCert.lean:1011:45: This simp argument is unused:
+  hbc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab, hab.symm, hbc.symm, hca, hca.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/CapGeomCert.lean:1011:65: This simp argument is unused:
+  hca.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab, hab.symm, hbc, hbc.symm, hca]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/CapGeomCert.lean:1175:13: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.all_eq_true, List.mem_filter, List.mem_finRange, true_and, decide_eq_true_eq] at hpar0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3621/3628] Built Durer.Finite3DCapBridge.EdgeClauseCert (65s)
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:451:28: Variable name `hx_bar` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx_bar
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:855:10: This simp argument is unused:
+  Lq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hL_nil, toRotList, prodRot, sumRotDisp, Rigid2D.apply, Rigid2D.id,
+    show mkE2 0 0 = 0 by apply e2_ext <;> simp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:855:33: This simp argument is unused:
+  prodRot
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lq, hL_nil, toRotList, sumRotDisp, Rigid2D.apply, Rigid2D.id,
+    show mkE2 0 0 = 0 by apply e2_ext <;> simp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:1342:23: Variable name `h12` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h12
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:2412:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:2413:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:2416:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/Finite3DCapBridge/EdgeClauseCert.lean:2417:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3622/3631] Built Durer.Finite3DCapBridge (8.8s)
+warning: Durer/Finite3DCapBridge.lean:152:10: This simp argument is unused:
+  List.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.mem_finRange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/Finite3DCapBridge.lean:152:27: This simp argument is unused:
+  List.mem_finRange
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.mem_filter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3623/3631] Built Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0 (20s)
+⚠ [3624/3632] Built Durer.AsymptoticCapBridge.RatCert (29s)
+warning: Durer/AsymptoticCapBridge/RatCert.lean:991:5: Variable name `hdisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3625/3632] Built Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1 (3.0s)
+✔ [3626/3633] Built Durer.AsymptoticCapBridge (19s)
+✔ [3627/3634] Built Durer.Champions.Tet70ZeroDeg3.Strong.Clauses (397ms)
+✔ [3628/3634] Built Durer.Champions.Tet70ZeroDeg3.Strong.Data (15s)
+⚠ [3629/3635] Built Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge (120s)
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1093:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1094:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1095:78: This simp argument is unused:
+  not_ne_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.or_eq_true, Bool.not_eq_true', Bool.eq_false_iff, not_or, decide_eq_false_iff_not, not_not,
+    decide_eq_true_eq] at hbad
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1096:6: This simp argument is unused:
+  decide_eq_false_iff_not
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.or_eq_true, Bool.not_eq_true', Bool.eq_false_iff, not_or, not_ne_iff, not_not,
+    decide_eq_true_eq] at hbad
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1789:37: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1887:33: This simp argument is unused:
+  crossR_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_one, crossR_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1887:46: This simp argument is unused:
+  crossR_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_zero, crossR_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:1887:58: This simp argument is unused:
+  crossR_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_zero, crossR_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2283:56: This simp argument is unused:
+  PiLp.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [crossR_zero, crossR_one, crossR_two] at h0 h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2706:14: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2707:14: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2714:42: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2773:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2773:110: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2775:89: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2799:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2800:12: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean:2802:89: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3630/3636] Built Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2 (8.6s)
+✔ [3631/3636] Built Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1 (5.9s)
+✔ [3632/3636] Built Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert (13s)
+✔ [3633/3636] Built Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0 (8.8s)
+✔ [3634/3637] Built Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3 (3.8s)
+✔ [3635/3638] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay0 (10s)
+✔ [3636/3639] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay1 (9.6s)
+✔ [3637/3640] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay2 (11s)
+✔ [3638/3641] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay3 (13s)
+✔ [3639/3642] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay4 (14s)
+✔ [3640/3643] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay5 (14s)
+✔ [3641/3644] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay6 (13s)
+✔ [3642/3645] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay7 (12s)
+✔ [3643/3646] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay8 (15s)
+✔ [3644/3647] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay9 (13s)
+✔ [3645/3648] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay10 (14s)
+✔ [3646/3649] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay11 (11s)
+✔ [3647/3650] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay12 (12s)
+✔ [3648/3650] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay13 (11s)
+✔ [3649/3651] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay14 (10s)
+✔ [3650/3653] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay15 (22s)
+✔ [3651/3653] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay16 (11s)
+✔ [3652/3655] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay17 (13s)
+✔ [3653/3656] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay18 (12s)
+✔ [3654/3657] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay19 (12s)
+✔ [3655/3658] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay20 (18s)
+✔ [3656/3659] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay21 (16s)
+✔ [3657/3661] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay22 (19s)
+✔ [3658/3661] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay23 (17s)
+✔ [3659/3661] Built Durer.Champions.Tet70ZeroDeg3.Strong.Replay24 (7.4s)
+✔ [3660/3663] Built Durer.Champions.Tet70ZeroDeg3.Strong.NoNet (2.4s)
+✔ [3661/3664] Built Durer.Champions.Tet70ZeroDeg3.Weak.Data (14s)
+✔ [3662/3665] Built Durer.Champions.Tet70ZeroDeg3.Weak.Clauses (1.7s)
+✔ [3663/3666] Built Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert (6.0s)
+✔ [3664/3667] Built Durer.Champions.Tet70ZeroDeg3.Weak.Replay (5.3s)
+✔ [3665/3669] Built Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0 (7.7s)
+✔ [3666/3677] Built Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1 (6.4s)
+✔ [3668/3679] Built Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2 (6.1s)
+✔ [3669/3679] Built Durer.Champions.Tet70ZeroDeg3.PolyCert (46s)
+✔ [3670/3679] Built Durer.Champions.Tet70ZeroDeg3.Weak.NoNet (6.6s)
+✔ [3671/3679] Built Durer.Champions.Tet70ZeroDeg3 (5.6s)
+✔ [3672/3679] Built Durer (4.1s)
+✔ [3674/3679] Built AntiDurer.Demaine70 (10s)
+✔ [3675/3679] Built AntiDurer.PublicationBound (18s)
+✔ [3676/3679] Built AntiDurer (15s)
+✔ [3678/3679] Built Solution (7.2s)
+Build completed successfully (3679 jobs).
+
+EXIT CODE: 0
+END UTC: 2026-12-15T18:58:35.016573+00:00
+ELAPSED SECONDS: 1521.3295955350004

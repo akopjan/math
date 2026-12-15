@@ -1,0 +1,50 @@
+COMMAND: LEAN_NUM_THREADS=1 lake env lean VerifyAntiDurer.lean
+START UTC: 2026-12-15T17:23:12.623405+00:00
+AntiDurer.antiDurer_K (n : ℕ) : ∃ S, AntiDurer.IsPolyhedron S ∧ n < AntiDurer.K S
+'AntiDurer.antiDurer_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_K_card_le (n : ℕ) : ∃ S, AntiDurer.IsPolyhedron S ∧ n < AntiDurer.K S ∧ S.card ≤ 715 * (n + 1)
+'AntiDurer.antiDurer_K_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_K_vertices_le (n : ℕ) :
+  ∃ S, AntiDurer.IsPolyhedron S ∧ n < AntiDurer.K S ∧ (Set.extremePoints ℝ ((convexHull ℝ) ↑S)).ncard ≤ 715 * (n + 1)
+'AntiDurer.antiDurer_K_vertices_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_real (r : ℝ) : ∃ S, AntiDurer.IsPolyhedron S ∧ r < ↑(AntiDurer.K S)
+'AntiDurer.antiDurer_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_sup : ⨆ P, ↑(AntiDurer.K ↑P) = ⊤
+'AntiDurer.antiDurer_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.K_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.hasAtMostSheets_iff_K_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.net_faces_iff_K_eq_one_triangulated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.K_le_of_affineSheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.net_has_hinge_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_rational (n : ℕ) :
+  ∃ S,
+    AntiDurer.IsPolyhedron S ∧ n < AntiDurer.K S ∧ S.card ≤ 715 * (n + 1) ∧ ∀ p ∈ S, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+'AntiDurer.antiDurer_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.facet_direction_finrank {S F : Finset FlatDurer.E3} (hS : AntiDurer.IsPolyhedron S)
+  (hF : AntiDurer.IsFacet S F) : Module.finrank ℝ ↥(affineSpan ℝ ↑F).direction = 2
+'AntiDurer.facet_direction_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.hasAtMostSheets_iff_affineSheets {S : Finset FlatDurer.E3} {n : ℕ} :
+  AntiDurer.HasAtMostSheets S n ↔
+    ∃ k ≤ n,
+      ∃ part,
+        (∀ (i : Fin k), (part i).Nonempty) ∧
+          (∀ (i : Fin k), part i ⊆ AntiDurer.facets S) ∧
+            (∀ (i j : Fin k), i ≠ j → Disjoint (part i) (part j)) ∧
+              (∀ F ∈ AntiDurer.facets S, ∃ i, F ∈ part i) ∧ Nonempty ((i : Fin k) → AntiDurer.AffineSheet (part i))
+'AntiDurer.hasAtMostSheets_iff_affineSheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.K_eq_of_hull_eq {S T : Finset FlatDurer.E3} (hull_eq : (convexHull ℝ) ↑S = (convexHull ℝ) ↑T) :
+  AntiDurer.K S = AntiDurer.K T
+'AntiDurer.K_eq_of_hull_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.K_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_geometric (n : ℕ) :
+  ∃ P, n < P.K ∧ P.vertices.card ≤ 715 * (n + 1) ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+'AntiDurer.antiDurer_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_geometric_unbounded (n : ℕ) : ∃ P, n < P.K
+'AntiDurer.antiDurer_geometric_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_geometric_real (r : ℝ) : ∃ P, r < ↑P.K
+'AntiDurer.antiDurer_geometric_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_geometric_sup : ⨆ P, ↑P.K = ⊤
+'AntiDurer.antiDurer_geometric_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT CODE: 0
+END UTC: 2026-12-15T17:23:17.621903+00:00
+ELAPSED SECONDS: 4.998762986999282

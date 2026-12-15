@@ -1,0 +1,6 @@
+COMMAND: LEAN_NUM_THREADS=1 lake env leanchecker --from-export anti_durer_proof.ndjson
+START UTC: 2026-12-15T17:03:25.292138+00:00
+Lean default kernel accepts the solution
+
+END UTC: 2026-12-15T17:22:09.985659+00:00
+EXIT CODE: 0

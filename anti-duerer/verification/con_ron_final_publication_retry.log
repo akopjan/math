@@ -1,0 +1,81 @@
+COMMAND: /workspace/scratch/193def7878c2/palomar_tools/con-ron --verified --jobs=1 --progress=10s /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+START UTC: 2026-12-15T19:10:09.717256+00:00
+con-ron: reading /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+con-ron: parse done: 40227 fold records — the file's 40227, 0 built-in prelude records synthesised; store 8742497 expression, 1709 level, 273469 name nodes t=4.861s (parse 4.861s)
+con-ron: checking: 40227 declarations on 1 workers t=4.861s
+con-ron: check 27603 (68%) t=16.274s
+con-ron: check 30676 (76%) t=27.325s
+con-ron: check 30949 (76%) t=37.326s
+con-ron: check 31042 (77%) t=48.342s
+con-ron: check 31052 (77%) t=58.866s
+con-ron: check 31062 (77%) t=69.850s
+con-ron: check 31131 (77%) t=81.072s
+con-ron: check 31149 (77%) t=92.390s
+con-ron: check 31161 (77%) t=103.015s
+con-ron: check 31173 (77%) t=118.526s
+con-ron: check 31264 (77%) t=129.890s
+con-ron: check 31962 (79%) t=145.369s
+con-ron: check 31970 (79%) t=155.991s
+con-ron: check 31978 (79%) t=168.086s
+con-ron: check 31990 (79%) t=184.129s
+con-ron: check 31998 (79%) t=196.574s
+con-ron: check 32010 (79%) t=210.549s
+con-ron: check 32022 (79%) t=224.669s
+con-ron: check 32034 (79%) t=239.646s
+con-ron: check 32046 (79%) t=253.765s
+con-ron: check 32054 (79%) t=263.862s
+con-ron: check 32062 (79%) t=273.999s
+con-ron: check 32074 (79%) t=287.054s
+con-ron: check 32086 (79%) t=301.164s
+con-ron: check 32098 (79%) t=316.714s
+con-ron: check 32110 (79%) t=330.685s
+con-ron: check 32118 (79%) t=341.979s
+con-ron: check 32126 (79%) t=352.889s
+con-ron: check 32134 (79%) t=363.024s
+con-ron: check 32311 (80%) t=377.270s
+con-ron: check 32392 (80%) t=391.465s
+con-ron: check 32416 (80%) t=401.952s
+con-ron: check 32434 (80%) t=412.101s
+con-ron: check 32456 (80%) t=423.426s
+con-ron: check 32474 (80%) t=433.784s
+con-ron: check 32498 (80%) t=445.803s
+con-ron: check 32522 (80%) t=457.500s
+con-ron: check 32546 (80%) t=469.692s
+con-ron: check 32570 (80%) t=481.013s
+con-ron: check 36895 (91%) t=491.024s
+con-ron: check 36938 (91%) t=501.049s
+con-ron: check 36997 (91%) t=517.774s
+con-ron: check 37042 (92%) t=532.404s
+con-ron: check 37059 (92%) t=544.823s
+con-ron: check 37066 (92%) t=554.892s
+con-ron: check 37073 (92%) t=568.813s
+con-ron: check 37080 (92%) t=582.175s
+con-ron: check 37087 (92%) t=596.747s
+con-ron: check 37095 (92%) t=610.507s
+con-ron: check 37102 (92%) t=622.776s
+con-ron: check 37109 (92%) t=634.577s
+con-ron: check 37117 (92%) t=646.248s
+con-ron: check 37124 (92%) t=658.321s
+con-ron: check 37131 (92%) t=670.386s
+con-ron: check 37137 (92%) t=683.140s
+con-ron: check 37144 (92%) t=694.481s
+con-ron: check 37151 (92%) t=705.724s
+con-ron: check 37158 (92%) t=720.099s
+con-ron: check 37165 (92%) t=733.192s
+con-ron: check 37172 (92%) t=745.905s
+con-ron: check 37179 (92%) t=757.899s
+con-ron: check 37188 (92%) t=769.678s
+con-ron: check 37195 (92%) t=781.977s
+con-ron: check 37839 (94%) t=796.048s
+con-ron: check 37847 (94%) t=806.386s
+con-ron: check 38248 (95%) t=816.723s
+con-ron: check 38519 (95%) t=828.555s
+con-ron: check 38525 (95%) t=839.264s
+con-ron: check 39159 (97%) t=859.490s
+con-ron: check done: 40227 declarations t=862.318s (check 857.457s)
+con-ron: done: parse 4.861s, check 857.457s, 1 worker t=862.318s
+con-ron: accepted 40227 declarations (--verified)
+
+EXIT CODE: 0
+END UTC: 2026-12-15T19:24:32.077575+00:00
+ELAPSED SECONDS: 862.3605938889996

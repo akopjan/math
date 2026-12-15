@@ -1,0 +1,89 @@
+{
+  "scope": "Six exact root sources compiled in an isolated overlay; not a root Lake-build verdict",
+  "modules": [
+    {
+      "module": "AntiDurer.DemaineCompatibility",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/AntiDurer/DemaineCompatibility.olean",
+        "AntiDurer/DemaineCompatibility.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 9.715,
+      "log": "compile_logs/AntiDurer.DemaineCompatibility.log",
+      "object": "objects/lean/AntiDurer/DemaineCompatibility.olean",
+      "object_sha256": "2823b0a55c5eaffbe6a834d782fd0eaf84b654f2a32253b4a31d54cc940dfa8c"
+    },
+    {
+      "module": "AntiDurer.Demaine70",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/AntiDurer/Demaine70.olean",
+        "AntiDurer/Demaine70.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 4.93,
+      "log": "compile_logs/AntiDurer.Demaine70.log",
+      "object": "objects/lean/AntiDurer/Demaine70.olean",
+      "object_sha256": "a53b0ffa22312cb7aa637d5e92f113dbef1d1069a498eb76e3cea0b14982c383"
+    },
+    {
+      "module": "AntiDurer.PublicationBound",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/AntiDurer/PublicationBound.olean",
+        "AntiDurer/PublicationBound.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 5.793,
+      "log": "compile_logs/AntiDurer.PublicationBound.log",
+      "object": "objects/lean/AntiDurer/PublicationBound.olean",
+      "object_sha256": "54b85768fd165f2bf961dedcf34605e64762d17b472b7bf4ac0dea643bdfc963"
+    },
+    {
+      "module": "AntiDurer",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/AntiDurer.olean",
+        "AntiDurer.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 2.647,
+      "log": "compile_logs/AntiDurer.log",
+      "object": "objects/lean/AntiDurer.olean",
+      "object_sha256": "4eb8a6123a4479c64733662c7f6da60b8e40add2c8e180597a2b6434bc51c5a0"
+    },
+    {
+      "module": "Challenge",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/Challenge.olean",
+        "Challenge.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 2.319,
+      "log": "compile_logs/Challenge.log",
+      "object": "objects/lean/Challenge.olean",
+      "object_sha256": "608efae24e2e2ebd5ab5bef2ab14af86b97a1c556cdda7bc436cfd7b2716536f"
+    },
+    {
+      "module": "Solution",
+      "command": [
+        "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean",
+        "-o",
+        "/workspace/scratch/193def7878c2/publication_exports/objects/lean/Solution.olean",
+        "Solution.lean"
+      ],
+      "exit_status": 0,
+      "seconds": 5.481,
+      "log": "compile_logs/Solution.log",
+      "object": "objects/lean/Solution.olean",
+      "object_sha256": "e7f732c33268a8fc9e3832c2d5b68cb87ab01018d75d02fdf1d933df8c5afa0f"
+    }
+  ]
+}

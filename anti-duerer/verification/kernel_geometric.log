@@ -1,0 +1,6 @@
+COMMAND: LEAN_NUM_THREADS=1 lake env leanchecker --from-export anti_durer_geometric.ndjson
+START UTC: 2026-12-15T17:24:37.102530+00:00
+Lean default kernel accepts the solution
+EXIT CODE: 0
+END UTC: 2026-12-15T17:44:36.551648+00:00
+ELAPSED SECONDS: 1199.4493889789992

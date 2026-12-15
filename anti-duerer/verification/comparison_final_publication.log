@@ -1,0 +1,16 @@
+COMMAND: env PATH=/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override:/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin:/opt/codex/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/agent/.local/bin:/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback LEAN_NUM_THREADS=1 LEAN_PATH=/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/lib/lean /workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/bin/lean --load-dynlib /workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/lib/lean/libLake_shared.so --run /workspace/scratch/193def7878c2/audit_source/scripts/CompareExports.lean /workspace/scratch/193def7878c2/audit_source/comparator.json /workspace/scratch/193def7878c2/audit_source/exports/challenge.ndjson /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+START UTC: 2026-12-15T19:02:01.018113+00:00
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/audit_source/exports/challenge.ndjson
+Parsing solution export: /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+PASS: selected theorem and permitted-axiom types are identical.
+PASS: fixed constants in the statement/primitive dependency closure are identical, including definition bodies.
+PASS: proof dependencies satisfy the axiom allowlist: propext, Classical.choice, Quot.sound
+Compared theorem: AntiDurer.unbounded_sheet_number
+Compared theorem: AntiDurer.rational_vertex_bound
+Compared theorem: AntiDurer.finite_sheet_number
+PASS: export comparison phase only. Full Comparator and kernel replay are not certified by this tool.
+
+EXIT CODE: 0
+END UTC: 2026-12-15T19:02:34.434255+00:00
+ELAPSED SECONDS: 33.41665971000111

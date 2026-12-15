@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-12-15T19:12:22.154558+00:00",
+  "check": "Fresh Lean replay, first final-publication attempt",
+  "log": "kernel_final_publication.log",
+  "log_sha256_at_observation": "2747390e581d82b391f1eead538c875eab434c3debd39c013a087c928adc21dd",
+  "process_session": 53547,
+  "poll_result": "write_stdin failed: Unknown process id 53547",
+  "owner_agent_status": "interrupted, as returned by collaboration.list_agents",
+  "verdict_recorded": false,
+  "exit_status_recorded": false,
+  "classification": "Execution interrupted before a recorded verdict; neither acceptance nor rejection is inferred",
+  "next_action": "Retain the incomplete log and replay the byte-identical consolidated export under a new log filename."
+}

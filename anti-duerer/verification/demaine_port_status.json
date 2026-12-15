@@ -1,0 +1,363 @@
+{
+  "compiled": {
+    "Durer.Defs": {
+      "source_sha256": "cf2fb146ba74fdbf0e6b1cc910290117e77f0fbfbbddea6f18ea23d0076c9b44",
+      "seconds": 2.78,
+      "exit": 0
+    },
+    "Durer.Polytope": {
+      "source_sha256": "9d10fbf272de3fafd63a8a3701cd6e204c10aac652ca2d44c478e3a8141a79e0",
+      "seconds": 55.79,
+      "exit": 0
+    },
+    "Durer.Forest.Graph": {
+      "source_sha256": "57c2dd57d3651976f1b18ff11a80e0ca6b6982c012b645d3c99c168452ae09e3",
+      "seconds": 10.6,
+      "exit": 0
+    },
+    "Durer.Forest": {
+      "source_sha256": "37d84c032249fe1c5ddfcac9cb06f81c862810ca9ccf8cdc2b2953ac040fd9c5",
+      "seconds": 39.93,
+      "exit": 0
+    },
+    "Durer.Lrat": {
+      "source_sha256": "3f89dab6e34ba94eadd66fea92e1c46d5274255f1c0a9e61335f971d2749d017",
+      "seconds": 0.69,
+      "exit": 0
+    },
+    "Durer.Finite3D.Rigid2D": {
+      "source_sha256": "f4b9aa27a06d268af2330c229bb4c19f7cf6bdfa4653f1bc176008601d8fb6ae",
+      "seconds": 84.41,
+      "exit": 0
+    },
+    "Durer.Asymptotic.FlatCap": {
+      "source_sha256": "f6db84175c082637301f1332f8429f0b996ded5408b68a0cf6a41e7aae86803f",
+      "seconds": 29.41,
+      "exit": 0
+    },
+    "Durer.Asymptotic.Frames": {
+      "source_sha256": "15531692e4c20f2e4324eb2235202e6f03c452fc1ac63aa4d5899e0a3a27329b",
+      "seconds": 88.27,
+      "exit": 0
+    },
+    "Durer.Asymptotic.Witnesses": {
+      "source_sha256": "059e6da2b2af8b65aa2a4b79169be9c05b36f87bb49c60abd6315557e529bb5c",
+      "seconds": 67.71,
+      "exit": 0
+    },
+    "Durer.AsymptoticOverlap": {
+      "source_sha256": "debbed522c1ec4f3893fcbb3ed618101829c5b935cc498e713081745531909b6",
+      "seconds": 20.16,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge.TetCongruence": {
+      "source_sha256": "b9aaf27733d4f65e1927f5644e24b3816479060d74a3f7788332b392dbc0a0b6",
+      "seconds": 18.25,
+      "exit": 0
+    },
+    "Durer.AsymptoticCapBridge.SqueezeAndPoly": {
+      "source_sha256": "faa121511b20cb32d132adabc5c26961fe31bf0c1c0143498bd2d68afa57f174",
+      "seconds": 107.1,
+      "exit": 0
+    },
+    "Durer.Interval": {
+      "source_sha256": "a7c2545cd8c749f45a3ef1e93a65f8972d26d49c9a3e34fad2f2eafa3196786c",
+      "seconds": 16.07,
+      "exit": 0
+    },
+    "Durer.Finite3D.RotationProduct": {
+      "source_sha256": "bdb894add9f3ecdc29f440a3a8f441b30f623ecb96ad38861a6332a488b3bc1e",
+      "seconds": 6.95,
+      "exit": 0
+    },
+    "Durer.Finite3DOverlap": {
+      "source_sha256": "38fd3cb0c968c76e08757cabbc35d16e739122478e9d8b86ac0e436e1755c962",
+      "seconds": 17.88,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge.CutTreeBuild": {
+      "source_sha256": "778676ca24f9b3cdc93d6185394c3b68276f725cae65b671c2be23767802f6fa",
+      "seconds": 41.12,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge.RefUnfolding": {
+      "source_sha256": "d26327da29cefd0e4aae1d0ba950fb038fad31af32dcc0f4fb1be302e519097c",
+      "seconds": 99.15,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge.CapGeomCert": {
+      "source_sha256": "4cd21a13d70cc8bee299eadc558fd9dd209f3fac191c1e685cdf013d1de5a579",
+      "seconds": 152.52,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge.EdgeClauseCert": {
+      "source_sha256": "50032371365c4a87612f4582350012ffde52c72830b6a6aecc6113e46e2832dc",
+      "seconds": 67.87,
+      "exit": 0
+    },
+    "Durer.Finite3DCapBridge": {
+      "source_sha256": "5193a92676dfcc6b3212979a307d2751f922c9aff332c87c819755b25e162a18",
+      "seconds": 8.68,
+      "exit": 0
+    },
+    "Durer.AsymptoticCapBridge.RatCert": {
+      "source_sha256": "5f5bbf269823925bdc9f0a75f7d4d1fa10d48c2c7342d458e0b333e0bbfc4162",
+      "seconds": 33.31,
+      "exit": 0
+    },
+    "Durer.AsymptoticCapBridge": {
+      "source_sha256": "9956d6b56f2f13abc01cbf224045613f5786cddb83b2a196c901b8e7dc0d4147",
+      "seconds": 20.27,
+      "exit": 0
+    },
+    "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge": {
+      "source_sha256": "74557d0a97eaa2f380e80926b9d1f6bebce2f228bbbc0872d10a6d8122ec39b2",
+      "seconds": 141.44,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Data": {
+      "source_sha256": "5b40b9a8fd9a47a834e04b70f1abe27e61d570a0dce8d2d74e86ed9e911dbb5c",
+      "seconds": 17.68,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert": {
+      "source_sha256": "0693dd82209596ea0e02f50aea08385c5bf96a6e39c2d2e00e8b9aae35e3bb56",
+      "seconds": 17.88,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0": {
+      "source_sha256": "eb710a4433eddf3810f60041cf6e8be69350642dcb04904eb79d28905d795225",
+      "seconds": 15.17,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1": {
+      "source_sha256": "a2ce814adcef94771da367ccbc160698f682f916551d7914c7389f3347b20e4f",
+      "seconds": 2.33,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses": {
+      "source_sha256": "621c117e88b30a50373d7e13ccad207894e52cb56b763ad4421dd1f4c93660b8",
+      "seconds": 0.26,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0": {
+      "source_sha256": "5359497ecd873c54cd1742ad4d9c47334964d97caf495a5d94c93c38df238d8b",
+      "seconds": 9.08,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1": {
+      "source_sha256": "9fdf79bccd8d10efeeda9d08d8ff873d9597a67ef6bf11502e04f81049ee1b43",
+      "seconds": 5.47,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2": {
+      "source_sha256": "c587c6368aeb23fa4cbd3614afff7dd17067a10e1603274731191da6f1f02735",
+      "seconds": 9.2,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3": {
+      "source_sha256": "3147aac9c128bffcfc5e0720eb2a877ffa8d75d3e7a14d3ac46ac828a1b148a3",
+      "seconds": 3.81,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay0": {
+      "source_sha256": "075ae36af0c674c74b83aa9e3c4e13b3dcdf3eef4066a6402711ef7e7e8fa3f2",
+      "seconds": 11.61,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay1": {
+      "source_sha256": "f6d5b93343f86d5061bd02cd833d911d0377fcaf00ba3e3cb85168bdaf22ab05",
+      "seconds": 12.59,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay2": {
+      "source_sha256": "56bfd13357fc99e20e571c97b6e4909f0ce68564dd595b5db5f1388f1ddedcac",
+      "seconds": 12.47,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay3": {
+      "source_sha256": "6690b3b5eacee44ad2da4ac6170c2ae77f7d16e1936be13a9a3124e08a7db1b1",
+      "seconds": 13.37,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay4": {
+      "source_sha256": "55c0516f93738bccd735705cb13e91efc2b7d37a8134540093e47dec7dacd098",
+      "seconds": 14.06,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay5": {
+      "source_sha256": "81cde56e348636ab0a550c1db08b0e533fc52d4353063a7b32e0b439d7e4529f",
+      "seconds": 14.58,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay6": {
+      "source_sha256": "6d58c5688285191e5657522457182fa86f072b93919bc678ad68b60846a6adbb",
+      "seconds": 13.66,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay7": {
+      "source_sha256": "8b093c64c4a3707c6bc6f3aa705b65053b587c317a4623dbbfa4e670e10efac1",
+      "seconds": 18.02,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay8": {
+      "source_sha256": "f095db841bf29f715a79604ba678cb8833003b049bd2eae0df3accd019f095ab",
+      "seconds": 16.54,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay9": {
+      "source_sha256": "fb3eb30878a19af50cae34470b01b7d38050c49c5938877b49e9b02212cc1f8f",
+      "seconds": 14.71,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay10": {
+      "source_sha256": "f0bb2803adc0f6335a6ca4d536b1323de78e7ef113df16e6e9641b30575eb224",
+      "seconds": 13.49,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay11": {
+      "source_sha256": "bca5e605eb0e02ae731dbe8f57f4d82142d17af07ea8e2710b72a2ebdc18fb76",
+      "seconds": 13.96,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay12": {
+      "source_sha256": "3a59714e4ee96536cc7b42e0af6d5385768001311336885ef35f6f768bab7221",
+      "seconds": 16.9,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay13": {
+      "source_sha256": "301e60851390b23a1dc2efa88f161701218ccd6cdc6060ebcf2f4f92218ebcf8",
+      "seconds": 14.21,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay14": {
+      "source_sha256": "13ab5e8870c71c0f8b93ae4ee9954026a07a11a7b101f97e32606f922f6104cc",
+      "seconds": 12.49,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay15": {
+      "source_sha256": "1c45d5956ffee8e51afe7e1092d6f151fb69d77842c0acc50db19250206b8e7a",
+      "seconds": 25.18,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay16": {
+      "source_sha256": "29396fa6ef02f8cc4d9a92d1ebfc7b32b246de82eb3d8bc3dd93f4343ce2fd37",
+      "seconds": 10.92,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay17": {
+      "source_sha256": "98e6b735a3d53e43eeff053b6c9b75d5c206afcf4463a6653f9090ef3de877d6",
+      "seconds": 11.68,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay18": {
+      "source_sha256": "3b17bfdb7076d7c1ca98e6fc81a654acb31a83a7be17d89284427dad976f684c",
+      "seconds": 12.32,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay19": {
+      "source_sha256": "4db6a95a6747e16f88ce50288177a99e7350b777c4119a9e3cd6c57fa93569dd",
+      "seconds": 12.31,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay20": {
+      "source_sha256": "ef96e92b0b6dfcc6f632934903fa98f92939d5c87272a8b2ae1df9eb19ab49fe",
+      "seconds": 13.17,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay21": {
+      "source_sha256": "217fe65f6a544970c86526b9866fbb178eaa3410f3947f7a20109c342f630a8c",
+      "seconds": 13.32,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay22": {
+      "source_sha256": "c0da914507bea8a8f8f61a2145c60c1038ba3fe50b0497298b9db180e64ce92f",
+      "seconds": 12.77,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay23": {
+      "source_sha256": "130938478cd8b5a675773071bea4269ba69a0a41be4a8a7af9aaedf442b38d05",
+      "seconds": 16.67,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay24": {
+      "source_sha256": "d4499775c7918e9555212fc27824ad5648c5843dedbb3a167e3cacd4ef02620d",
+      "seconds": 6.42,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.NoNet": {
+      "source_sha256": "94d6e586b45d979982bc34e4165949bafa4c51e3039c71684b3b5c9e6f38d5ca",
+      "seconds": 5.37,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Data": {
+      "source_sha256": "4734cf12a34cce0bdb9dea0e8f3efabd2ba5c927166b53903692bca004e95b08",
+      "seconds": 17.97,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses": {
+      "source_sha256": "bd6d31b358043d0bf40b3912a6c9c0eb2e13465c2740a9c40403072279509fb9",
+      "seconds": 3.63,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert": {
+      "source_sha256": "c9619f7734b18f91bb134c3e94a17e5ed65d4128a2742440d0ba014f7015a49e",
+      "seconds": 16.46,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Replay": {
+      "source_sha256": "15a4c94d0de344bf8d57ff11eeab1247a347287d518a4a73a862f03b35774604",
+      "seconds": 3.47,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0": {
+      "source_sha256": "551174c0ad9a02b37e54619bb5a6c1996484a67898c6e66ae8e4e54219b8527d",
+      "seconds": 4.39,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1": {
+      "source_sha256": "b141c02c258cd65d80aae2821e35c14f027baf85730083157c32af89713e2837",
+      "seconds": 4.73,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2": {
+      "source_sha256": "7eaa83b4cc877deed7ecaac1c81d9a533e407bd688235dbb5228d9745b494776",
+      "seconds": 5.16,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.NoNet": {
+      "source_sha256": "f2ca46261230faa6611c5489dcc3e25816bfa35cc8a7b258840ddecb1cb7b9a8",
+      "seconds": 2.34,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3.PolyCert": {
+      "source_sha256": "08d4936150b05378f79246e5ec1cb22819bc7418bd25bee25a463045b006fa0f",
+      "seconds": 21.24,
+      "exit": 0
+    },
+    "Durer.Champions.Tet70ZeroDeg3": {
+      "source_sha256": "a31e1b96bc463656ebbd42aabd245fcfeee2542949aa8850adfd8e319893208c",
+      "seconds": 2.04,
+      "exit": 0
+    }
+  },
+  "complete": true,
+  "adapter_results": {
+    "Bridge.DemaineCompatibility": 0,
+    "Bridge.Demaine70": 0,
+    "Audit70": 0
+  },
+  "audited_theorems": [
+    "Durer.Champions.Tet70ZeroDeg3.tet70_zerodeg3_counterexample",
+    "AntiDurer.K_gt_one_of_demaine_noNet",
+    "AntiDurer.antiDurer_vertices_seventy",
+    "AntiDurer.antiDurer_geometric_seventy",
+    "AntiDurer.antiDurer_strict_geometric_seventy"
+  ],
+  "reported_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "upstream_source_changes": []
+}

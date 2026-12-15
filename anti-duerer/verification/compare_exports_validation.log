@@ -1,0 +1,51 @@
+CASE: trusted_identical_exports
+EXIT CODE: 0
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+Parsing solution export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+PASS: selected theorem and permitted-axiom types are identical.
+PASS: fixed constants in the statement/primitive dependency closure are identical, including definition bodies.
+PASS: proof dependencies satisfy the axiom allowlist: propext, Classical.choice, Quot.sound
+Compared theorem: Nat.zero_add
+PASS: export comparison phase only. Full Comparator and kernel replay are not certified by this tool.
+
+CASE: changed_fixed_definition_body
+EXIT CODE: 1
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+Parsing solution export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/changed-definition.ndjson
+FAIL: Const does not match between challenge and target 'Nat.add'
+
+CASE: changed_theorem_type
+EXIT CODE: 1
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+Parsing solution export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/changed-type.ndjson
+FAIL: Challenge and solution theorem statement do not match: 'Nat.zero_add'
+
+CASE: malformed_ndjson
+EXIT CODE: 1
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/malformed.ndjson
+FAIL: Expected JSON object
+
+CASE: definition_hole_refused
+EXIT CODE: 1
+FAIL: definition_names must be empty; this tool permits no definition holes
+
+CASE: nonstandard_axiom_refused
+EXIT CODE: 1
+FAIL: Nonstandard permitted axiom: sorryAx
+
+CASE: malformed_config
+EXIT CODE: 1
+FAIL: offset 1: unexpected end of input
+
+CASE: axiom_check_requires_actual_theorem
+EXIT CODE: 1
+DATA-ONLY EXPORT COMPARISON: trusted Lake.Check APIs
+Parsing challenge export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+Parsing solution export: /workspace/scratch/193def7878c2/palomar_tools/export-compare-tests-ie78_88q/trusted-init.ndjson
+PASS: selected theorem and permitted-axiom types are identical.
+PASS: fixed constants in the statement/primitive dependency closure are identical, including definition bodies.
+FAIL: Solution constant is not a theorem: 'Classical.choice'

@@ -1,0 +1,9 @@
+/.cache/
+/.lake/
+/docbuild/.lake/
+
+
+*.ndjson
+*.ndjson.gz
+__pycache__/
+*.pyc

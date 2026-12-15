@@ -1,0 +1,17 @@
+{
+  "barish_source_receipt.json": {
+    "upstream_commit": "132dd0d232c418237538c28371c514cc646e8d7a",
+    "file_count": 173,
+    "all_bytes_match_upstream": true,
+    "current_files_checked": 173,
+    "mismatches": []
+  },
+  "demaine_source_receipt.json": {
+    "commit": "4b8b13921afae12db4207e5b34499f81e5137086",
+    "target": "Durer.Champions.Tet70ZeroDeg3",
+    "module_count": 68,
+    "source_bytes": 5598987,
+    "current_files_checked": 68,
+    "mismatches": []
+  }
+}

@@ -1,0 +1,137 @@
+[1/68] Durer.Defs
+  exit=0 elapsed=2.78s
+[2/68] Durer.Polytope
+  exit=0 elapsed=55.79s
+[3/68] Durer.Forest.Graph
+  exit=0 elapsed=10.6s
+[4/68] Durer.Forest
+  exit=0 elapsed=39.93s
+[5/68] Durer.Lrat
+  exit=0 elapsed=0.69s
+[6/68] Durer.Finite3D.Rigid2D
+  exit=0 elapsed=84.41s
+[7/68] Durer.Asymptotic.FlatCap
+  exit=0 elapsed=29.41s
+[8/68] Durer.Asymptotic.Frames
+  exit=0 elapsed=88.27s
+[9/68] Durer.Asymptotic.Witnesses
+  exit=0 elapsed=67.71s
+[10/68] Durer.AsymptoticOverlap
+  exit=0 elapsed=20.16s
+[11/68] Durer.Finite3DCapBridge.TetCongruence
+  exit=0 elapsed=18.25s
+[12/68] Durer.AsymptoticCapBridge.SqueezeAndPoly
+  exit=0 elapsed=107.1s
+[13/68] Durer.Interval
+  exit=0 elapsed=16.07s
+[14/68] Durer.Finite3D.RotationProduct
+  exit=0 elapsed=6.95s
+[15/68] Durer.Finite3DOverlap
+  exit=0 elapsed=17.88s
+[16/68] Durer.Finite3DCapBridge.CutTreeBuild
+  exit=0 elapsed=41.12s
+[17/68] Durer.Finite3DCapBridge.RefUnfolding
+  exit=0 elapsed=99.15s
+[18/68] Durer.Finite3DCapBridge.CapGeomCert
+  exit=0 elapsed=152.52s
+[19/68] Durer.Finite3DCapBridge.EdgeClauseCert
+  exit=0 elapsed=67.87s
+[20/68] Durer.Finite3DCapBridge
+  exit=0 elapsed=8.68s
+[21/68] Durer.AsymptoticCapBridge.RatCert
+  exit=0 elapsed=33.31s
+[22/68] Durer.AsymptoticCapBridge
+  exit=0 elapsed=20.27s
+[23/68] Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge
+  exit=0 elapsed=141.44s
+[24/68] Durer.Champions.Tet70ZeroDeg3.Strong.Data
+  exit=0 elapsed=17.68s
+[25/68] Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert
+  exit=0 elapsed=17.88s
+[26/68] Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0
+  exit=0 elapsed=15.17s
+[27/68] Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1
+  exit=0 elapsed=2.33s
+[28/68] Durer.Champions.Tet70ZeroDeg3.Strong.Clauses
+  exit=0 elapsed=0.26s
+[29/68] Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0
+  exit=0 elapsed=9.08s
+[30/68] Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1
+  exit=0 elapsed=5.47s
+[31/68] Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2
+  exit=0 elapsed=9.2s
+[32/68] Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3
+  exit=0 elapsed=3.81s
+[33/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay0
+  exit=0 elapsed=11.61s
+[34/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay1
+  exit=0 elapsed=12.59s
+[35/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay2
+  exit=0 elapsed=12.47s
+[36/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay3
+  exit=0 elapsed=13.37s
+[37/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay4
+  exit=0 elapsed=14.06s
+[38/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay5
+  exit=0 elapsed=14.58s
+[39/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay6
+  exit=0 elapsed=13.66s
+[40/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay7
+  exit=0 elapsed=18.02s
+[41/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay8
+  exit=0 elapsed=16.54s
+[42/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay9
+  exit=0 elapsed=14.71s
+[43/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay10
+  exit=0 elapsed=13.49s
+[44/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay11
+  exit=0 elapsed=13.96s
+[45/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay12
+  exit=0 elapsed=16.9s
+[46/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay13
+  exit=0 elapsed=14.21s
+[47/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay14
+  exit=0 elapsed=12.49s
+[48/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay15
+  exit=0 elapsed=25.18s
+[49/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay16
+  exit=0 elapsed=10.92s
+[50/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay17
+  exit=0 elapsed=11.68s
+[51/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay18
+  exit=0 elapsed=12.32s
+[52/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay19
+  exit=0 elapsed=12.31s
+[53/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay20
+  exit=0 elapsed=13.17s
+[54/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay21
+  exit=0 elapsed=13.32s
+[55/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay22
+  exit=0 elapsed=12.77s
+[56/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay23
+  exit=0 elapsed=16.67s
+[57/68] Durer.Champions.Tet70ZeroDeg3.Strong.Replay24
+  exit=0 elapsed=6.42s
+[58/68] Durer.Champions.Tet70ZeroDeg3.Strong.NoNet
+  exit=0 elapsed=5.37s
+[59/68] Durer.Champions.Tet70ZeroDeg3.Weak.Data
+  exit=0 elapsed=17.97s
+[60/68] Durer.Champions.Tet70ZeroDeg3.Weak.Clauses
+  exit=0 elapsed=3.63s
+[61/68] Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert
+  exit=0 elapsed=16.46s
+[62/68] Durer.Champions.Tet70ZeroDeg3.Weak.Replay
+  exit=0 elapsed=3.47s
+[63/68] Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0
+  exit=0 elapsed=4.39s
+[64/68] Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1
+  exit=0 elapsed=4.73s
+[65/68] Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2
+  exit=0 elapsed=5.16s
+[66/68] Durer.Champions.Tet70ZeroDeg3.Weak.NoNet
+  exit=0 elapsed=2.34s
+[67/68] Durer.Champions.Tet70ZeroDeg3.PolyCert
+  exit=0 elapsed=21.24s
+[68/68] Durer.Champions.Tet70ZeroDeg3
+  exit=0 elapsed=2.04s
+COMPLETE: 68 modules, all exit 0

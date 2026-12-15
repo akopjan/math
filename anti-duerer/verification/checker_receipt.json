@@ -1,0 +1,23 @@
+{
+  "source_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "manifest_url": "https://raw.githubusercontent.com/PalomarRegistry/PalomarSubmission/main/checker-revisions.json",
+  "manifest_sha256": "ccd3015ee4ca6cf6b84b7a913e0be4c3136beeac4d395a9ebb44e0fc525f5589",
+  "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-linux.tar.zst",
+  "archive_bytes": 661206118,
+  "archive_sha256": "21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6",
+  "release_tag": "v4.37.0-rc2",
+  "release_commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+  "binaries": {
+    "con-ron": {
+      "path": "/workspace/scratch/193def7878c2/palomar_tools/con-ron",
+      "sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de"
+    },
+    "con-leche": {
+      "path": "/workspace/scratch/193def7878c2/palomar_tools/con-leche",
+      "sha256": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06"
+    }
+  },
+  "verified_utc": "2026-12-15T17:34:01.530942+00:00",
+  "manifest_repository_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+  "manifest_pinned_url": "https://raw.githubusercontent.com/PalomarRegistry/PalomarSubmission/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/checker-revisions.json"
+}

@@ -1,0 +1,14 @@
+{
+  "check": "source surface only; build, transitive import audit and kernel checks are separate",
+  "lean_file_count": 306,
+  "challenge_lines": 182,
+  "challenge_bytes": 8151,
+  "challenge_direct_imports": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.Convex.Extreme",
+    "Mathlib.Logic.Relation"
+  ],
+  "maximum_lean_file_lines": 8736,
+  "errors": [],
+  "passed": true
+}

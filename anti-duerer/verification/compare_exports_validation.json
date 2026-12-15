@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-15T17:55:48.957332+00:00",
+  "source": "/workspace/scratch/193def7878c2/audit_source/scripts/CompareExports.lean",
+  "source_lines": 73,
+  "source_sha256": "7b20dac6d49b18e900e5c8bf32658ad45769b1bee15268b5cead7531864eb32c",
+  "trusted_cli_source": "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/src/lean/lake/Lake/CLI/Check.lean",
+  "trusted_cli_source_sha256": "55daf430e5adea38453b21798cbdf4cd099f66ec969494022a566a8ae098c00b",
+  "exact_primitive_targets": [
+    "Nat.add",
+    "Nat.sub",
+    "Nat.mul",
+    "Nat.pow",
+    "Nat.gcd",
+    "Nat.div",
+    "Nat.mod",
+    "Nat.beq",
+    "Nat.ble",
+    "Nat.land",
+    "Nat.lor",
+    "Nat.xor",
+    "Nat.shiftLeft",
+    "Nat.shiftRight",
+    "String.ofList",
+    "Char.ofNat",
+    "List",
+    "eagerReduce",
+    "Nat",
+    "String",
+    "String.mk",
+    "Char",
+    "optParam",
+    "autoParam",
+    "semiOutParam",
+    "outParam"
+  ],
+  "trusted_import_paths": [
+    "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/lib/lean/Init.olean",
+    "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/lib/lean/Init.olean",
+    "/workspace/scratch/193def7878c2/lean_work/lean-4.35.0-rc2-linux/lib/lean/Lake/CLI/Check.olean"
+  ],
+  "fixture": {
+    "module": "Init",
+    "selected_theorem": "Nat.zero_add",
+    "export_sha256": "9ee2065b2dc60779a4192b8ae7e04c95e8d0e8769e8dd9f19cc328f2d8afe8a4",
+    "export_bytes": 1010632
+  },
+  "cases": [
+    {
+      "case": "trusted_identical_exports",
+      "exit_code": 0,
+      "required_output": "PASS: export comparison phase only"
+    },
+    {
+      "case": "changed_fixed_definition_body",
+      "exit_code": 1,
+      "required_output": "Const does not match between challenge and target 'Nat.add'"
+    },
+    {
+      "case": "changed_theorem_type",
+      "exit_code": 1,
+      "required_output": "Challenge and solution theorem statement do not match"
+    },
+    {
+      "case": "malformed_ndjson",
+      "exit_code": 1,
+      "required_output": "FAIL:"
+    },
+    {
+      "case": "definition_hole_refused",
+      "exit_code": 1,
+      "required_output": "definition_names must be empty"
+    },
+    {
+      "case": "nonstandard_axiom_refused",
+      "exit_code": 1,
+      "required_output": "Nonstandard permitted axiom"
+    },
+    {
+      "case": "malformed_config",
+      "exit_code": 1,
+      "required_output": "FAIL:"
+    },
+    {
+      "case": "axiom_check_requires_actual_theorem",
+      "exit_code": 1,
+      "required_output": "Solution constant is not a theorem"
+    }
+  ],
+  "scope": "Data-only export comparison tests; no full Comparator or project kernel replay claim."
+}

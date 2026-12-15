@@ -1,0 +1,8 @@
+Command: lake comparator --config comparator.json
+Start UTC: 2026-12-15T17:49:33.151216+00:00
+bwrap: Failed to mount tmpfs: No such file or directory
+error: Child exited with 1
+Resolving dependencies
+
+Exit status: 1
+End UTC: 2026-12-15T17:49:33.238898+00:00

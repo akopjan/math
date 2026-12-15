@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Counterexamples to Dürer's conjecture and its flat variants"
+  description: >-
+    A computer-assisted proof that Dürer's conjecture and the strong and weak flat Dürer
+    conjectures (every convex polyhedron has a net after sufficiently strong squeezing along every,
+    respectively some, axis) are false, by convex polyhedra with triangular faces and no
+    non-overlapping edge unfolding: an explicit polyhedron with 276 vertices at rational
+    coordinates, whose every vertical squeeze by a factor 0 < s ≤ 2⁻³²⁷⁶⁸ is a convex polyhedron
+    with 548 triangular faces and no net (with rational coordinates when s is rational); its
+    bottom cap, with 71 vertices and 137 triangular faces, as an arbitrarily flat convex cap with
+    no net, and as a cap whose squeezes along its axis by those factors have no net;
+    and one explicit polyhedron with 274·2¹⁸⁴ + 2⁹³ + 6 vertices that has no net after a
+    squeeze by any factor 0 < s ≤ 1 along any axis. The 276-vertex polyhedron itself has a strict
+    net (an edge unfolding to a simple polygon), so squeezing a convex polyhedron can destroy all
+    of its nets.
+  authors:
+    - "Robert D. Barish"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Robert D. Barish"
+
+classification:
+  arxiv: ["math.MG", "cs.CG"]
+  msc2020: ["52B10", "52B05", "53C45", "05C10", "68U05", "68V20"]
+
+sources:
+  - title: "Convex polyhedra with no edge unfolding (result first presented by this formalization)"
+    type: original-proof
+    relationship: other
+    note: >-
+      The proof is computer-assisted. A finite statement about all cut forests of a 71-vertex
+      surface is established from a machine-generated certificate, which is replayed in the
+      Lean kernel.
+  - title: "Convex polytopes with convex nets"
+    authors: ["G. C. Shephard"]
+    id: "doi:10.1017/S0305004100051860"
+    type: "article"
+    location: "Math. Proc. Cambridge Philos. Soc. 78 (1975), 389-403"
+    relationship: background
+    note: "First explicit formulation of the edge-unfolding problem for convex polyhedra."
+    author_endorsement: "n/a"
+  - title: "Edge-Unfolding Nearly Flat Convex Caps"
+    authors: ["J. O'Rourke"]
+    id: "doi:10.4230/LIPIcs.SoCG.2018.64"
+    type: "paper"
+    location: "34th International Symposium on Computational Geometry (SoCG 2018), LIPIcs 99, article 64; addendum arXiv:1709.02433"
+    relationship: background
+    note: "Nearly flat caps with acute triangles unfold; arbitrarilyFlatOpenCap concerns unrestricted triangles."
+    author_endorsement: "n/a"
+  - title: "Updates to Chapter 22, Section 22.1, Edge Unfolding of Polyhedra"
+    authors: ["E. D. Demaine", "J. O'Rourke"]
+    id: "https://www.gfalop.org/updates/22.1.pdf"
+    type: "web post"
+    location: "Authors' update to Geometric Folding Algorithms, 2025"
+    relationship: background
+    author_endorsement: "n/a"
+  - title: "Affine unfoldings of convex polyhedra"
+    authors: ["M. Ghomi"]
+    id: "doi:10.2140/gt.2014.18.3055"
+    type: "article"
+    location: "Geometry & Topology 18 (2014), 3055-3090"
+    relationship: background
+    note: "Stretching makes every convex polyhedron unfoldable; the present statements concern squeezing."
+    author_endorsement: "n/a"
+  - title: "Pseudo-edge unfoldings of convex polyhedra"
+    authors: ["N. Barvinok", "M. Ghomi"]
+    id: "arXiv:1709.04944"
+    type: "article"
+    location: "Discrete Comput. Geom. (2019), doi:10.1007/s00454-019-00082-1"
+    relationship: background
+    note: "A first-order obstruction for nearly flat caps, applied there to pseudo-edge graphs."
+    author_endorsement: "n/a"
+  - title: "Existence of a polyhedron which does not have a non-overlapping pseudo-edge unfolding"
+    authors: ["A. S. Tarasov"]
+    id: "arXiv:0806.2360"
+    type: "preprint"
+    relationship: background
+    author_endorsement: "n/a"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Complete. All fifteen statements of Challenge.lean are proved in Solution.lean, using only the
+    axioms propext, Quot.sound and Classical.choice.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  main_results:
+    - declaration: "FlatDurer.fixedAxisClosed"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.oneSolidAllAxes"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.arbitrarilyFlatOpenCap"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_strongFlatDurer"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_weakFlatDurer"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_durerConjecture"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_strongFlatDurerArbitrarilyFlat"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_weakFlatDurerArbitrarilyFlat"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_flatCapUniform"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_flatCapSqueeze"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_flatCapSqueezeArbitrarilyFlat"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.not_flatCapShape"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.exists_polytope_with_net"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.squeezingDestroysNets"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+    - declaration: "FlatDurer.squeezedOpenCap"
+      file: "Solution.lean"
+      sorry_count: 0
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-fable-5-2", "claude-opus-5-5"]
+      framework: "Claude"
+      tool_setup: >-
+        Lean 4 and Mathlib built with lake; outside Lean, exact rational arithmetic, the graph
+        generator Plantri, the SMT solver Z3 and the SAT solvers CaDiCaL 1.5.3, Glucose 4 and
+        MiniSat 2.2, with drat-trim converting the CaDiCaL proof into the LRAT certificate that
+        the Lean kernel replays.
+  notes: >-
+    Counterexample candidates were found by Claude Fable 5.2 (Anthropic) and GPT-6.2 Astra
+    (OpenAI) on nearly flat convex polyhedral geometries specified by the author, and simplified
+    by Claude Fable 5.2 to a common 71-vertex template. The Lean files in this repository were
+    written by AI agents (Claude Fable 5.2 and Claude Opus 5.5) under the author's direction.
+    The proof is computer-assisted: its finite part is a machine-generated certificate.
+
+fidelity:
+  divergences: >-
+    Developments are arbitrary connected isometric layouts of the faces (cycles of hinges and
+    reflected faces allowed), and overlap means intersecting face interiors; both choices make
+    the non-existence statements stronger than the usual cut-tree formulation. The one statement
+    that asserts a net (squeezingDestroysNets) asserts a strict net, in which tiles meet only
+    where the faces are joined, as in the usual formulation. Polyhedra are
+    given by finite vertex sets with only triangular faces. The cap in arbitrarilyFlatOpenCap is
+    a closed half-space section of a polyhedron with triangular faces.
+
+review:
+  status: "unchecked"
+  notes: >-
+    The statements and proofs have not been reviewed externally. In a local Comparator run the Lean
+    kernel, NanoDa and con-ron accept the solution (40,062 declarations).
+
+alignment:
+  namespace: "FlatDurer"
+  statements:
+    - source: "original-proof: fixed-axis statement"
+      lean: "FlatDurer.fixedAxisClosed"
+      module: "Solution"
+      status: "proved"
+      note: "276 rational vertices; every vertical squeeze by 0 < s <= 2^-32768 has 548 triangular faces and no net."
+    - source: "original-proof: all-axes statement"
+      lean: "FlatDurer.oneSolidAllAxes"
+      module: "Solution"
+      status: "proved"
+      note: "One vertex set, with 274*2^184 + 2^93 + 6 rational vertices and 548*2^184 + 2^94 + 8 triangular faces, for all unit axes u and all 0 < s <= 1."
+    - source: "original-proof: nearly flat caps"
+      lean: "FlatDurer.arbitrarilyFlatOpenCap"
+      module: "Solution"
+      status: "proved"
+      note: "For every delta > 0 a half-space section with 71 vertices and 137 triangular faces, all outward face normals within delta of the axis."
+    - source: "original-proof: the strong flat Dürer conjecture is false"
+      lean: "FlatDurer.not_strongFlatDurer"
+      module: "Solution"
+      status: "proved"
+      note: "StrongFlatDurer: every polyhedron has a net after sufficiently strong squeezes along every axis."
+    - source: "original-proof: the weak flat Dürer conjecture is false"
+      lean: "FlatDurer.not_weakFlatDurer"
+      module: "Solution"
+      status: "proved"
+      note: "WeakFlatDurer: every polyhedron has some axis along which sufficiently strong squeezes have a net."
+    - source: "original-proof: Dürer's conjecture is false"
+      lean: "FlatDurer.not_durerConjecture"
+      module: "Solution"
+      status: "proved"
+      note: "DurerConjecture: every convex polyhedron with triangular faces has a net."
+    - source: "original-proof: Weakest form: arbitrarily strong squeezes along every axis have a net."
+      lean: "FlatDurer.not_strongFlatDurerArbitrarilyFlat"
+      module: "Solution"
+      status: "proved"
+    - source: "original-proof: Weakest form: some axis along which arbitrarily strong squeezes have a net."
+      lean: "FlatDurer.not_weakFlatDurerArbitrarilyFlat"
+      module: "Solution"
+      status: "proved"
+    - source: "original-proof: One flatness threshold for all convex caps."
+      lean: "FlatDurer.not_flatCapUniform"
+      module: "Solution"
+      status: "proved"
+    - source: "original-proof: Every convex cap has a net after all sufficiently strong squeezes along its axis."
+      lean: "FlatDurer.not_flatCapSqueeze"
+      module: "Solution"
+      status: "proved"
+    - source: "original-proof: Every convex cap has arbitrarily strong squeezes along its axis with a net."
+      lean: "FlatDurer.not_flatCapSqueezeArbitrarilyFlat"
+      module: "Solution"
+      status: "proved"
+    - source: "original-proof: Threshold depending on the numbers of vertices and faces and on a given positive lower bound on the face angles."
+      lean: "FlatDurer.not_flatCapShape"
+      module: "Solution"
+      status: "proved"
+    - source: "sanity statement"
+      lean: "FlatDurer.exists_polytope_with_net"
+      module: "Solution"
+      status: "proved"
+      note: "Shows that the notion of net is satisfiable."
+    - source: "original-proof: squeezing can destroy nets"
+      lean: "FlatDurer.squeezingDestroysNets"
+      module: "Solution"
+      status: "proved"
+      note: "The 276-vertex polyhedron of fixedAxisClosed (s = 1) has a strict net (IsStrictNet: tiles meet only where faces are joined); its vertical squeezes by 0 < s <= 2^-32768 have no net."
+    - source: "original-proof: a convex cap whose squeezes along its axis have no net"
+      lean: "FlatDurer.squeezedOpenCap"
+      module: "Solution"
+      status: "proved"
+      note: "A cap of the 276-vertex polyhedron with 71 vertices and 137 faces; its squeezes along its axis by 0 < s <= 2^-32768 are convex caps without a net. This is the cap behind not_flatCapSqueeze and not_flatCapSqueezeArbitrarilyFlat."
+
+acknowledgements: "Lean 4, Mathlib and the Palomar template."

@@ -1,0 +1,24 @@
+'AntiDurer.antiDurer_geometric_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.antiDurer_strict_geometric_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+AntiDurer.antiDurer_rational_patch_blocks (m : ℕ) (hm : 0 < m) :
+  ∃ S,
+    AntiDurer.IsPolyhedron S ∧
+      24 * m < AntiDurer.K S ∧ S.card ≤ 4393 * m + 1 ∧ ∀ p ∈ S, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.subpatch_rational_witness (A : Finset AntiDurer.PatchIndex) (hA : A.Nonempty) (v e m n : ℕ) (hm : 0 < m)
+  (hv : (AntiDurer.subpatchRows A).card ≤ v) (he : (AntiDurer.subpatchEdges A).card ≤ e)
+  (hbudget : e * m + n < 2 * A.card * m + 1) :
+  ∃ S, AntiDurer.IsPolyhedron S ∧ n < AntiDurer.K S ∧ S.card ≤ v * m + 1 ∧ ∀ p ∈ S, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.antiDurer_geometric_small (n : ℕ) (hn : 0 < n) :
+  ∃ P, n < P.K ∧ P.vertices.card ≤ 552 * n + 1 ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.antiDurer_geometric_medium (n : ℕ) (hn : 0 < n) :
+  ∃ P, n < P.K ∧ P.vertices.card ≤ 1101 * ((n + 3) / 4) + 1 ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.antiDurer_geometric_patch (n : ℕ) (hn : 0 < n) :
+  ∃ P, n < P.K ∧ P.vertices.card ≤ 4393 * ((n + 23) / 24) + 1 ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.rectangleVertexBudget (n : ℕ) : ℕ
+AntiDurer.antiDurer_geometric_rectangles (n : ℕ) (hn : 0 < n) :
+  ∃ P,
+    n < P.K ∧ P.vertices.card ≤ AntiDurer.rectangleVertexBudget n ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q
+AntiDurer.antiDurer_strict_geometric_rectangles (n : ℕ) (hn : 0 < n) :
+  ∃ P,
+    n < P.KStrict ∧
+      P.vertices.card ≤ AntiDurer.rectangleVertexBudget n ∧ ∀ p ∈ P.vertices, ∀ (j : Fin 3), ∃ q, p.ofLp j = ↑q

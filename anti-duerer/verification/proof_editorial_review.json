@@ -1,0 +1,22 @@
+{
+  "reviewed_utc": "2026-12-15T19:33:22.383354+00:00",
+  "file": "PROOF.md",
+  "sha256": "f5020f96ea740b854e8300574bfe96995fefefb4e6c2db3081a226ee63072227",
+  "review_type": "AI-assisted prose review against the formal source; no external human review",
+  "changes": [
+    "Explicit types and dependency order for mathematical objects",
+    "Placement maps and support expressions defined for all real parameters",
+    "Inverse-transpose identity and strict support preservation restricted to positive parameters"
+  ],
+  "formal_source_checked": "AntiDurer/Embedding.lean",
+  "lemmas_checked": [
+    "placed_inner",
+    "placed_zero",
+    "placedNormal_zero",
+    "supportGap_zero",
+    "supportGap_continuous"
+  ],
+  "mathematical_claims_changed": false,
+  "lean_sources_changed": false,
+  "concrete_issues": []
+}

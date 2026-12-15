@@ -1,0 +1,97 @@
+{
+  "prepared_by": "Arseniy Akopyan",
+  "checked_utc": "2026-12-15T20:05:12.541159+00:00",
+  "scope": "Completed local source, statement, axiom, export, and kernel checks; not a sandboxed Comparator or Palomar registration verdict",
+  "local_proof_checks_passed": true,
+  "checks": {
+    "source_build": {
+      "log": "build_final_publication.log",
+      "exit_status": 0,
+      "sha256": "9f70cd532894a6697d43946a46a4c6215ee282630e6acf824c123a7b2d844231",
+      "end_utc": "2026-12-15T18:58:35.016573+00:00",
+      "elapsed_seconds": 1521.3295955350004
+    },
+    "axiom_inspection": {
+      "log": "axioms_final_publication.log",
+      "exit_status": 0,
+      "sha256": "599b9688b7ed513254e6d98eff8f035d5a8c0009fd23fd411d0f97cfd8ad5fbb",
+      "end_utc": "2026-12-15T18:59:00.937775+00:00",
+      "elapsed_seconds": 17.721549496998705,
+      "theorems_inspected": 31
+    },
+    "export": {
+      "log": "export_final_publication.log",
+      "exit_status": 0,
+      "sha256": "bbfb3df0566f84c0565c6169b2595df648ee98c5f5b2b3883deee8ceff03eeb4",
+      "end_utc": "2026-12-15T19:01:30.985175+00:00",
+      "elapsed_seconds": 85.54974989400034
+    },
+    "statement_comparison": {
+      "log": "comparison_final_publication.log",
+      "exit_status": 0,
+      "sha256": "5365c94e457f003fd095c49a1d0a874184a02ea065f24315d1a22acd6c6024ae",
+      "end_utc": "2026-12-15T19:02:34.434255+00:00",
+      "elapsed_seconds": 33.41665971000111
+    },
+    "fresh_lean_kernel": {
+      "log": "kernel_final_publication_sequential.log",
+      "exit_status": 0,
+      "sha256": "f3724f7aeb67b095feca4c90cb2898a97fee9c12ff578e8b00f8c3edaf9eb7b9",
+      "end_utc": "2026-12-15T20:05:03.341584+00:00",
+      "elapsed_seconds": 2411.9152859700007
+    },
+    "independent_kernel": {
+      "log": "con_ron_final_publication_retry.log",
+      "exit_status": 0,
+      "sha256": "6052cf21b5c5a7f7059554d903edb73231b5cf29a3be9c91fd0deba4cb97e44c",
+      "end_utc": "2026-12-15T19:24:32.077575+00:00",
+      "elapsed_seconds": 862.3605938889996,
+      "name": "con-ron",
+      "mode": "verified",
+      "workers": 1,
+      "accepted_declarations": 40227
+    }
+  },
+  "main_theorems": [
+    "AntiDurer.unbounded_sheet_number",
+    "AntiDurer.rational_vertex_bound",
+    "AntiDurer.finite_sheet_number"
+  ],
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "definition_holes": [],
+  "lean_source_files": 306,
+  "source_hash_snapshot_current": true,
+  "metadata_sha256": "475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b",
+  "metadata_validation_passed": true,
+  "comparator_config_sha256": "82db2ef9132a9f449f0b7c15d9b77d3c54d37fa06877039b4d78f84fd644462f",
+  "exports": [
+    {
+      "side": "challenge",
+      "bytes": 82781061,
+      "sha256": "dec1d3e0b16530ca6dc479e1a4a8f45789b1a8e5a6726383b42d1937cc736677"
+    },
+    {
+      "side": "solution",
+      "bytes": 472462951,
+      "sha256": "15302e341da0ab668212dfd164fe3d38b93cf611ca6bd01713a202f308ffe512"
+    }
+  ],
+  "independent_checker_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+  "sandboxed_comparator": {
+    "passed": false,
+    "recorded_exit_status": 1,
+    "reason": "bubblewrap failed to mount tmpfs before compilation or comparison",
+    "log": "comparator_sandbox.log"
+  },
+  "palomar_registration_performed": false,
+  "public_repository_push_performed": false,
+  "incomplete_attempts": [
+    "kernel_first_attempt_interruption.json",
+    "kernel_second_attempt_interruption.json",
+    "con_ron_first_attempt_interruption.json"
+  ]
+}

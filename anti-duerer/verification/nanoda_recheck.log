@@ -1,0 +1,8 @@
+COMMAND: RAYON_NUM_THREADS=1 nanoda_bin nanoda.json
+START UTC: 2026-12-15T17:15:15.808643+00:00
+Checked 34516 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+EXIT CODE: 0
+END UTC: 2026-12-15T17:36:47.937672+00:00
+ELAPSED SECONDS: 1292.1293025279992

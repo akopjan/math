@@ -1,0 +1,186 @@
+{
+  "scope": "Read-only publication-source refresh after the PublicationBound proof-adapter repair; no Lean compilation, kernel replay, or build-artifact access was performed.",
+  "checks": {
+    "source_preflight_passed": true,
+    "preflight_source_snapshot_still_current": true,
+    "changed_source_files": [],
+    "metadata_validated_snapshot_still_current": true,
+    "upstream_schema_passed": true,
+    "palomar_metadata_passed": true,
+    "rectangle_budget_body_matches_challenge": true,
+    "publication_budget_body_matches_challenge": true
+  },
+  "reviewed_files": [
+    {
+      "path": "README.md",
+      "sha256": "8acc31f8de123ffbd7536b635d6d264be8698a8b14a220cfed29d365c257bf84"
+    },
+    {
+      "path": "PROOF.md",
+      "sha256": "f5020f96ea740b854e8300574bfe96995fefefb4e6c2db3081a226ee63072227"
+    },
+    {
+      "path": "Challenge.lean",
+      "sha256": "be0a45189ca8b02783c87e3aba5d611e92aec6057c55cb83a5a990dc6f21036a"
+    },
+    {
+      "path": "Solution.lean",
+      "sha256": "3bdb73b331db654b19a9b3a27de2b9c9b4a4237ad83a2baa9412ac1b137710d0"
+    },
+    {
+      "path": "formalization.yaml",
+      "sha256": "475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b"
+    },
+    {
+      "path": "AntiDurer/PublicationBound.lean",
+      "sha256": "8718319fd297ca404e5e7188f9b7b6b2e3b725f1e2064ec75b8e9463fc4decfe"
+    },
+    {
+      "path": "AntiDurer/Minimum.lean",
+      "sha256": "e122d8bb4b845869a0b82817aa62095f1cd20d07b35a3d9efbf548a3f01738e8"
+    },
+    {
+      "path": "AntiDurer/Polyhedron.lean",
+      "sha256": "94f15ff92fc168752bde1e43c36c809b8abd5649fc826abbb26537a8390aaff6"
+    },
+    {
+      "path": "AntiDurer/StrictMinimum.lean",
+      "sha256": "3b7d23b792044f4fb7ea15dbeb47918f600c86d23b572e03a1da5e040c132502"
+    },
+    {
+      "path": "AntiDurer/Defs.lean",
+      "sha256": "29a15ae69d0ca0561c4daa86535fbe30d7a2f1f95f6f0dab655b824d5ff5eeb7"
+    },
+    {
+      "path": "FlatDurer/Defs.lean",
+      "sha256": "88fe96a39938d551034fa119fac89aff741f1ffaa959778e01ef45840fc84921"
+    }
+  ],
+  "rectangle_parameters": [
+    {
+      "width": 1,
+      "height": 2,
+      "cells": 8,
+      "interfaces": 15,
+      "protected_points": 552,
+      "gain": 1
+    },
+    {
+      "width": 1,
+      "height": 3,
+      "cells": 12,
+      "interfaces": 22,
+      "protected_points": 827,
+      "gain": 2
+    },
+    {
+      "width": 2,
+      "height": 2,
+      "cells": 16,
+      "interfaces": 28,
+      "protected_points": 1101,
+      "gain": 4
+    },
+    {
+      "width": 2,
+      "height": 3,
+      "cells": 24,
+      "interfaces": 41,
+      "protected_points": 1650,
+      "gain": 7
+    },
+    {
+      "width": 2,
+      "height": 4,
+      "cells": 32,
+      "interfaces": 54,
+      "protected_points": 2199,
+      "gain": 10
+    },
+    {
+      "width": 3,
+      "height": 3,
+      "cells": 36,
+      "interfaces": 60,
+      "protected_points": 2473,
+      "gain": 12
+    },
+    {
+      "width": 3,
+      "height": 4,
+      "cells": 48,
+      "interfaces": 79,
+      "protected_points": 3296,
+      "gain": 17
+    },
+    {
+      "width": 4,
+      "height": 4,
+      "cells": 64,
+      "interfaces": 104,
+      "protected_points": 4393,
+      "gain": 24
+    }
+  ],
+  "review_conclusions": [
+    "The eight rectangle budgets, ceiling expressions, and global extra-point count agree across the proof, Challenge, and publication adapter.",
+    "The n=1 branch uses the separately proved rational seventy-vertex example; the other positive targets use the rectangle theorem.",
+    "The broad sheet convention and the separate strict lower bound are described without an asserted equality to a disk-unfolding minimum.",
+    "Canonical vertices, all-facet coverage, rationality, and the component-count inequality are stated consistently.",
+    "Arseniy Akopyan is named as preparer; Barish and Demaine are identified as substantive proof dependencies, and Shiota and Kamata receive arrangement credit.",
+    "AI assistance and agent review are disclosed without claiming external human review or Palomar acceptance.",
+    "No obsolete draft source remains, and the reviewed publication text is in English."
+  ],
+  "concrete_issues": [],
+  "intentionally_pending": "VERIFICATION.md final-publication checker outcomes are owned by the ongoing root verification task and are not treated as a source-audit failure.",
+  "definition_body_comparison_method": "Whitespace-normalized source bodies after removing comments; the independent proof-export comparison remains a separate root check.",
+  "challenge_definition_body_matches": {
+    "E3": true,
+    "E2": true,
+    "IsDevelopment": true,
+    "Hinged": true,
+    "IsConnected": true,
+    "tile": true,
+    "Overlaps": true,
+    "IsNet": true,
+    "Supported": true,
+    "IsFacet": true,
+    "facets": true,
+    "IsPolyhedron": true,
+    "HasAtMostSheets": true,
+    "IsVertexSet": true,
+    "RationalVertices": true,
+    "rectangleVertexBudget": true,
+    "vertexBudget": true
+  },
+  "minimum_definition_checks": {
+    "finite_K_is_Nat_find": true,
+    "geometric_K_uses_canonical_vertices": true,
+    "finite_KStrict_is_Nat_find": true,
+    "geometric_KStrict_uses_canonical_vertices": true,
+    "strict_partition_only_replaces_net_predicate": true
+  },
+  "proof_adapter_review": "The repaired proof preserves the declaration and budget definitions. The n=1 branch reduces to the seventy-vertex witness; the other branch extracts the rectangle witness and rewrites only the budget conditional. The strict conclusion still follows from K <= KStrict.",
+  "final_proof_editorial_review": {
+    "reviewed_utc": "2026-12-15T19:33:22.383354+00:00",
+    "file": "PROOF.md",
+    "sha256": "f5020f96ea740b854e8300574bfe96995fefefb4e6c2db3081a226ee63072227",
+    "review_type": "AI-assisted prose review against the formal source; no external human review",
+    "changes": [
+      "Explicit types and dependency order for mathematical objects",
+      "Placement maps and support expressions defined for all real parameters",
+      "Inverse-transpose identity and strict support preservation restricted to positive parameters"
+    ],
+    "formal_source_checked": "AntiDurer/Embedding.lean",
+    "lemmas_checked": [
+      "placed_inner",
+      "placed_zero",
+      "placedNormal_zero",
+      "supportGap_zero",
+      "supportGap_continuous"
+    ],
+    "mathematical_claims_changed": false,
+    "lean_sources_changed": false,
+    "concrete_issues": []
+  }
+}

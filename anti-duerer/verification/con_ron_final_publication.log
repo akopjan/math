@@ -1,0 +1,28 @@
+COMMAND: /workspace/scratch/193def7878c2/palomar_tools/con-ron --verified --jobs=1 --progress=10s /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+START UTC: 2026-12-15T19:03:36.093440+00:00
+con-ron: reading /workspace/scratch/193def7878c2/audit_source/exports/solution.ndjson
+con-ron: parse done: 40227 fold records — the file's 40227, 0 built-in prelude records synthesised; store 8742497 expression, 1709 level, 273469 name nodes t=6.335s (parse 6.335s)
+con-ron: checking: 40227 declarations on 1 workers t=6.335s
+con-ron: check 27539 (68%) t=16.359s
+con-ron: check 29382 (73%) t=26.726s
+con-ron: check 30831 (76%) t=37.523s
+con-ron: check 31036 (77%) t=50.701s
+con-ron: check 31044 (77%) t=61.124s
+con-ron: check 31050 (77%) t=75.371s
+con-ron: check 31054 (77%) t=86.984s
+con-ron: check 31058 (77%) t=97.718s
+con-ron: check 31066 (77%) t=109.225s
+con-ron: check 31133 (77%) t=123.692s
+con-ron: check 31149 (77%) t=134.396s
+con-ron: check 31161 (77%) t=149.909s
+con-ron: check 31169 (77%) t=162.262s
+con-ron: check 31177 (77%) t=176.317s
+con-ron: check 31268 (77%) t=187.440s
+con-ron: check 31962 (79%) t=202.233s
+con-ron: check 31970 (79%) t=213.522s
+con-ron: check 31978 (79%) t=225.614s
+con-ron: check 31986 (79%) t=237.692s
+con-ron: check 31994 (79%) t=250.413s
+con-ron: check 32002 (79%) t=260.821s
+con-ron: check 32010 (79%) t=271.924s
+con-ron: check 32018 (79%) t=282.120s

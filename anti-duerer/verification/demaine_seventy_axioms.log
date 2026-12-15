@@ -1,0 +1,7 @@
+'Durer.Champions.Tet70ZeroDeg3.tet70_zerodeg3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.K_gt_one_of_demaine_noNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.antiDurer_vertices_seventy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.antiDurer_geometric_seventy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntiDurer.antiDurer_strict_geometric_seventy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0

@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-12-15T19:10:01.639059+00:00",
+  "check": "con-ron verified replay, first final-publication attempt",
+  "log": "con_ron_final_publication.log",
+  "log_sha256_at_observation": "cc57a3d401fbd5c509e4fcdb0dd967cbc123aa044fda32479c87ee05d37daa17",
+  "last_logged_progress": "32018 of 40227 declarations; t=282.120s",
+  "process_session": 45555,
+  "poll_result": "write_stdin failed: Unknown process id 45555",
+  "verdict_recorded": false,
+  "exit_status_recorded": false,
+  "classification": "Execution session lost before a recorded verdict; neither acceptance nor rejection is inferred",
+  "next_action": "Retain this log and repeat the same verified checker on the unchanged export under a new log filename."
+}

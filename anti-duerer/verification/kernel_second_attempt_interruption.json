@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-12-15T19:19:28.221107+00:00",
+  "check": "Fresh Lean replay, second final-publication attempt",
+  "log": "kernel_final_publication_retry.log",
+  "log_sha256": "51d731f7c0b71e454e0e7d20718634ca9d7ff339e75ae71b76ef37eea3ba55c1",
+  "process_session": 22692,
+  "action": "Assistant sent Ctrl-C to the TTY session to run final kernel checks sequentially",
+  "execution_tool_exit_status": 1,
+  "execution_tool_output": "^C",
+  "proof_verdict_recorded": false,
+  "reason": "MemAvailable fell from 3.46 GiB to 2.70 GiB during concurrent replay; preserve resources for the independent checker",
+  "classification": "Deliberate resource-scheduling interruption, not a proof rejection",
+  "next_action": "After con-ron exits, run the same unchanged consolidated export through fresh Lean alone."
+}

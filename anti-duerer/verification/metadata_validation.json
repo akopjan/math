@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-12-15T18:37:27.098242+00:00",
+  "metadata_file": "/workspace/scratch/193def7878c2/audit_source/formalization.yaml",
+  "validator_sha256": "6003a4afcfb915050401eac1d93fdea168bedcf461165d0d5234fdc9306f0624",
+  "checks": [
+    {
+      "name": "yaml",
+      "passed": true
+    },
+    {
+      "name": "upstream_v0.4_schema",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "name": "official_palomar_metadata",
+      "passed": true
+    },
+    {
+      "name": "official_orcid_registry",
+      "passed": true,
+      "detail": "No ORCID identifiers declared"
+    }
+  ],
+  "not_checked": [
+    "repository licence recognition",
+    "repository layout",
+    "Lean and proof verification"
+  ],
+  "references": {
+    "upstream_schema_version": "v0.4",
+    "upstream_commit": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+    "palomar_profile_version": 4,
+    "palomar_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "integrity_verified": true
+  },
+  "metadata_sha256": "475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b",
+  "summary": {
+    "project_authors": [
+      "Arseniy Akopyan"
+    ],
+    "result_origin": "original",
+    "repository_role": "substantive-development",
+    "automation_methods": [
+      "agent"
+    ],
+    "related_formalizations": [
+      {
+        "identifier": "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/tree/132dd0d232c418237538c28371c514cc646e8d7a",
+        "relationship": "builds-on",
+        "note": "Pinned upstream commit, 13 December 2026. The unmodified FlatDurer proof library supplies the local certified obstruction. AntiDurer adds ordinary polygonal facets, a genuine minimum, geometric realization, rational replication, component counting, quantitative bounds, and semantic bridges."
+      },
+      {
+        "identifier": "https://github.com/edemaine/ununfoldable-convex/tree/4b8b13921afae12db4207e5b34499f81e5137086",
+        "relationship": "builds-on",
+        "note": "The unchanged Tet70ZeroDeg3 source and its selected dependency closure supply the seventy-vertex case. The DemaineCompatibility and Demaine70 modules transfer its no-net theorem to the present maximal-facet sheet minimum and geometric polyhedron representation. The two developments' underlying rigid-development and overlap predicates agree definitionally."
+      }
+    ]
+  },
+  "passed": true
+}

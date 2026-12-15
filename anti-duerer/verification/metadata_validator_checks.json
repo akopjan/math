@@ -1,0 +1,36 @@
+{
+  "checked_at_utc": "2026-12-15T17:48:31.517450+00:00",
+  "validator_sha256": "6003a4afcfb915050401eac1d93fdea168bedcf461165d0d5234fdc9306f0624",
+  "cases": [
+    {
+      "case": "valid_current_snapshot",
+      "expected_exit_code": 0,
+      "actual_exit_code": 0,
+      "failed_checks": []
+    },
+    {
+      "case": "invalid_upstream_method",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "failed_checks": [
+        "upstream_v0.4_schema"
+      ]
+    },
+    {
+      "case": "missing_palomar_related_relationship",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "failed_checks": [
+        "official_palomar_metadata"
+      ]
+    },
+    {
+      "case": "mixed_original_and_source_based_origin",
+      "expected_exit_code": 1,
+      "actual_exit_code": 1,
+      "failed_checks": [
+        "official_palomar_metadata"
+      ]
+    }
+  ]
+}

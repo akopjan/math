@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-15T19:01:54.659859+00:00",
+  "scope": "Exact SHA-256 and target-order match between isolated checked-source exports and consolidated root Lake-build exports",
+  "exports": [
+    {
+      "side": "challenge",
+      "bytes": 82781061,
+      "sha256": "dec1d3e0b16530ca6dc479e1a4a8f45789b1a8e5a6726383b42d1937cc736677",
+      "target_order_identical": true,
+      "exports_identical": true
+    },
+    {
+      "side": "solution",
+      "bytes": 472462951,
+      "sha256": "15302e341da0ab668212dfd164fe3d38b93cf611ca6bd01713a202f308ffe512",
+      "target_order_identical": true,
+      "exports_identical": true
+    }
+  ]
+}

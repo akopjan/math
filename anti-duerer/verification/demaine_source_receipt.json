@@ -1,0 +1,957 @@
+{
+  "commit": "4b8b13921afae12db4207e5b34499f81e5137086",
+  "target": "Durer.Champions.Tet70ZeroDeg3",
+  "module_count": 68,
+  "source_bytes": 5598987,
+  "dependency_order": [
+    "Durer.Defs",
+    "Durer.Polytope",
+    "Durer.Forest.Graph",
+    "Durer.Forest",
+    "Durer.Lrat",
+    "Durer.Finite3D.Rigid2D",
+    "Durer.Asymptotic.FlatCap",
+    "Durer.Asymptotic.Frames",
+    "Durer.Asymptotic.Witnesses",
+    "Durer.AsymptoticOverlap",
+    "Durer.Finite3DCapBridge.TetCongruence",
+    "Durer.AsymptoticCapBridge.SqueezeAndPoly",
+    "Durer.Interval",
+    "Durer.Finite3D.RotationProduct",
+    "Durer.Finite3DOverlap",
+    "Durer.Finite3DCapBridge.CutTreeBuild",
+    "Durer.Finite3DCapBridge.RefUnfolding",
+    "Durer.Finite3DCapBridge.CapGeomCert",
+    "Durer.Finite3DCapBridge.EdgeClauseCert",
+    "Durer.Finite3DCapBridge",
+    "Durer.AsymptoticCapBridge.RatCert",
+    "Durer.AsymptoticCapBridge",
+    "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay0",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay1",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay2",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay3",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay4",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay5",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay6",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay7",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay8",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay9",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay10",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay11",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay12",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay13",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay14",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay15",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay16",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay17",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay18",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay19",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay20",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay21",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay22",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay23",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay24",
+    "Durer.Champions.Tet70ZeroDeg3.Strong.NoNet",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Data",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Replay",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2",
+    "Durer.Champions.Tet70ZeroDeg3.Weak.NoNet",
+    "Durer.Champions.Tet70ZeroDeg3.PolyCert",
+    "Durer.Champions.Tet70ZeroDeg3"
+  ],
+  "external_imports": [
+    "Init",
+    "Init.Data.Nat.Bitwise.Lemmas",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.CharP.Two",
+    "Mathlib.Algebra.Field.ZMod",
+    "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "Mathlib.Analysis.Calculus.Deriv.Pow",
+    "Mathlib.Analysis.Calculus.MeanValue",
+    "Mathlib.Analysis.Convex.Combination",
+    "Mathlib.Analysis.Convex.Extreme",
+    "Mathlib.Analysis.Convex.Hull",
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Analysis.Normed.Affine.Isometry",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+    "Mathlib.Data.Finset.Basic",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Fintype.Quotient",
+    "Mathlib.Data.Fintype.Sigma",
+    "Mathlib.Data.List.Count",
+    "Mathlib.Data.List.Perm.Basic",
+    "Mathlib.Data.Sym.Sym2",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.LinearAlgebra.Dimension.RankNullity",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+    "Mathlib.LinearAlgebra.Matrix.Rank",
+    "Mathlib.Logic.Relation",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Push",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.SplitIfs",
+    "Mathlib.Tactic.Tauto",
+    "Mathlib.Topology.Order.Basic"
+  ],
+  "modules": {
+    "Durer.Champions.Tet70ZeroDeg3": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3.lean",
+      "bytes": 4035,
+      "git_blob": "f8d4b4f99a6b9383d040597ff98da967fc9b61d5",
+      "sha256": "a31e1b96bc463656ebbd42aabd245fcfeee2542949aa8850adfd8e319893208c",
+      "imports": [
+        "Durer.Defs",
+        "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.NoNet",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.NoNet",
+        "Durer.Champions.Tet70ZeroDeg3.PolyCert"
+      ]
+    },
+    "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge": {
+      "path": "lean/Durer/AsymptoticCapBridge/TwoStrongTwoWeakBridge.lean",
+      "bytes": 198682,
+      "git_blob": "684771751c51d06036eb1c3e1cb032c24c3bd907",
+      "sha256": "74557d0a97eaa2f380e80926b9d1f6bebce2f228bbbc0872d10a6d8122ec39b2",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Interval",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.PolyCert": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/PolyCert.lean",
+      "bytes": 68177,
+      "git_blob": "c433f456eb3b44ff4ac6994409bff7b3a88bcbc3",
+      "sha256": "08d4936150b05378f79246e5ec1cb22819bc7418bd25bee25a463045b006fa0f",
+      "imports": [
+        "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.NoNet": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/NoNet.lean",
+      "bytes": 4305,
+      "git_blob": "5a13c8019ce12ea90d3ab8acf2646eddea58217d",
+      "sha256": "94d6e586b45d979982bc34e4165949bafa4c51e3039c71684b3b5c9e6f38d5ca",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay0",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay1",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay2",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay3",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay4",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay5",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay6",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay7",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay8",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay9",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay10",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay11",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay12",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay13",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay14",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay15",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay16",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay17",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay18",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay19",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay20",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay21",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay22",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay23",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Replay24"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.NoNet": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/NoNet.lean",
+      "bytes": 2332,
+      "git_blob": "ddb6883ebbe2a7df3012616d2c0bbef12315649c",
+      "sha256": "f2ca46261230faa6611c5489dcc3e25816bfa35cc8a7b258840ddecb1cb7b9a8",
+      "imports": [
+        "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Replay",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2"
+      ]
+    },
+    "Durer.Defs": {
+      "path": "lean/Durer/Defs.lean",
+      "bytes": 7245,
+      "git_blob": "70685426730b4404542de30c188b7b08fd8d3109",
+      "sha256": "cf2fb146ba74fdbf0e6b1cc910290117e77f0fbfbbddea6f18ea23d0076c9b44",
+      "imports": [
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.Convex.Extreme",
+        "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+        "Mathlib.Logic.Relation"
+      ]
+    },
+    "Durer.AsymptoticCapBridge": {
+      "path": "lean/Durer/AsymptoticCapBridge.lean",
+      "bytes": 41070,
+      "git_blob": "a87362b1f248b06c805a172bbfab797f33018079",
+      "sha256": "9956d6b56f2f13abc01cbf224045613f5786cddb83b2a196c901b8e7dc0d4147",
+      "imports": [
+        "Durer.AsymptoticCapBridge.SqueezeAndPoly",
+        "Durer.AsymptoticCapBridge.RatCert",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Clauses.lean",
+      "bytes": 610,
+      "git_blob": "191fc97cd300cba6e50f9bcc7ce6c8dfc11af584",
+      "sha256": "621c117e88b30a50373d7e13ccad207894e52cb56b763ad4421dd1f4c93660b8",
+      "imports": [
+        "Durer.Lrat",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Data": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Data.lean",
+      "bytes": 272462,
+      "git_blob": "76a297eccad7ee87541912ac1fa88ad35391b0f3",
+      "sha256": "5b40b9a8fd9a47a834e04b70f1abe27e61d570a0dce8d2d74e86ed9e911dbb5c",
+      "imports": [
+        "Durer.AsymptoticCapBridge"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.GeomCert": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/GeomCert.lean",
+      "bytes": 2591,
+      "git_blob": "9d8f87cb39060b890545ebbf76c4a2ed01579cef",
+      "sha256": "0693dd82209596ea0e02f50aea08385c5bf96a6e39c2d2e00e8b9aae35e3bb56",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert0": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/OrigCert0.lean",
+      "bytes": 2596,
+      "git_blob": "8ea60c770ca51a528262af96c020a0ef000fbb86",
+      "sha256": "5359497ecd873c54cd1742ad4d9c47334964d97caf495a5d94c93c38df238d8b",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert1": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/OrigCert1.lean",
+      "bytes": 2616,
+      "git_blob": "701c3259fbc0d67e253a3a9e751eea5ae4dfaab8",
+      "sha256": "9fdf79bccd8d10efeeda9d08d8ff873d9597a67ef6bf11502e04f81049ee1b43",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert2": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/OrigCert2.lean",
+      "bytes": 2612,
+      "git_blob": "a7506dc696bf129627befff9493ae00c08e951ee",
+      "sha256": "c587c6368aeb23fa4cbd3614afff7dd17067a10e1603274731191da6f1f02735",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.OrigCert3": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/OrigCert3.lean",
+      "bytes": 1492,
+      "git_blob": "940be175c147b71b3d46676184e088fc296f6f82",
+      "sha256": "3147aac9c128bffcfc5e0720eb2a877ffa8d75d3e7a14d3ac46ac828a1b148a3",
+      "imports": [
+        "Durer.AsymptoticCapBridge",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay0": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay0.lean",
+      "bytes": 76838,
+      "git_blob": "67ccdd0d03bd02be7e1bd77affb516ee9209372a",
+      "sha256": "075ae36af0c674c74b83aa9e3c4e13b3dcdf3eef4066a6402711ef7e7e8fa3f2",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay1": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay1.lean",
+      "bytes": 76637,
+      "git_blob": "4a09770aba8bc8b9b3352874b093c2590b160162",
+      "sha256": "f6d5b93343f86d5061bd02cd833d911d0377fcaf00ba3e3cb85168bdaf22ab05",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay10": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay10.lean",
+      "bytes": 73674,
+      "git_blob": "9f34c980aa88977611244bd3a5c58cbe5bbb1535",
+      "sha256": "f0bb2803adc0f6335a6ca4d536b1323de78e7ef113df16e6e9641b30575eb224",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay11": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay11.lean",
+      "bytes": 73965,
+      "git_blob": "6e169847e635531d4721bf1fcc70b10e7eb5d9c2",
+      "sha256": "bca5e605eb0e02ae731dbe8f57f4d82142d17af07ea8e2710b72a2ebdc18fb76",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay12": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay12.lean",
+      "bytes": 74243,
+      "git_blob": "87f1dd66176f8a3884d3cdc161525aadc44ec170",
+      "sha256": "3a59714e4ee96536cc7b42e0af6d5385768001311336885ef35f6f768bab7221",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay13": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay13.lean",
+      "bytes": 73465,
+      "git_blob": "1744ab04bce4bdd4cfda68c9a64998b2d322c6bf",
+      "sha256": "301e60851390b23a1dc2efa88f161701218ccd6cdc6060ebcf2f4f92218ebcf8",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay14": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay14.lean",
+      "bytes": 73860,
+      "git_blob": "370b170f034532697c1db6fe96eecaac4a74635b",
+      "sha256": "13ab5e8870c71c0f8b93ae4ee9954026a07a11a7b101f97e32606f922f6104cc",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay15": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay15.lean",
+      "bytes": 73507,
+      "git_blob": "80e5bc172edf7d33c2690264ef98934b2e7e2dd4",
+      "sha256": "1c45d5956ffee8e51afe7e1092d6f151fb69d77842c0acc50db19250206b8e7a",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay16": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay16.lean",
+      "bytes": 73963,
+      "git_blob": "5c000df3afda0d8f9b292967a83d118843bab68f",
+      "sha256": "29396fa6ef02f8cc4d9a92d1ebfc7b32b246de82eb3d8bc3dd93f4343ce2fd37",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay17": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay17.lean",
+      "bytes": 73580,
+      "git_blob": "7da5ce2f8fada25025d97069998ccec099e0d57b",
+      "sha256": "98e6b735a3d53e43eeff053b6c9b75d5c206afcf4463a6653f9090ef3de877d6",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay18": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay18.lean",
+      "bytes": 73761,
+      "git_blob": "bf92359c627875454cb51aa83dfa11e641318ae9",
+      "sha256": "3b17bfdb7076d7c1ca98e6fc81a654acb31a83a7be17d89284427dad976f684c",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay19": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay19.lean",
+      "bytes": 73812,
+      "git_blob": "bc7493444e1634e6176754ec732fc2f8338e8ded",
+      "sha256": "4db6a95a6747e16f88ce50288177a99e7350b777c4119a9e3cd6c57fa93569dd",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay2": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay2.lean",
+      "bytes": 74400,
+      "git_blob": "c197651611497f5f510c3da88e4f5b136640a415",
+      "sha256": "56bfd13357fc99e20e571c97b6e4909f0ce68564dd595b5db5f1388f1ddedcac",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay20": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay20.lean",
+      "bytes": 73488,
+      "git_blob": "2eedab26437d8a844fb760a07081a5b6d5ee78bc",
+      "sha256": "ef96e92b0b6dfcc6f632934903fa98f92939d5c87272a8b2ae1df9eb19ab49fe",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay21": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay21.lean",
+      "bytes": 73751,
+      "git_blob": "483630fcff78c1abc1668af4233551e4d6101a94",
+      "sha256": "217fe65f6a544970c86526b9866fbb178eaa3410f3947f7a20109c342f630a8c",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay22": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay22.lean",
+      "bytes": 74929,
+      "git_blob": "cc8a891435e16c52d009f81182f7ed394c7b7bf8",
+      "sha256": "c0da914507bea8a8f8f61a2145c60c1038ba3fe50b0497298b9db180e64ce92f",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay23": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay23.lean",
+      "bytes": 73196,
+      "git_blob": "9132136960801a6b386bc273cd1a919c2186b3e0",
+      "sha256": "130938478cd8b5a675773071bea4269ba69a0a41be4a8a7af9aaedf442b38d05",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay24": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay24.lean",
+      "bytes": 38241,
+      "git_blob": "cef9ee2bed46e9b5d6caf88bc34644bb646105d3",
+      "sha256": "d4499775c7918e9555212fc27824ad5648c5843dedbb3a167e3cacd4ef02620d",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay3": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay3.lean",
+      "bytes": 75051,
+      "git_blob": "b2a684852b23d4b6313d584c2fb5659bc6bbdc56",
+      "sha256": "6690b3b5eacee44ad2da4ac6170c2ae77f7d16e1936be13a9a3124e08a7db1b1",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay4": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay4.lean",
+      "bytes": 73889,
+      "git_blob": "b939a360994bb5f90844661f10f0654491ce94d7",
+      "sha256": "55c0516f93738bccd735705cb13e91efc2b7d37a8134540093e47dec7dacd098",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay5": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay5.lean",
+      "bytes": 74026,
+      "git_blob": "758b141268e55b18d02251b296d9811670b2bafc",
+      "sha256": "81cde56e348636ab0a550c1db08b0e533fc52d4353063a7b32e0b439d7e4529f",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay6": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay6.lean",
+      "bytes": 73588,
+      "git_blob": "e99b054617b7bc93674baca1fe617a390df6a742",
+      "sha256": "6d58c5688285191e5657522457182fa86f072b93919bc678ad68b60846a6adbb",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay7": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay7.lean",
+      "bytes": 73978,
+      "git_blob": "1161967cc7815b41d4523dd2916971cd27bbcca6",
+      "sha256": "8b093c64c4a3707c6bc6f3aa705b65053b587c317a4623dbbfa4e670e10efac1",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay8": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay8.lean",
+      "bytes": 73965,
+      "git_blob": "d9f9b923a8f8ea6c712ececf4ad1a53b589a2527",
+      "sha256": "f095db841bf29f715a79604ba678cb8833003b049bd2eae0df3accd019f095ab",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Replay9": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Replay9.lean",
+      "bytes": 74515,
+      "git_blob": "65aba88ac9a1656c1f8ffa55fd89604e3d93940c",
+      "sha256": "fb3eb30878a19af50cae34470b01b7d38050c49c5938877b49e9b02212cc1f8f",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/Clauses.lean",
+      "bytes": 34137,
+      "git_blob": "a8282b2aa5ae2f381eaed4ed7de30bc319ecf35d",
+      "sha256": "bd6d31b358043d0bf40b3912a6c9c0eb2e13465c2740a9c40403072279509fb9",
+      "imports": [
+        "Durer.Lrat"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Data": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/Data.lean",
+      "bytes": 128151,
+      "git_blob": "9dce1c055658f2f5b93a4ec66d8e9a991b008695",
+      "sha256": "4734cf12a34cce0bdb9dea0e8f3efabd2ba5c927166b53903692bca004e95b08",
+      "imports": [
+        "Durer.AsymptoticCapBridge.TwoStrongTwoWeakBridge"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.OrigCert": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/OrigCert.lean",
+      "bytes": 426,
+      "git_blob": "cc9cca2df27e13f6935e39da9c8c1037585d75b6",
+      "sha256": "c9619f7734b18f91bb134c3e94a17e5ed65d4128a2742440d0ba014f7015a49e",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data",
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert0": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/PathCert0.lean",
+      "bytes": 387,
+      "git_blob": "b122337d2ff8e0ab1707f16118cd952ae1d9e806",
+      "sha256": "551174c0ad9a02b37e54619bb5a6c1996484a67898c6e66ae8e4e54219b8527d",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert1": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/PathCert1.lean",
+      "bytes": 388,
+      "git_blob": "f07d427e0124cf7f078d245ad7c7eb4d06c59615",
+      "sha256": "b141c02c258cd65d80aae2821e35c14f027baf85730083157c32af89713e2837",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.PathCert2": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/PathCert2.lean",
+      "bytes": 388,
+      "git_blob": "45a14603500bdf9cd565e5d4f98c849352e5ac0c",
+      "sha256": "7eaa83b4cc877deed7ecaac1c81d9a533e407bd688235dbb5228d9745b494776",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Data"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Weak.Replay": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Weak/Replay.lean",
+      "bytes": 30513,
+      "git_blob": "8a682840c017a4c583ecd7bdea4cbb8bc7987bf0",
+      "sha256": "15a4c94d0de344bf8d57ff11eeab1247a347287d518a4a73a862f03b35774604",
+      "imports": [
+        "Durer.Champions.Tet70ZeroDeg3.Weak.Clauses"
+      ]
+    },
+    "Durer.Interval": {
+      "path": "lean/Durer/Interval.lean",
+      "bytes": 60011,
+      "git_blob": "dc2af7ce29c4801ac6e2e595f28da6fbd9218cbb",
+      "sha256": "a7c2545cd8c749f45a3ef1e93a65f8972d26d49c9a3e34fad2f2eafa3196786c",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.NormNum"
+      ]
+    },
+    "Durer.AsymptoticCapBridge.RatCert": {
+      "path": "lean/Durer/AsymptoticCapBridge/RatCert.lean",
+      "bytes": 104731,
+      "git_blob": "7c32dd2cad261eb1eced13e379f80f1f18bd6111",
+      "sha256": "5f5bbf269823925bdc9f0a75f7d4d1fa10d48c2c7342d458e0b333e0bbfc4162",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Lrat",
+        "Durer.Polytope",
+        "Durer.AsymptoticOverlap",
+        "Durer.Finite3DCapBridge",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.AsymptoticCapBridge.SqueezeAndPoly": {
+      "path": "lean/Durer/AsymptoticCapBridge/SqueezeAndPoly.lean",
+      "bytes": 122130,
+      "git_blob": "ee400846e257ac2ea5cfb1a204422a28eda4214f",
+      "sha256": "faa121511b20cb32d132adabc5c26961fe31bf0c1c0143498bd2d68afa57f174",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Polytope",
+        "Durer.Forest",
+        "Durer.AsymptoticOverlap",
+        "Durer.Finite3DCapBridge.TetCongruence",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses0": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Clauses0.lean",
+      "bytes": 1095928,
+      "git_blob": "0f3f8ed7be36152d18cb63bbf7287380c3abf18c",
+      "sha256": "eb710a4433eddf3810f60041cf6e8be69350642dcb04904eb79d28905d795225",
+      "imports": [
+        "Durer.Lrat"
+      ]
+    },
+    "Durer.Champions.Tet70ZeroDeg3.Strong.Clauses1": {
+      "path": "lean/Durer/Champions/Tet70ZeroDeg3/Strong/Clauses1.lean",
+      "bytes": 176066,
+      "git_blob": "5c7c0ffacb03a32618e94cdf5c209989f2e6a2fc",
+      "sha256": "a2ce814adcef94771da367ccbc160698f682f916551d7914c7389f3347b20e4f",
+      "imports": [
+        "Durer.Lrat"
+      ]
+    },
+    "Durer.Lrat": {
+      "path": "lean/Durer/Lrat.lean",
+      "bytes": 12630,
+      "git_blob": "2eabcd0441efdf9b736f834a3b83cd62fd9b20c7",
+      "sha256": "3f89dab6e34ba94eadd66fea92e1c46d5274255f1c0a9e61335f971d2749d017",
+      "imports": [
+        "Init"
+      ]
+    },
+    "Durer.AsymptoticOverlap": {
+      "path": "lean/Durer/AsymptoticOverlap.lean",
+      "bytes": 44706,
+      "git_blob": "7b98e1ae9b5fca97a1116a672554092e2f6a8d3b",
+      "sha256": "debbed522c1ec4f3893fcbb3ed618101829c5b935cc498e713081745531909b6",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Lrat",
+        "Durer.Asymptotic.FlatCap",
+        "Durer.Asymptotic.Frames",
+        "Durer.Asymptotic.Witnesses",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Finite3DCapBridge": {
+      "path": "lean/Durer/Finite3DCapBridge.lean",
+      "bytes": 13587,
+      "git_blob": "cc8e42614bd6527a7f509be9e5b50a572de01891",
+      "sha256": "5193a92676dfcc6b3212979a307d2751f922c9aff332c87c819755b25e162a18",
+      "imports": [
+        "Durer.Finite3DCapBridge.TetCongruence",
+        "Durer.Finite3DCapBridge.CutTreeBuild",
+        "Durer.Finite3DCapBridge.RefUnfolding",
+        "Durer.Finite3DCapBridge.CapGeomCert",
+        "Durer.Finite3DCapBridge.EdgeClauseCert",
+        "Mathlib.Tactic.Linarith"
+      ]
+    },
+    "Durer.Finite3DCapBridge.TetCongruence": {
+      "path": "lean/Durer/Finite3DCapBridge/TetCongruence.lean",
+      "bytes": 36783,
+      "git_blob": "f8f9710456b7fff627d46d4c22f2498bec0c0cfa",
+      "sha256": "b9aaf27733d4f65e1927f5644e24b3816479060d74a3f7788332b392dbc0a0b6",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Polytope",
+        "Durer.Forest",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Forest": {
+      "path": "lean/Durer/Forest.lean",
+      "bytes": 116531,
+      "git_blob": "e7bf565e3c00f063b981a88374ac70ebf7b83098",
+      "sha256": "37d84c032249fe1c5ddfcac9cb06f81c862810ca9ccf8cdc2b2953ac040fd9c5",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest.Graph",
+        "Mathlib.LinearAlgebra.Matrix.Rank",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.CharP.Two",
+        "Mathlib.Algebra.Field.ZMod",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.LinearAlgebra.Dimension.Finrank",
+        "Mathlib.LinearAlgebra.Dimension.RankNullity",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Push",
+        "Mathlib.Tactic.SplitIfs",
+        "Mathlib.Tactic.Tauto"
+      ]
+    },
+    "Durer.Polytope": {
+      "path": "lean/Durer/Polytope.lean",
+      "bytes": 179481,
+      "git_blob": "ad11d76acbec3b4d5362415f51f5d36cba244e4f",
+      "sha256": "9d10fbf272de3fafd63a8a3701cd6e204c10aac652ca2d44c478e3a8141a79e0",
+      "imports": [
+        "Durer.Defs",
+        "Mathlib.Analysis.Convex.Hull",
+        "Mathlib.Analysis.Convex.Combination",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+        "Mathlib.Data.List.Perm.Basic",
+        "Mathlib.Data.List.Count"
+      ]
+    },
+    "Durer.Asymptotic.FlatCap": {
+      "path": "lean/Durer/Asymptotic/FlatCap.lean",
+      "bytes": 52297,
+      "git_blob": "9df67303b7f96c6de2066a13438b4cedb1ac0820",
+      "sha256": "f6db84175c082637301f1332f8429f0b996ded5408b68a0cf6a41e7aae86803f",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Finite3D.Rigid2D",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Asymptotic.Frames": {
+      "path": "lean/Durer/Asymptotic/Frames.lean",
+      "bytes": 104261,
+      "git_blob": "1bc208bbba7737048e9932860609e3a07174b36e",
+      "sha256": "15531692e4c20f2e4324eb2235202e6f03c452fc1ac63aa4d5899e0a3a27329b",
+      "imports": [
+        "Durer.Asymptotic.FlatCap",
+        "Durer.Finite3D.Rigid2D",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Asymptotic.Witnesses": {
+      "path": "lean/Durer/Asymptotic/Witnesses.lean",
+      "bytes": 89957,
+      "git_blob": "4b9676f38fa8a651d2e93f2b6428c06131c47952",
+      "sha256": "059e6da2b2af8b65aa2a4b79169be9c05b36f87bb49c60abd6315557e529bb5c",
+      "imports": [
+        "Durer.Asymptotic.Frames",
+        "Durer.Finite3D.Rigid2D",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "Durer.Finite3DCapBridge.CapGeomCert": {
+      "path": "lean/Durer/Finite3DCapBridge/CapGeomCert.lean",
+      "bytes": 119300,
+      "git_blob": "f03f0120347972337eae9e6f564cd04d7d15128e",
+      "sha256": "4cd21a13d70cc8bee299eadc558fd9dd209f3fac191c1e685cdf013d1de5a579",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Interval",
+        "Durer.Finite3DOverlap",
+        "Durer.Finite3DCapBridge.CutTreeBuild",
+        "Durer.Finite3DCapBridge.RefUnfolding",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Finset.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "Durer.Finite3DCapBridge.CutTreeBuild": {
+      "path": "lean/Durer/Finite3DCapBridge/CutTreeBuild.lean",
+      "bytes": 119282,
+      "git_blob": "689689a50656752776f5dac1bc437c898adae4f7",
+      "sha256": "778676ca24f9b3cdc93d6185394c3b68276f725cae65b671c2be23767802f6fa",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Finite3DOverlap",
+        "Mathlib.Data.List.Perm.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "Durer.Finite3DCapBridge.EdgeClauseCert": {
+      "path": "lean/Durer/Finite3DCapBridge/EdgeClauseCert.lean",
+      "bytes": 149132,
+      "git_blob": "3a32425efcec3e529c03ef39e584e25436e51714",
+      "sha256": "50032371365c4a87612f4582350012ffde52c72830b6a6aecc6113e46e2832dc",
+      "imports": [
+        "Durer.Lrat",
+        "Durer.Finite3DCapBridge.CapGeomCert",
+        "Init.Data.Nat.Bitwise.Lemmas",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "Durer.Finite3DCapBridge.RefUnfolding": {
+      "path": "lean/Durer/Finite3DCapBridge/RefUnfolding.lean",
+      "bytes": 152258,
+      "git_blob": "cdfe5aab664e0f55d15b0753e14aa3db7606a595",
+      "sha256": "d26327da29cefd0e4aae1d0ba950fb038fad31af32dcc0f4fb1be302e519097c",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Forest",
+        "Durer.Finite3DOverlap",
+        "Durer.Finite3DCapBridge.CutTreeBuild",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Finset.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "Durer.Forest.Graph": {
+      "path": "lean/Durer/Forest/Graph.lean",
+      "bytes": 64091,
+      "git_blob": "5ba7324e4f27eb7a53308df93582447637ce8c0c",
+      "sha256": "57c2dd57d3651976f1b18ff11a80e0ca6b6982c012b645d3c99c168452ae09e3",
+      "imports": [
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fintype.Quotient",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.Sym.Sym2",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Logic.Relation",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.CharP.Two",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Push",
+        "Mathlib.Tactic.SplitIfs",
+        "Mathlib.Tactic.Tauto"
+      ]
+    },
+    "Durer.Finite3D.Rigid2D": {
+      "path": "lean/Durer/Finite3D/Rigid2D.lean",
+      "bytes": 65200,
+      "git_blob": "2ccd84df17fd68531175f97cc21bb74b692fb6ad",
+      "sha256": "f4b9aa27a06d268af2330c229bb4c19f7cf6bdfa4653f1bc176008601d8fb6ae",
+      "imports": [
+        "Durer.Defs",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.Normed.Affine.Isometry",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Analysis.Convex.Hull",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FinCases"
+      ]
+    },
+    "Durer.Finite3DOverlap": {
+      "path": "lean/Durer/Finite3DOverlap.lean",
+      "bytes": 75659,
+      "git_blob": "98fc4156eb42a39ae9fc14595aea3e6d253b94fa",
+      "sha256": "38fd3cb0c968c76e08757cabbc35d16e739122478e9d8b86ac0e436e1755c962",
+      "imports": [
+        "Durer.Defs",
+        "Durer.Interval",
+        "Durer.Finite3D.Rigid2D",
+        "Durer.Finite3D.RotationProduct",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    },
+    "Durer.Finite3D.RotationProduct": {
+      "path": "lean/Durer/Finite3D/RotationProduct.lean",
+      "bytes": 21429,
+      "git_blob": "14d14f9e166659a5a818e783d605c2293d7c9ec8",
+      "sha256": "bdb894add9f3ecdc29f440a3a8f441b30f623ecb96ad38861a6332a488b3bc1e",
+      "imports": [
+        "Durer.Finite3D.Rigid2D",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ]
+    }
+  }
+}
