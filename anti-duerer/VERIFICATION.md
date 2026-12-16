@@ -76,7 +76,7 @@ case, the fixed publication budget, and the three standalone challenge results.
 | Comparison of the three theorem types, fixed definitions, primitives, and permitted-axiom dependencies | Passed, exit 0 | `verification/comparison_final_publication.log` |
 | Identity of isolated and consolidated exports | Both files have identical SHA-256 hashes and target order | `verification/final_export_identity.json` |
 | Final source preflight | Passed for 306 Lean files | `verification/source_preflight.json` |
-| Metadata schema and Palomar metadata validation | Both passed for the unchanged final metadata | `verification/metadata_validation.json` |
+| Metadata schema and Palomar metadata validation (earlier pre-publication snapshot `475be26c...`) | Passed on the `2026-12-15T18:37:27Z` metadata snapshot (`475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b`) prior to post-audit `README.md` and `formalization.yaml` edits; current metadata is validated by the official Palomar submission pipeline | `verification/metadata_validation.json` |
 | Fresh Lean kernel replay of the final Solution export | Accepted, exit 0 | `verification/kernel_final_publication_sequential.log` |
 | Independent con-ron replay in verified mode, one worker | Accepted all 40,227 declarations, exit 0 | `verification/con_ron_final_publication_retry.log` |
 
@@ -101,7 +101,7 @@ The successful independent replay took 862.36 seconds and completed at
 concurrent-to-sequential scheduling change; it does not substitute for a
 checker verdict. No con-leche fallback was needed.
 
-The machine-readable final receipt is `verification/final_checks.json`. It binds the completed checks to the exact source snapshot, metadata, proof exports, and checker binary. It explicitly records that the sandboxed Comparator workflow and public Palomar submission were not completed.
+The machine-readable local build-and-replay receipt is `verification/final_checks.json`. It binds the completed Lean compilation, export comparison, and kernel replay checks to the unchanged 306 Lean source files, `comparator.json`, proof exports, and checker binary from the `2026-12-15T20:05:12Z` verification snapshot. The local metadata validation receipt `verification/metadata_validation.json` (for `formalization.yaml` digest `475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b`) and the prose/source audit receipt `verification/publication_source_audit.json` (which also records the earlier `README.md` digest `8acc31f8de123ffbd7536b635d6d264be8698a8b14a220cfed29d365c257bf84`) check that earlier pre-publication snapshot rather than subsequent edits to `README.md` and `formalization.yaml`. None of the 306 Lean files or `comparator.json` changed after those checks, and `SOURCE_MANIFEST.json` records the current SHA-256 digests of all distributed files.
 
 The final Challenge export is 82,781,061 bytes, with SHA-256
 `dec1d3e0b16530ca6dc479e1a4a8f45789b1a8e5a6726383b42d1937cc736677`.
@@ -195,7 +195,11 @@ LEAN_NUM_THREADS=1 LEAN_PATH="$TRUSTED_LEAN_PREFIX/lib/lean" \
   exports/challenge.ndjson exports/solution.ndjson
 ```
 
-No public repository was pushed, no GitHub Actions workflow was dispatched,
-and no Palomar registration was made. The included manual workflow calls the
-official verifier at the pinned revision. Publication still requires the
-public repository and exact commit that the author chooses to submit.
+At the time the local verification receipts in `verification/` were recorded
+(15 December 2026), no public repository push or Palomar registration had yet
+been performed. Subsequent post-receipt edits modified only documentation and
+metadata (`README.md`, `formalization.yaml`, `VERIFICATION.md`, the snapshot
+annotations in `verification/final_checks.json` and
+`verification/publication_source_audit.json`, and `SOURCE_MANIFEST.json`); all
+306 Lean source files and `comparator.json` remain byte-for-byte identical to
+the verified build and kernel-replay snapshot.

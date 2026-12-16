@@ -1,6 +1,6 @@
 {
   "prepared_by": "Arseniy Akopyan",
-  "created_utc": "2026-12-15T20:05:15.289727+00:00",
+  "created_utc": "2026-12-16T00:14:51.137918+00:00",
   "scope": "Source archive; build caches, executables, and raw proof exports excluded",
   "files": [
     {
@@ -1555,8 +1555,8 @@
     },
     {
       "path": "VERIFICATION.md",
-      "bytes": 10723,
-      "sha256": "621191b33898cd5fcd9daa729b8abbb6d99043a6cb79fbe45ba774503a057f18"
+      "bytes": 11950,
+      "sha256": "f33033001e1e3e6b5d9599a95339ccfa27e3d5abcd272dc58470b5b3ce997973"
     },
     {
       "path": "VerifyAntiDurer.lean",
@@ -1580,8 +1580,8 @@
     },
     {
       "path": "formalization.yaml",
-      "bytes": 13190,
-      "sha256": "89ebe78afc100662d07151d0a7a5d9677651f4f6da0c27dcdd0d5c04d35f6795"
+      "bytes": 13946,
+      "sha256": "df3de6f383eb5e5942423a5187e9903052fde659d945cb2d6b699fdbc25edcf5"
     },
     {
       "path": "lake-manifest.json",
@@ -1785,8 +1785,8 @@
     },
     {
       "path": "verification/final_checks.json",
-      "bytes": 3562,
-      "sha256": "5b14ff6bd12d462259d3368ae9957d72ff2ab814db56b2fb73878c593793c9a7"
+      "bytes": 4094,
+      "sha256": "273317175949b2225b63b35132223a323e38fff51de2b38ec92595c5856e397e"
     },
     {
       "path": "verification/final_export_identity.json",
@@ -1890,8 +1890,8 @@
     },
     {
       "path": "verification/publication_source_audit.json",
-      "bytes": 6426,
-      "sha256": "00d04dd02b8a5cd55a61c84cde6de4948aa75655134f0fb40ef960b31a3d9bd6"
+      "bytes": 6775,
+      "sha256": "57b26ad346b84bf27d1dfd89c14a19d54afd8230bff3aa6621c1a9be6471bfbc"
     },
     {
       "path": "verification/publication_source_receipt_check.json",

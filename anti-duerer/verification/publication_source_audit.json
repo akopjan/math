@@ -4,7 +4,7 @@
     "source_preflight_passed": true,
     "preflight_source_snapshot_still_current": true,
     "changed_source_files": [],
-    "metadata_validated_snapshot_still_current": true,
+    "metadata_validated_snapshot_still_current": false,
     "upstream_schema_passed": true,
     "palomar_metadata_passed": true,
     "rectangle_budget_body_matches_challenge": true,
@@ -182,5 +182,6 @@
     "mathematical_claims_changed": false,
     "lean_sources_changed": false,
     "concrete_issues": []
-  }
+  },
+  "post_audit_note": "This receipt records the earlier 2026-12-15 pre-publication snapshot (README.md 8acc31f8... and formalization.yaml 475be26c...). Subsequent edits updated only documentation and metadata; all reviewed Lean modules remain byte-for-byte unchanged, and SOURCE_MANIFEST.json records the current digests of all distributed files."
 }

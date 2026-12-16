@@ -64,9 +64,7 @@
   ],
   "definition_holes": [],
   "lean_source_files": 306,
-  "source_hash_snapshot_current": true,
-  "metadata_sha256": "475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b",
-  "metadata_validation_passed": true,
+  "source_hash_snapshot_current": false,
   "comparator_config_sha256": "82db2ef9132a9f449f0b7c15d9b77d3c54d37fa06877039b4d78f84fd644462f",
   "exports": [
     {
@@ -93,5 +91,11 @@
     "kernel_first_attempt_interruption.json",
     "kernel_second_attempt_interruption.json",
     "con_ron_first_attempt_interruption.json"
-  ]
+  ],
+  "lean_sources_and_comparator_snapshot_current": true,
+  "earlier_metadata_snapshot_sha256": "475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b",
+  "metadata_snapshot_current": false,
+  "current_metadata_sha256": "df3de6f383eb5e5942423a5187e9903052fde659d945cb2d6b699fdbc25edcf5",
+  "metadata_validation_passed_on_earlier_snapshot": true,
+  "metadata_snapshot_note": "verification/metadata_validation.json checked the earlier 2026-12-15T18:37:27Z snapshot (475be26c9fdb286af3643f9261a1f677cf33cd9378ad9328319f5a41379ed24b); subsequent edits touched only documentation/metadata while all 306 Lean files and comparator.json remain unchanged."
 }

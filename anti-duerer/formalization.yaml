@@ -8,7 +8,8 @@ project:
     states that for every natural number n there exists a convex
     polyhedron that cannot be unfolded along its edges into at most
     n nonoverlapping pieces.
-    Building on Robert D. Barish's counterexample to Dürer's conjecture,
+    Building on Robert D. Barish's counterexample to Dürer's conjecture
+    via convex replication and component counting,
     we prove the Anti-Dürer conjecture in Lean and show that
     4393 * ceil(n/24) + 1 vertices suffice for n >= 1.
     For n = 1, Erik Demaine's construction improves this bound to
@@ -22,15 +23,47 @@ classification:
   msc2020: ["52B10", "52B05", "05C10", "68V20"]
 
 sources:
-  - title: "Convex amplification of a certified local non-unfolding obstruction"
-    type: "original-proof"
-    relationship: "other"
+  - title: "Durer-Counterexample-Lean4: convex polyhedra with no edge unfolding"
+    authors: ["Robert D. Barish"]
+    id: "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/tree/132dd0d232c418237538c28371c514cc646e8d7a"
+    type: "formalization"
+    relationship: "adapts"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
     note: >-
-      The replication and component-counting argument is presented in this
-      development. This description makes no claim of priority or external
-      human review. It uses the fully formalized Barish local obstruction
-      identified below; that result is proved in the included source, not
-      assumed as an additional axiom.
+      Primary formal foundation of the general n >= 1 construction. Supplies
+      the 71-vertex, 137-triangle certified local non-unfolding obstruction
+      and its exact geometric and propositional certificates, included
+      unchanged in FlatDurer/ at the pinned commit. The present development
+      adapts and amplifies this local obstruction via a new convex
+      replication and facet-graph component-counting argument (expounded in
+      PROOF.md and formalized in AntiDurer/) to construct full-dimensional
+      rational convex polyhedra requiring more than n sheets for arbitrary n,
+      yielding the eight rectangular block bounds up to 4393*ceil(n/24)+1
+      vertices.
+  - title: "Ununfoldable Convex Polyhedra: More Counterexamples to Dürer's Conjecture"
+    authors: ["Erik D. Demaine"]
+    id: "https://github.com/edemaine/ununfoldable-convex/tree/4b8b13921afae12db4207e5b34499f81e5137086"
+    type: "formalization"
+    relationship: "adapts"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: >-
+      Substantive source of the seventy-vertex witness adapted for the case
+      n = 1 in AntiDurer.rational_vertex_bound. The selected Tet70ZeroDeg3
+      proof and its complete 68-module dependency closure are included
+      unchanged in Durer/ and rebuilt under the pinned source toolchain; it
+      proves existence of a rational convex polyhedron with 70 genuine
+      vertices, 136 triangular facets, and no net in the relaxed overlap
+      convention. AntiDurer/DemaineCompatibility.lean and
+      AntiDurer/Demaine70.lean transfer this no-net theorem to the present
+      maximal-facet sheet minimum and geometric polyhedron representation.
+      Demaine credits Shiota and Kamata's two-strong/two-weak arrangement;
+      his cap templates and Lean proof supply the imported result. Other
+      smaller examples in that repository are cited as related work, not as
+      further imported proof dependencies. Its 28-vertex cap has a different
+      footprint from the template used in the present amplification. No
+      optimality claim is made.
   - title: "Problem A.4, B. Point 1: the anti-Dürer conjecture"
     authors: ["Nikolay P. Dolbilin"]
     contributors:
@@ -121,38 +154,6 @@ sources:
     relationship: "background"
     author_endorsement: "not-contacted"
     note: "The positive theorem requires acute triangulation; the present cells do not."
-  - title: "Durer-Counterexample-Lean4: convex polyhedra with no edge unfolding"
-    authors: ["Robert D. Barish"]
-    id: "https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/tree/132dd0d232c418237538c28371c514cc646e8d7a"
-    type: "Lean source repository"
-    relationship: "other"
-    license: "Apache-2.0"
-    author_endorsement: "not-contacted"
-    note: >-
-      Source of the 71-vertex, 137-triangle local obstruction and its exact
-      geometric and propositional certificates. The FlatDurer proof modules
-      are included unchanged at the pinned commit. Barish is credited for this
-      substantive proof dependency, separately from the new amplification.
-
-  - title: "Ununfoldable Convex Polyhedra: More Counterexamples to Dürer's Conjecture"
-    authors: ["Erik D. Demaine"]
-    id: "https://github.com/edemaine/ununfoldable-convex/tree/4b8b13921afae12db4207e5b34499f81e5137086"
-    type: "Lean source repository"
-    relationship: "other"
-    license: "Apache-2.0"
-    author_endorsement: "not-contacted"
-    note: >-
-      Substantive source of the seventy-vertex witness used when n=1.
-      The selected Tet70ZeroDeg3 proof and its complete 68-module dependency
-      closure are included unchanged and have been rebuilt under the pinned
-      source toolchain. It proves existence of a rational convex polyhedron
-      with 70 genuine vertices, 136 triangular facets, and no net in the
-      relaxed overlap convention. Demaine credits Shiota and Kamata's
-      two-strong/two-weak arrangement; his cap templates and Lean proof supply
-      the imported result. Other smaller examples in that repository are
-      cited as related work, not as further imported proof dependencies.
-      Its 28-vertex cap has a different footprint from the template used in
-      the present amplification. No optimality claim is made.
   - title: "Convex Ununfoldable Polyhedra"
     authors: ["Takumi Shiota", "Tonan Kamata"]
     id: "doi:10.5281/zenodo.25008386"
@@ -185,10 +186,13 @@ related_formalizations:
 status:
   scope: >-
     The three standalone Challenge statements have corresponding proofs in
-    Solution.lean. Challenge placeholders are deliberate and are never imported
-    by the Solution. There are no definition holes: fixed definition bodies are
-    compared recursively. Detailed local verification outcomes and environmental
-    limitations are recorded in VERIFICATION.md.
+    Solution.lean, adapting Barish's certified 71-vertex local non-unfolding
+    obstruction via convex replication and facet-graph component counting
+    for general n and adapting Demaine's certified 70-vertex rational
+    counterexample for n = 1. Challenge placeholders are deliberate and are
+    never imported by the Solution. There are no definition holes: fixed
+    definition bodies are compared recursively. Detailed local verification
+    outcomes and snapshot provenance are recorded in VERIFICATION.md.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -249,21 +253,22 @@ review:
     developments, genuine vertices, all-facet coverage, the minimum and its
     representation invariance, the placement argument, and component counting.
     This is not external human peer review or Palomar acceptance. Local kernel
-    checks and any blocked workflow steps are reported explicitly in
-    VERIFICATION.md. No public submission or repository push has been made.
+    checks, blocked local sandbox steps, and the distinction between earlier
+    pre-publication metadata receipts and subsequent metadata/documentation
+    edits are reported explicitly in VERIFICATION.md.
 
 alignment:
   namespace: "AntiDurer"
   statements:
-    - source: "Dolbilin's unboundedness question for convex polyhedra"
+    - source: "Dolbilin's unboundedness question (2006/2007), proved by convex replication and component counting adapting Barish's certified local obstruction (Durer-Counterexample-Lean4)"
       lean: "AntiDurer.unbounded_sheet_number"
       module: "Solution"
       status: "proved"
-    - source: "Quantitative rational construction in this development"
+    - source: "Demaine's 70-vertex rational counterexample (ununfoldable-convex, Tet70ZeroDeg3) adapted for n = 1, and convex replication of rectangular blocks built from Barish's local obstruction for n >= 2"
       lean: "AntiDurer.rational_vertex_bound"
       module: "Solution"
       status: "proved"
-    - source: "Existence of the sheet minimum"
+    - source: "Existence of the sheet minimum (single-facet sheets suffice)"
       lean: "AntiDurer.finite_sheet_number"
       module: "Solution"
       status: "proved"
