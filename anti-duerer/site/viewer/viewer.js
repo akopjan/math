@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { OrbitControls } from "../vendor/three/OrbitControls.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
 const DEFAULT_MODEL = "polyhedron_n2_828v";
 const GITHUB_REPO = "https://github.com/akopjan/anti-duerer";
@@ -416,7 +416,7 @@ function buildSceneForData(data) {
   toggleVerts.checked = nVerts <= 120 && !data.closed;
 
   const links = [];
-  if (data.svg) links.push(`<a class="chip-link" href="../${data.svg}" target="_blank">SVG Figure</a>`);
+  if (data.svg) links.push(`<a class="chip-link" href="../../${data.svg}" target="_blank">SVG Figure</a>`);
   if (data.lean) links.push(`<a class="chip-link" href="${GITHUB_REPO}/blob/main/${data.lean}" target="_blank">Lean 4</a>`);
   fileLinks.innerHTML = links.join("");
 
@@ -453,33 +453,38 @@ async function loadModel(id, updateUrl = true) {
 }
 
 async function init() {
-  const resp = await fetch("./data/manifest.json");
-  const manifest = await resp.json();
+  try {
+    const resp = await fetch("./data/manifest.json");
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const manifest = await resp.json();
 
-  const groups = new Map();
-  for (const item of manifest) {
-    if (!groups.has(item.group)) groups.set(item.group, []);
-    groups.get(item.group).push(item);
-  }
-  modelSelect.innerHTML = "";
-  for (const [gName, items] of groups.entries()) {
-    const og = document.createElement("optgroup");
-    og.label = gName;
-    for (const item of items) {
-      const opt = document.createElement("option");
-      opt.value = item.id;
-      opt.textContent = item.title;
-      og.appendChild(opt);
+    const groups = new Map();
+    for (const item of manifest) {
+      if (!groups.has(item.group)) groups.set(item.group, []);
+      groups.get(item.group).push(item);
     }
-    modelSelect.appendChild(og);
-  }
+    modelSelect.innerHTML = "";
+    for (const [gName, items] of groups.entries()) {
+      const og = document.createElement("optgroup");
+      og.label = gName;
+      for (const item of items) {
+        const opt = document.createElement("option");
+        opt.value = item.id;
+        opt.textContent = item.title;
+        og.appendChild(opt);
+      }
+      modelSelect.appendChild(og);
+    }
 
-  const params = new URLSearchParams(window.location.search);
-  const requested = normalizeModelParam(params.get("model"));
-  const validIds = new Set(manifest.map((m) => m.id));
-  const initialId = validIds.has(requested) ? requested : DEFAULT_MODEL;
-  modelSelect.value = initialId;
-  await loadModel(initialId, false);
+    const params = new URLSearchParams(window.location.search);
+    const requested = normalizeModelParam(params.get("model"));
+    const validIds = new Set(manifest.map((m) => m.id));
+    const initialId = validIds.has(requested) ? requested : DEFAULT_MODEL;
+    modelSelect.value = initialId;
+    await loadModel(initialId, false);
+  } catch (err) {
+    statusOverlay.textContent = `Could not load model list: ${err.message}`;
+  }
 }
 
 modelSelect.addEventListener("change", () => loadModel(modelSelect.value, true));

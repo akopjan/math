@@ -1,6 +1,6 @@
 # The Anti-Dürer Theorem
 
-[**Web Page**](https://akopjan.github.io/anti-duerer/) · [**Interactive 3D Viewer**](https://akopjan.github.io/anti-duerer/viewer/)
+[**Web Page**](https://akopjan.github.io/anti-duerer/) · [**Interactive 3D Viewer**](https://akopjan.github.io/anti-duerer/site/viewer/)
 
 Prepared by Arseniy Akopyan.
 
@@ -22,7 +22,7 @@ vertices suffice for every $n\geq1$. For $n=1$, [Erik D. Demaine's construction]
 
 ### Case n = 2: Requiring at Least 3 Pieces (828 vertices, 1,652 faces)
 
-For $n=2$, placing one protected $1\times 3$ block ($c=12$ Barish cells, $e=22$ coarse interface edges, sheet gain $\delta = 2c - e = 2$, $827$ vertices) together with one auxiliary exterior vertex `apexN` produces a rational convex polyhedron with $828$ vertices and $K(P)\ge 3>2$ ([3D viewer](https://akopjan.github.io/anti-duerer/viewer/?model=polyhedron_n2_828v) · [SVG](figures/examples/polyhedron_n2_828v.svg) · [Lean 4](AntiDurer/RectangleBound.lean); see also the sphere-replicated two-block realization using $m=2$ copies of a $1\times 2$ block with $1{,}105$ vertices: [3D viewer](https://akopjan.github.io/anti-duerer/viewer/?model=polyhedron_n2_2blocks_1105v) · [SVG](figures/examples/polyhedron_n2_2blocks_1105v.svg)).
+For $n=2$, placing one protected $1\times 3$ block ($c=12$ Barish cells, $e=22$ coarse interface edges, sheet gain $\delta = 2c - e = 2$, $827$ vertices) together with one auxiliary exterior vertex `apexN` produces a rational convex polyhedron with $828$ vertices and $K(P)\ge 3>2$ ([3D viewer](https://akopjan.github.io/anti-duerer/site/viewer/?model=polyhedron_n2_828v) · [SVG](figures/examples/polyhedron_n2_828v.svg) · [Lean 4](AntiDurer/RectangleBound.lean); see also the sphere-replicated two-block realization using $m=2$ copies of a $1\times 2$ block with $1{,}105$ vertices: [3D viewer](https://akopjan.github.io/anti-duerer/site/viewer/?model=polyhedron_n2_2blocks_1105v) · [SVG](figures/examples/polyhedron_n2_2blocks_1105v.svg)).
 
 ![Case n = 2: Convex Polyhedron Requiring at Least 3 Sheets](figures/examples/polyhedron_n2_828v.svg)
 
@@ -30,13 +30,13 @@ For $n=2$, placing one protected $1\times 3$ block ($c=12$ Barish cells, $e=22$ 
 
 ### Case n = 3: Requiring at Least 4 Pieces (1,102 vertices, 2,200 faces)
 
-For $n=3$, one protected $2\times 2$ block ($c=16$ Barish cells, $e=28$ coarse interface edges, sheet gain $\delta = 2c - e = 4$, $1{,}101$ vertices) plus one auxiliary exterior vertex `apexN` gives a rational convex polyhedron with $1{,}102$ vertices and $K(P)\ge 5>3$, covering $n=3$ and $n=4$ ([3D viewer](https://akopjan.github.io/anti-duerer/viewer/?model=polyhedron_n3_1102v) · [SVG](figures/examples/polyhedron_n3_1102v.svg) · [Lean 4](AntiDurer/RectangleBound.lean); see also the sphere-replicated three-block realization using $m=3$ copies of a $1\times 2$ block with $1{,}657$ vertices and $K(P)\ge 4$: [3D viewer](https://akopjan.github.io/anti-duerer/viewer/?model=polyhedron_n3_3blocks_1657v) · [SVG](figures/examples/polyhedron_n3_3blocks_1657v.svg)).
+For $n=3$, one protected $2\times 2$ block ($c=16$ Barish cells, $e=28$ coarse interface edges, sheet gain $\delta = 2c - e = 4$, $1{,}101$ vertices) plus one auxiliary exterior vertex `apexN` gives a rational convex polyhedron with $1{,}102$ vertices and $K(P)\ge 5>3$, covering $n=3$ and $n=4$ ([3D viewer](https://akopjan.github.io/anti-duerer/site/viewer/?model=polyhedron_n3_1102v) · [SVG](figures/examples/polyhedron_n3_1102v.svg) · [Lean 4](AntiDurer/RectangleBound.lean); see also the sphere-replicated three-block realization using $m=3$ copies of a $1\times 2$ block with $1{,}657$ vertices and $K(P)\ge 4$: [3D viewer](https://akopjan.github.io/anti-duerer/site/viewer/?model=polyhedron_n3_3blocks_1657v) · [SVG](figures/examples/polyhedron_n3_3blocks_1657v.svg)).
 
 ![Case n = 3: Convex Polyhedron Requiring at Least 4 Sheets](figures/examples/polyhedron_n3_1102v.svg)
 
 ![Case n = 3: Three Replicated 1×2 Blocks](figures/examples/polyhedron_n3_3blocks_1657v.svg)
 
-For $n=1$, Demaine's 70-vertex, 136-triangle tetrahedron gives $K(P)\ge 2$ ([3D viewer](https://akopjan.github.io/anti-duerer/viewer/?model=polyhedron_n1_70v_demaine) · [SVG](figures/examples/polyhedron_n1_70v_demaine.svg) · [Lean 4](Durer/Champions/Tet70ZeroDeg3.lean)).
+For $n=1$, Demaine's 70-vertex, 136-triangle tetrahedron gives $K(P)\ge 2$ ([3D viewer](https://akopjan.github.io/anti-duerer/site/viewer/?model=polyhedron_n1_70v_demaine) · [SVG](figures/examples/polyhedron_n1_70v_demaine.svg) · [Lean 4](Durer/Champions/Tet70ZeroDeg3.lean)).
 
 ---
 

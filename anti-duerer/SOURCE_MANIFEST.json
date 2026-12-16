@@ -1,13 +1,8 @@
 {
   "prepared_by": "Arseniy Akopyan",
-  "created_utc": "2026-12-16T19:06:02.388534+00:00",
+  "created_utc": "2026-12-16T23:50:20.092357+00:00",
   "scope": "Source archive; build caches, executables, and raw proof exports excluded",
   "files": [
-    {
-      "path": ".github/workflows/pages.yml",
-      "bytes": 1425,
-      "sha256": "efa3f628574cd6742bc040489111f92d71ae16bd678938097391bcd6ba529daa"
-    },
     {
       "path": ".github/workflows/palomar-preflight.yml",
       "bytes": 1001,
@@ -1545,8 +1540,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4093,
-      "sha256": "a0223dde107e22bf2664fbe419799a36b4ad6c280eab2f474b8999800cfb77d3"
+      "bytes": 4123,
+      "sha256": "0f2a933d892e1b01912aaec4a3523caa4a2e372075e3aaadfb9bd865358bbdd6"
     },
     {
       "path": "REFERENCES.md",
@@ -1695,28 +1690,83 @@
     },
     {
       "path": "site/build.mjs",
-      "bytes": 11531,
-      "sha256": "f513b2546f9a4de1aa6b21809b7dad7d008a776d8ed0f71adff93433881beb09"
+      "bytes": 11002,
+      "sha256": "76b8f0eb71598def2a09ee072675b7b64d6a5c4acfed2533a17ba08ac24cd23b"
     },
     {
       "path": "site/export_viewer_data.py",
-      "bytes": 13589,
-      "sha256": "4d7a731b94db05081f35d62190bf65d12f6b87564ebe19f8d21e65cfd9e01e24"
+      "bytes": 13586,
+      "sha256": "e5bce7585e77d939749bb768935fbdc74d79dac47878cbbe08368a8d58a47877"
     },
     {
       "path": "site/package.json",
-      "bytes": 259,
-      "sha256": "1dbbb96f61b6dc6c7c6d87aa425b494a3374e931786cdd406893cc84c9a198a7"
+      "bytes": 234,
+      "sha256": "a6a352bed212baee4c21db31e895f0b3f4ad229849abbf62528852e1918975a0"
+    },
+    {
+      "path": "site/viewer/data/block_1x3_827v.json",
+      "bytes": 83066,
+      "sha256": "35ef9ac7d80a880b43744cda7f5d97d8cfc539a5ddb36a9882924653cd32ce8a"
+    },
+    {
+      "path": "site/viewer/data/block_2x2_1101v.json",
+      "bytes": 115003,
+      "sha256": "349d5ac37343e01bd897131fc9a876067b92c88f6c1f0eb3adcc3b46c1d23c0e"
+    },
+    {
+      "path": "site/viewer/data/block_4x4_4393v.json",
+      "bytes": 476165,
+      "sha256": "9655fd7cd203917ddf01b5dd22cb7b2c70bf8a929644c72a710b4dc9f2a75eac"
+    },
+    {
+      "path": "site/viewer/data/cap_barish_71v.json",
+      "bytes": 8353,
+      "sha256": "3892f820334f2f235e23b288caa0af022e75cefcbe6e8cd1226105efde22694e"
+    },
+    {
+      "path": "site/viewer/data/manifest.json",
+      "bytes": 1897,
+      "sha256": "772b823b40d05729c60d6455f2db785b37cc29bba8c2aa4f3b9e4113429d9860"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_n1_70v_demaine.json",
+      "bytes": 6984,
+      "sha256": "236c79a7eb9692e598e10ae16facbd26c81bec0bad6bf0541327e83014d71d24"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_n2_2blocks_1105v.json",
+      "bytes": 124347,
+      "sha256": "42ad5c0b290ae3892047f5a947a5596f74f3bd94ebc3a81427919124cb3dcaf8"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_n2_828v.json",
+      "bytes": 89642,
+      "sha256": "0dc4a70156d76345d76c74f75a6dfdb31cb6ab8c318c5521aaa940cc1a007ea8"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_n3_1102v.json",
+      "bytes": 124075,
+      "sha256": "e875d33db26091a15b67779775289d3de9eb7cc5e559f18d9c9f83b98aacf58b"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_n3_3blocks_1657v.json",
+      "bytes": 187569,
+      "sha256": "c66610a77492f69c3485ad6b40c73ec7345e0d0f5f376a38e5e5344d90a82029"
+    },
+    {
+      "path": "site/viewer/data/polyhedron_p3_2x2_3304v.json",
+      "bytes": 383103,
+      "sha256": "52f817155e854e3a2a31d0ce8491f36190ebbbd8ba3bd4365de45894ec62657c"
     },
     {
       "path": "site/viewer/index.html",
-      "bytes": 10157,
-      "sha256": "42efb51e034bd88445c312788b34edcf577a6ceba3cfebcd39e02d9ec5c1e17f"
+      "bytes": 10842,
+      "sha256": "d0c96ea6df081370c8d956bc5493494d263bfc44780b3032930915b10e97377c"
     },
     {
       "path": "site/viewer/viewer.js",
-      "bytes": 18138,
-      "sha256": "feb2633cdd8122920a73a060ae7a3459059a8ba00c257406a861c7cfcdea1721"
+      "bytes": 18362,
+      "sha256": "9c3e33d9eb4f0ec6989adefa24f233466e35cb8a4c0274d73b8b270320ccd80d"
     },
     {
       "path": "verification/axioms_final_publication.log",

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "polyhedron_n2_828v",
+    "group": "Small-n Closed 3D Polyhedra",
+    "title": "n = 2: 1\u00d73 Block + apexN (828v, K \u2265 3)",
+    "V": 828,
+    "F": 1652
+  },
+  {
+    "id": "polyhedron_n3_1102v",
+    "group": "Small-n Closed 3D Polyhedra",
+    "title": "n = 3: 2\u00d72 Block + apexN (1,102v, K \u2265 5)",
+    "V": 1102,
+    "F": 2200
+  },
+  {
+    "id": "polyhedron_n1_70v_demaine",
+    "group": "Small-n Closed 3D Polyhedra",
+    "title": "n = 1: Demaine Tet70ZeroDeg3 (70v, K \u2265 2)",
+    "V": 70,
+    "F": 136
+  },
+  {
+    "id": "polyhedron_n2_2blocks_1105v",
+    "group": "Sphere-Replicated 3D Polyhedra",
+    "title": "n = 2: 2 \u00d7 (1\u00d72) Replicated Blocks (1,105v, K \u2265 3)",
+    "V": 1105,
+    "F": 2206
+  },
+  {
+    "id": "polyhedron_n3_3blocks_1657v",
+    "group": "Sphere-Replicated 3D Polyhedra",
+    "title": "n = 3: 3 \u00d7 (1\u00d72) Replicated Blocks (1,657v, K \u2265 4)",
+    "V": 1657,
+    "F": 3310
+  },
+  {
+    "id": "polyhedron_p3_2x2_3304v",
+    "group": "Sphere-Replicated 3D Polyhedra",
+    "title": "n = 12: 3 \u00d7 (2\u00d72) Replicated Blocks (3,304v, K \u2265 13)",
+    "V": 3304,
+    "F": 6604
+  },
+  {
+    "id": "block_1x3_827v",
+    "group": "Protected Rectangular Blocks & Caps",
+    "title": "Protected 1\u00d73 Block (12 cells, \u03b4 = 2)",
+    "V": 827,
+    "F": 1644
+  },
+  {
+    "id": "block_2x2_1101v",
+    "group": "Protected Rectangular Blocks & Caps",
+    "title": "Protected 2\u00d72 Block (16 cells, \u03b4 = 4)",
+    "V": 1101,
+    "F": 2192
+  },
+  {
+    "id": "block_4x4_4393v",
+    "group": "Protected Rectangular Blocks & Caps",
+    "title": "Protected 4\u00d74 Block Patch64 (64 cells, \u03b4 = 24)",
+    "V": 4393,
+    "F": 8768
+  },
+  {
+    "id": "cap_barish_71v",
+    "group": "Protected Rectangular Blocks & Caps",
+    "title": "Barish Certified 71-Vertex Cell (137 faces)",
+    "V": 71,
+    "F": 137
+  }
+]

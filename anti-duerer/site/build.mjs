@@ -296,7 +296,7 @@ function buildHtml(bodyHtml) {
         <a href="#examples">Examples</a>
         <a href="#repository">Repository</a>
         <a href="${GITHUB_REPO}">GitHub</a>
-        <a class="btn-viewer" href="viewer/">3D Viewer</a>
+        <a class="btn-viewer" href="site/viewer/">3D Viewer</a>
       </nav>
     </div>
   </header>
@@ -305,7 +305,7 @@ ${bodyHtml}
   </main>
   <footer>
     <span>Built statically from <code>README.md</code> with KaTeX.</span>
-    <span><a href="${GITHUB_REPO}">akopjan/anti-duerer</a> &middot; <a href="viewer/">Interactive 3D Viewer</a></span>
+    <span><a href="${GITHUB_REPO}">akopjan/anti-duerer</a> &middot; <a href="site/viewer/">Interactive 3D Viewer</a></span>
   </footer>
 </body>
 </html>
@@ -338,19 +338,12 @@ function main() {
   fs.writeFileSync(path.join(OUT_DIR, ".nojekyll"), "", "utf8");
 
   copyDir(path.join(REPO_ROOT, "figures"), path.join(OUT_DIR, "figures"));
-  copyDir(path.join(__dirname, "viewer"), path.join(OUT_DIR, "viewer"));
+  copyDir(path.join(__dirname, "viewer"), path.join(OUT_DIR, "site", "viewer"));
 
   const katexDist = path.join(__dirname, "node_modules", "katex", "dist");
   fs.mkdirSync(path.join(OUT_DIR, "vendor", "katex"), { recursive: true });
   fs.copyFileSync(path.join(katexDist, "katex.min.css"), path.join(OUT_DIR, "vendor", "katex", "katex.min.css"));
   copyDir(path.join(katexDist, "fonts"), path.join(OUT_DIR, "vendor", "katex", "fonts"));
-
-  const threeDir = path.join(__dirname, "node_modules", "three");
-  const vendorThree = path.join(OUT_DIR, "vendor", "three");
-  fs.mkdirSync(vendorThree, { recursive: true });
-  fs.copyFileSync(path.join(threeDir, "build", "three.module.min.js"), path.join(vendorThree, "three.module.min.js"));
-  fs.copyFileSync(path.join(threeDir, "build", "three.core.min.js"), path.join(vendorThree, "three.core.min.js"));
-  fs.copyFileSync(path.join(threeDir, "examples", "jsm", "controls", "OrbitControls.js"), path.join(vendorThree, "OrbitControls.js"));
 
   console.log(`Built static site into ${OUT_DIR}`);
 }

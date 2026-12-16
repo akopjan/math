@@ -7,7 +7,8 @@
   <script type="importmap">
   {
     "imports": {
-      "three": "../vendor/three/three.module.min.js"
+      "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
     }
   }
   </script>
@@ -277,7 +278,7 @@
     <aside class="sidebar">
       <div>
         <div class="header-row">
-          <a class="back-link" href="../">&larr; Back to Overview</a>
+          <a class="back-link" href="../../">&larr; Back to Overview</a>
           <a class="back-link" href="https://github.com/akopjan/anti-duerer">GitHub</a>
         </div>
         <h1 id="model-title">Loading model&hellip;</h1>
@@ -362,6 +363,20 @@
     </section>
   </div>
 
+  <script>
+    window.addEventListener("error", (e) => {
+      const el = document.getElementById("status-overlay");
+      if (el && !el.classList.contains("hidden")) {
+        el.textContent = "Error loading viewer: " + (e.message || "module load failed");
+      }
+    });
+    window.addEventListener("unhandledrejection", (e) => {
+      const el = document.getElementById("status-overlay");
+      if (el && !el.classList.contains("hidden")) {
+        el.textContent = "Error loading viewer: " + (e.reason?.message || String(e.reason));
+      }
+    });
+  </script>
   <script type="module" src="./viewer.js"></script>
 </body>
 </html>

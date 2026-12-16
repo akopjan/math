@@ -2,7 +2,7 @@
 """
 Export compact 3D viewer JSON bundles for the Anti-Durer examples (including
 n = 2, n = 3, multi-block replication, n = 1 Demaine 70v, and protected blocks)
-into _site/viewer/data/<id>.json plus _site/viewer/data/manifest.json.
+into site/viewer/data/<id>.json plus site/viewer/data/manifest.json.
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ from pathlib import Path
 import sys
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_OUT = REPO_ROOT / "_site" / "viewer" / "data"
+DEFAULT_OUT = REPO_ROOT / "site" / "viewer" / "data"
 
 sys.path.insert(0, str(REPO_ROOT / "figures"))
 import render_example_figures as ref  # noqa: E402
