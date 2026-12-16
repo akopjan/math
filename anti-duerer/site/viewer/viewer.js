@@ -1,5 +1,8 @@
-import * as THREE from "three";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import * as THREE from "./lib/three.module.min.js";
+import { OrbitControls } from "./lib/OrbitControls.js";
+
+window.__viewerBooted = true;
+const DATA_VERSION = "v=3";
 
 const DEFAULT_MODEL = "polyhedron_n2_828v";
 const GITHUB_REPO = "https://github.com/akopjan/anti-duerer";
@@ -44,16 +47,23 @@ const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(36, 1, 0.01, 100);
 camera.position.set(2.05, 1.30, -1.10);
 
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-viewport.appendChild(renderer.domElement);
+let renderer;
+let controls;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  viewport.appendChild(renderer.domElement);
 
-const controls = new OrbitControls(camera, renderer.domElement);
-controls.enableDamping = true;
-controls.dampingFactor = 0.07;
-controls.minDistance = 0.35;
-controls.maxDistance = 12;
-controls.autoRotateSpeed = 1.4;
+  controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.minDistance = 0.35;
+  controls.maxDistance = 12;
+  controls.autoRotateSpeed = 1.4;
+} catch (err) {
+  statusOverlay.textContent = `WebGL initialization failed: ${err.message}`;
+  throw err;
+}
 
 scene.add(new THREE.AmbientLight(0xffffff, 0.62));
 const keyLight = new THREE.DirectionalLight(0xffffff, 0.78);
@@ -436,7 +446,7 @@ async function loadModel(id, updateUrl = true) {
   statusOverlay.textContent = "Loading 3D mesh\u2026";
   statusOverlay.classList.remove("hidden");
   try {
-    const resp = await fetch(`./data/${encodeURIComponent(id)}.json`);
+    const resp = await fetch(`./data/${encodeURIComponent(id)}.json?${DATA_VERSION}`, { cache: "no-cache" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const data = await resp.json();
     buildSceneForData(data);
@@ -454,7 +464,8 @@ async function loadModel(id, updateUrl = true) {
 
 async function init() {
   try {
-    const resp = await fetch("./data/manifest.json");
+    statusOverlay.textContent = "Loading model list\u2026";
+    const resp = await fetch(`./data/manifest.json?${DATA_VERSION}`, { cache: "no-cache" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const manifest = await resp.json();
 

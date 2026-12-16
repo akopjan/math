@@ -4,14 +4,6 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Interactive 3D Viewer — The Anti-Dürer Theorem</title>
-  <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.174.0/build/three.module.min.js",
-      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.174.0/examples/jsm/"
-    }
-  }
-  </script>
   <style>
     :root {
       color-scheme: light dark;
@@ -359,24 +351,34 @@
     <section class="viewport" id="viewport">
       <div class="hud-badge" id="hud-badge"><strong>Exaggerated Scale</strong></div>
       <div class="hud-hint">Drag to rotate &middot; Scroll to zoom &middot; Right-drag to pan</div>
-      <div class="status-overlay" id="status-overlay">Loading 3D mesh&hellip;</div>
+      <div class="status-overlay" id="status-overlay">Initializing 3D viewer&hellip;</div>
     </section>
   </div>
 
   <script>
-    window.addEventListener("error", (e) => {
+    window.__viewerBooted = false;
+    function __showViewerError(msg) {
       const el = document.getElementById("status-overlay");
       if (el && !el.classList.contains("hidden")) {
-        el.textContent = "Error loading viewer: " + (e.message || "module load failed");
+        el.textContent = msg;
       }
+    }
+    window.addEventListener("error", (e) => {
+      __showViewerError("Error loading viewer: " + (e.message || "script error"));
     });
     window.addEventListener("unhandledrejection", (e) => {
-      const el = document.getElementById("status-overlay");
-      if (el && !el.classList.contains("hidden")) {
-        el.textContent = "Error loading viewer: " + (e.reason?.message || String(e.reason));
-      }
+      __showViewerError("Error loading viewer: " + (e.reason?.message || String(e.reason)));
     });
+    setTimeout(() => {
+      if (!window.__viewerBooted) {
+        __showViewerError("Viewer module did not start \u2014 press Option+Cmd+R (Safari) or Ctrl+Shift+R to bypass cache.");
+      }
+    }, 6000);
   </script>
-  <script type="module" src="./viewer.js"></script>
+  <script
+    type="module"
+    src="./viewer.js?v=3"
+    onerror="__showViewerError('Failed to load viewer.js module \u2014 press Option+Cmd+R (Safari) or Ctrl+Shift+R to bypass cache.')"
+  ></script>
 </body>
 </html>

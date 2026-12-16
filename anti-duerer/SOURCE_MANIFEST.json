@@ -1,6 +1,6 @@
 {
   "prepared_by": "Arseniy Akopyan",
-  "created_utc": "2026-12-16T23:50:20.092357+00:00",
+  "created_utc": "2026-12-16T23:59:30.067828+00:00",
   "scope": "Source archive; build caches, executables, and raw proof exports excluded",
   "files": [
     {
@@ -1760,13 +1760,28 @@
     },
     {
       "path": "site/viewer/index.html",
-      "bytes": 10842,
-      "sha256": "d0c96ea6df081370c8d956bc5493494d263bfc44780b3032930915b10e97377c"
+      "bytes": 10949,
+      "sha256": "a341c02496a52f78927917650ec75acb5a2136aaa9a5187fc03d075900648557"
+    },
+    {
+      "path": "site/viewer/lib/OrbitControls.js",
+      "bytes": 32487,
+      "sha256": "2c6ff038ea016f2bd321466cdb93e589deb01e203f4e97e89c7190f8afd077d6"
+    },
+    {
+      "path": "site/viewer/lib/three.core.min.js",
+      "bytes": 370199,
+      "sha256": "5b48b9aeb135d530189b434a983ddf1d9483f67cf52f26adda8622a7bdd30708"
+    },
+    {
+      "path": "site/viewer/lib/three.module.min.js",
+      "bytes": 336654,
+      "sha256": "55a51b908c29dfe6b9589d4556dba6fb870a14a118646f155b96b0d33e3e2bea"
     },
     {
       "path": "site/viewer/viewer.js",
-      "bytes": 18362,
-      "sha256": "9c3e33d9eb4f0ec6989adefa24f233466e35cb8a4c0274d73b8b270320ccd80d"
+      "bytes": 18711,
+      "sha256": "31d62d104a00420698741009f2a2e1b6c6bf3afbaba190a7bbdffb72b4f0af53"
     },
     {
       "path": "verification/axioms_final_publication.log",
