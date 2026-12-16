@@ -7,3 +7,5 @@
 *.ndjson.gz
 __pycache__/
 *.pyc
+/_site/
+/site/node_modules/

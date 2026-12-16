@@ -1,0 +1,13 @@
+{
+  "name": "anti-duerer-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 export_viewer_data.py && node build.mjs"
+  },
+  "dependencies": {
+    "katex": "^0.16.21",
+    "markdown-it": "^14.1.0",
+    "three": "^0.174.0"
+  }
+}

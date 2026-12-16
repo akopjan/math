@@ -1,8 +1,13 @@
 {
   "prepared_by": "Arseniy Akopyan",
-  "created_utc": "2026-12-16T00:14:51.137918+00:00",
+  "created_utc": "2026-12-16T19:06:02.388534+00:00",
   "scope": "Source archive; build caches, executables, and raw proof exports excluded",
   "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1425,
+      "sha256": "efa3f628574cd6742bc040489111f92d71ae16bd678938097391bcd6ba529daa"
+    },
     {
       "path": ".github/workflows/palomar-preflight.yml",
       "bytes": 1001,
@@ -10,8 +15,13 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 76,
-      "sha256": "2b0e525540696611d4de41e20c6e545c8097303e97af738af1bfb487b3937c86"
+      "bytes": 104,
+      "sha256": "9f3a4e8a0e8e6fb9b46b4513ff20de7688f449ace2a292a09e5fcdb347c702fe"
+    },
+    {
+      "path": "AntiDurer.lean",
+      "bytes": 691,
+      "sha256": "971ed41a108e044c43cd10d3f84a6fcc94d37b97b8cf018b378d5c69534fa6b5"
     },
     {
       "path": "AntiDurer/Assemble.lean",
@@ -309,14 +319,14 @@
       "sha256": "b991058010e0db634221c26a5fbcf1111cb72a86cee1e24eb76b653d8518c0b6"
     },
     {
-      "path": "AntiDurer.lean",
-      "bytes": 691,
-      "sha256": "971ed41a108e044c43cd10d3f84a6fcc94d37b97b8cf018b378d5c69534fa6b5"
-    },
-    {
       "path": "Challenge.lean",
       "bytes": 8151,
       "sha256": "be0a45189ca8b02783c87e3aba5d611e92aec6057c55cb83a5a990dc6f21036a"
+    },
+    {
+      "path": "Durer.lean",
+      "bytes": 497,
+      "sha256": "52986303668cf56d4040f35c2e73042fa5df0ff173a3d46b72285e22e4ed388b"
     },
     {
       "path": "Durer/Asymptotic/FlatCap.lean",
@@ -334,6 +344,11 @@
       "sha256": "059e6da2b2af8b65aa2a4b79169be9c05b36f87bb49c60abd6315557e529bb5c"
     },
     {
+      "path": "Durer/AsymptoticCapBridge.lean",
+      "bytes": 41070,
+      "sha256": "9956d6b56f2f13abc01cbf224045613f5786cddb83b2a196c901b8e7dc0d4147"
+    },
+    {
       "path": "Durer/AsymptoticCapBridge/RatCert.lean",
       "bytes": 104731,
       "sha256": "5f5bbf269823925bdc9f0a75f7d4d1fa10d48c2c7342d458e0b333e0bbfc4162"
@@ -349,14 +364,14 @@
       "sha256": "74557d0a97eaa2f380e80926b9d1f6bebce2f228bbbc0872d10a6d8122ec39b2"
     },
     {
-      "path": "Durer/AsymptoticCapBridge.lean",
-      "bytes": 41070,
-      "sha256": "9956d6b56f2f13abc01cbf224045613f5786cddb83b2a196c901b8e7dc0d4147"
-    },
-    {
       "path": "Durer/AsymptoticOverlap.lean",
       "bytes": 44706,
       "sha256": "debbed522c1ec4f3893fcbb3ed618101829c5b935cc498e713081745531909b6"
+    },
+    {
+      "path": "Durer/Champions/Tet70ZeroDeg3.lean",
+      "bytes": 4035,
+      "sha256": "a31e1b96bc463656ebbd42aabd245fcfeee2542949aa8850adfd8e319893208c"
     },
     {
       "path": "Durer/Champions/Tet70ZeroDeg3/PolyCert.lean",
@@ -579,11 +594,6 @@
       "sha256": "15a4c94d0de344bf8d57ff11eeab1247a347287d518a4a73a862f03b35774604"
     },
     {
-      "path": "Durer/Champions/Tet70ZeroDeg3.lean",
-      "bytes": 4035,
-      "sha256": "a31e1b96bc463656ebbd42aabd245fcfeee2542949aa8850adfd8e319893208c"
-    },
-    {
       "path": "Durer/Defs.lean",
       "bytes": 7245,
       "sha256": "cf2fb146ba74fdbf0e6b1cc910290117e77f0fbfbbddea6f18ea23d0076c9b44"
@@ -597,6 +607,11 @@
       "path": "Durer/Finite3D/RotationProduct.lean",
       "bytes": 21429,
       "sha256": "bdb894add9f3ecdc29f440a3a8f441b30f623ecb96ad38861a6332a488b3bc1e"
+    },
+    {
+      "path": "Durer/Finite3DCapBridge.lean",
+      "bytes": 13587,
+      "sha256": "5193a92676dfcc6b3212979a307d2751f922c9aff332c87c819755b25e162a18"
     },
     {
       "path": "Durer/Finite3DCapBridge/CapGeomCert.lean",
@@ -624,24 +639,19 @@
       "sha256": "b9aaf27733d4f65e1927f5644e24b3816479060d74a3f7788332b392dbc0a0b6"
     },
     {
-      "path": "Durer/Finite3DCapBridge.lean",
-      "bytes": 13587,
-      "sha256": "5193a92676dfcc6b3212979a307d2751f922c9aff332c87c819755b25e162a18"
-    },
-    {
       "path": "Durer/Finite3DOverlap.lean",
       "bytes": 75659,
       "sha256": "38fd3cb0c968c76e08757cabbc35d16e739122478e9d8b86ac0e436e1755c962"
     },
     {
-      "path": "Durer/Forest/Graph.lean",
-      "bytes": 64091,
-      "sha256": "57c2dd57d3651976f1b18ff11a80e0ca6b6982c012b645d3c99c168452ae09e3"
-    },
-    {
       "path": "Durer/Forest.lean",
       "bytes": 116531,
       "sha256": "37d84c032249fe1c5ddfcac9cb06f81c862810ca9ccf8cdc2b2953ac040fd9c5"
+    },
+    {
+      "path": "Durer/Forest/Graph.lean",
+      "bytes": 64091,
+      "sha256": "57c2dd57d3651976f1b18ff11a80e0ca6b6982c012b645d3c99c168452ae09e3"
     },
     {
       "path": "Durer/Interval.lean",
@@ -659,9 +669,9 @@
       "sha256": "9d10fbf272de3fafd63a8a3701cd6e204c10aac652ca2d44c478e3a8141a79e0"
     },
     {
-      "path": "Durer.lean",
-      "bytes": 497,
-      "sha256": "52986303668cf56d4040f35c2e73042fa5df0ff173a3d46b72285e22e4ed388b"
+      "path": "FlatDurer.lean",
+      "bytes": 543,
+      "sha256": "7dbb2c0a1c1eb64480c940525e182923372f2c6f7e19dedf5a6459d992f40e83"
     },
     {
       "path": "FlatDurer/AllAxes/ApexAux.lean",
@@ -1374,6 +1384,11 @@
       "sha256": "c56aa51d601996b3d71dfc79039a757fd87bd0e3138a77413ca5b92e83931a26"
     },
     {
+      "path": "FlatDurer/Geometry.lean",
+      "bytes": 344,
+      "sha256": "d890d78aec231b0e2e2c4b769ba8354a86c911a6dd6e6b030d671ef38966d1a5"
+    },
+    {
       "path": "FlatDurer/Geometry/Basic.lean",
       "bytes": 9157,
       "sha256": "3809115da3cc8ad701c2b7a35c816b91a72b7ea35339d31f3c756b3e1e1626e5"
@@ -1432,11 +1447,6 @@
       "path": "FlatDurer/Geometry/Tilt.lean",
       "bytes": 4356,
       "sha256": "e850d32a745eb5e9b7f29a58545a595a27b0b9080757b30aaefb7ea59ffd1aab"
-    },
-    {
-      "path": "FlatDurer/Geometry.lean",
-      "bytes": 344,
-      "sha256": "d890d78aec231b0e2e2c4b769ba8354a86c911a6dd6e6b030d671ef38966d1a5"
     },
     {
       "path": "FlatDurer/Nets/Checks.lean",
@@ -1524,11 +1534,6 @@
       "sha256": "2e1366e0c54337cda524387838598e1d61c5421eb5d0685e38bf73a04056fe3b"
     },
     {
-      "path": "FlatDurer.lean",
-      "bytes": 543,
-      "sha256": "7dbb2c0a1c1eb64480c940525e182923372f2c6f7e19dedf5a6459d992f40e83"
-    },
-    {
       "path": "LICENSE",
       "bytes": 11357,
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
@@ -1540,8 +1545,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1348,
-      "sha256": "185ccb7fa0aaf65a80aaa79d9bd93735f979b8d10edaad13af55e71184e7aec5"
+      "bytes": 4093,
+      "sha256": "a0223dde107e22bf2664fbe419799a36b4ad6c280eab2f474b8999800cfb77d3"
     },
     {
       "path": "REFERENCES.md",
@@ -1569,6 +1574,31 @@
       "sha256": "82db2ef9132a9f449f0b7c15d9b77d3c54d37fa06877039b4d78f84fd644462f"
     },
     {
+      "path": "figures/examples/polyhedron_n1_70v_demaine.svg",
+      "bytes": 34697,
+      "sha256": "99f2c80f20cc98d2b0ec7b9ec42afc74d8d4a5292f394bdfb99db4195100d102"
+    },
+    {
+      "path": "figures/examples/polyhedron_n2_2blocks_1105v.svg",
+      "bytes": 222387,
+      "sha256": "6296aeff6b12d67373d47bf1a00c64e95a853dce0469c5dd5798e3b85a97de78"
+    },
+    {
+      "path": "figures/examples/polyhedron_n2_828v.svg",
+      "bytes": 224776,
+      "sha256": "8844aa35e0ae1d19802bf3a25b40fa1242f2f790d0574eedfced114984fa7447"
+    },
+    {
+      "path": "figures/examples/polyhedron_n3_1102v.svg",
+      "bytes": 286553,
+      "sha256": "2f6bea4708765401f883713c7be9123442387bb0bebf33b4adb7ad37b7f8696d"
+    },
+    {
+      "path": "figures/examples/polyhedron_n3_3blocks_1657v.svg",
+      "bytes": 285257,
+      "sha256": "019720575174c9e91f9000283644b0c4a311b27360f6bff1b4e769dec7abbdd9"
+    },
+    {
       "path": "figures/protected_blocks.png",
       "bytes": 92088,
       "sha256": "c89ce662a84fcc83c2a4ed791aacd9b3a8cd5a23f9d10bda67e714bc02d33609"
@@ -1577,6 +1607,11 @@
       "path": "figures/protected_blocks.svg",
       "bytes": 41054,
       "sha256": "0a5d27132ca3a87c6fafdbfe8223ec49a4c820d6d080c2eb212e4944a13b33cf"
+    },
+    {
+      "path": "figures/render_example_figures.py",
+      "bytes": 58751,
+      "sha256": "b7328f6303b0a501ab2486be33f04b18176c7f9ecc889f0b62aaa94650edd823"
     },
     {
       "path": "formalization.yaml",
@@ -1657,6 +1692,31 @@
       "path": "scripts/preflight.py",
       "bytes": 4751,
       "sha256": "e27a4a472c6ad2c0d36bdafd9962d03392bd0788f92180d67473c4ba7450a352"
+    },
+    {
+      "path": "site/build.mjs",
+      "bytes": 11531,
+      "sha256": "f513b2546f9a4de1aa6b21809b7dad7d008a776d8ed0f71adff93433881beb09"
+    },
+    {
+      "path": "site/export_viewer_data.py",
+      "bytes": 13589,
+      "sha256": "4d7a731b94db05081f35d62190bf65d12f6b87564ebe19f8d21e65cfd9e01e24"
+    },
+    {
+      "path": "site/package.json",
+      "bytes": 259,
+      "sha256": "1dbbb96f61b6dc6c7c6d87aa425b494a3374e931786cdd406893cc84c9a198a7"
+    },
+    {
+      "path": "site/viewer/index.html",
+      "bytes": 10157,
+      "sha256": "42efb51e034bd88445c312788b34edcf577a6ceba3cfebcd39e02d9ec5c1e17f"
+    },
+    {
+      "path": "site/viewer/viewer.js",
+      "bytes": 18138,
+      "sha256": "feb2633cdd8122920a73a060ae7a3459059a8ba00c257406a861c7cfcdea1721"
     },
     {
       "path": "verification/axioms_final_publication.log",
