@@ -540,6 +540,9 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
   const { zNormTmpl, internalEdges } = ensureTemplateCache(template);
   const tmplPts2 = template.pts2;
   const tmplHs = template.hs;
+  const tmplTutte2 = template.tutte_pts2;
+  const tmplTutteHs = template.tutte_hs;
+  const hasTutte = Boolean(tmplTutte2 && tmplTutteHs);
   const tmplFaces = template.faces;
 
   const totalVerts = nCoarse + allCells.length * 68;
@@ -551,6 +554,8 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
 
   const baseFlat = new Float32Array(totalVerts * 3);
   const hvecFlat = new Float32Array(totalVerts * 3);
+  const tutteFlat = hasTutte ? new Float32Array(totalVerts * 3) : null;
+  const tutteHvecFlat = hasTutte ? new Float32Array(totalVerts * 3) : null;
   const zNorm = new Float32Array(totalVerts);
   const degrees = new Uint16Array(totalVerts);
 
@@ -559,6 +564,11 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
     baseFlat[i * 3] = p[0];
     baseFlat[i * 3 + 1] = p[1];
     baseFlat[i * 3 + 2] = p[2];
+    if (tutteFlat) {
+      tutteFlat[i * 3] = p[0];
+      tutteFlat[i * 3 + 1] = p[1];
+      tutteFlat[i * 3 + 2] = p[2];
+    }
   }
 
   const facesFlat = new Uint32Array(totalFaces * 3);
@@ -617,6 +627,17 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
       hvecFlat[gIdx * 3] = hMag * nrm[0];
       hvecFlat[gIdx * 3 + 1] = hMag * nrm[1];
       hvecFlat[gIdx * 3 + 2] = hMag * nrm[2];
+      if (tutteFlat && tutteHvecFlat) {
+        const ux = tmplTutte2[tIdx][0];
+        const uy = tmplTutte2[tIdx][1];
+        const uhMag = reliefRatio * edgeScale * tmplTutteHs[tIdx];
+        tutteFlat[gIdx * 3] = p0[0] + ux * a1[0] + uy * a2[0];
+        tutteFlat[gIdx * 3 + 1] = p0[1] + ux * a1[1] + uy * a2[1];
+        tutteFlat[gIdx * 3 + 2] = p0[2] + ux * a1[2] + uy * a2[2];
+        tutteHvecFlat[gIdx * 3] = uhMag * nrm[0];
+        tutteHvecFlat[gIdx * 3 + 1] = uhMag * nrm[1];
+        tutteHvecFlat[gIdx * 3 + 2] = uhMag * nrm[2];
+      }
       zNorm[gIdx] = zNormTmpl[tIdx];
       localMap[tIdx] = gIdx;
     }
@@ -677,11 +698,20 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
     baseFlat[i * 3 + 2] = z;
     const r2 = x * x + y * y + z * z;
     if (r2 > maxR2) maxR2 = r2;
+    if (tutteFlat) {
+      tutteFlat[i * 3] -= cx;
+      tutteFlat[i * 3 + 1] -= cy;
+      tutteFlat[i * 3 + 2] -= cz;
+    }
   }
   const invRad = 1.0 / (Math.sqrt(maxR2) || 1.0);
   for (let i = 0; i < totalVerts * 3; i++) {
     baseFlat[i] *= invRad;
     hvecFlat[i] *= invRad;
+    if (tutteFlat && tutteHvecFlat) {
+      tutteFlat[i] *= invRad;
+      tutteHvecFlat[i] *= invRad;
+    }
   }
 
   const faceMaxAngle = new Float32Array(totalFaces);
@@ -741,6 +771,7 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
     E: totalEdges,
     cellFaceCount,
     exteriorFaceCount,
+    macroClusterCount: nCoarse + 2 * allCells.length,
     title,
     metrics,
     svg,
@@ -749,6 +780,8 @@ export function buildProceduralPolyhedron(rawN, template, mode = "optimal") {
     cam_iso: m === 1 ? [1.95, 1.20, -1.25] : [0.50, 1.28, -2.35],
     baseFlat,
     hvecFlat,
+    tutteFlat,
+    tutteHvecFlat,
     facesFlat,
     edgePairsFlat,
     rimEdgesFlat,

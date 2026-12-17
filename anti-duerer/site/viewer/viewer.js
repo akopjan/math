@@ -6,10 +6,10 @@ import {
   chooseSpecForN,
   stepDistinctN,
   buildProceduralPolyhedron,
-} from "./polyhedron_builder.js?v=4";
+} from "./polyhedron_builder.js?v=5";
 
 window.__viewerBooted = true;
-const DATA_VERSION = "v=4";
+const DATA_VERSION = "v=5";
 const GITHUB_REPO = "https://github.com/akopjan/anti-duerer";
 const QUICK_NS = [1, 2, 3, 5, 8, 13, 18, 25, 48, 72];
 
@@ -110,6 +110,7 @@ scene.add(modelGroup);
 let barishTemplate = null;
 let currentN = 2;
 let currentMode = "optimal";
+let preferTutte = false;
 let loadToken = 0;
 
 let currentData = null;
@@ -215,6 +216,17 @@ function normalizeJsonModel(raw) {
     }
   }
 
+  let tutteHvecFlat = null;
+  if (raw.tutte_height_vectors) {
+    tutteHvecFlat = new Float32Array(nVerts * 3);
+    for (let i = 0; i < nVerts; i++) {
+      const th = raw.tutte_height_vectors[i];
+      tutteHvecFlat[i * 3] = th[0];
+      tutteHvecFlat[i * 3 + 1] = th[1];
+      tutteHvecFlat[i * 3 + 2] = th[2];
+    }
+  }
+
   const totalFaces = raw.faces.length;
   const facesFlat = new Uint32Array(totalFaces * 3);
   const seen = new Set();
@@ -266,6 +278,7 @@ function normalizeJsonModel(raw) {
     baseFlat,
     hvecFlat,
     tutteFlat,
+    tutteHvecFlat,
     facesFlat,
     edgePairsFlat,
     rimEdgesFlat,
@@ -279,7 +292,7 @@ function normalizeJsonModel(raw) {
 
 function computePositions(data, hScale, useTutte) {
   const base = useTutte && data.tutteFlat ? data.tutteFlat : data.baseFlat;
-  const hvec = data.hvecFlat;
+  const hvec = useTutte && data.tutteHvecFlat ? data.tutteHvecFlat : data.hvecFlat;
   const n = data.nVerts;
   const out = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) {
@@ -483,8 +496,8 @@ function updateGeometryFromControls() {
 function updateHudBadge(hScale, useTutte) {
   if (useTutte) {
     hudBadge.innerHTML =
-      "<strong>Tutte Combinatorial Embedding</strong>" +
-      (hScale > 0.01 ? ` &middot; height ${hScale.toFixed(2)}&times;` : "");
+      "<strong>Unpacked Tutte Layout</strong>" +
+      (hScale > 0.01 ? ` &middot; dome ${hScale.toFixed(2)}&times;` : "");
   } else if (hScale < 0.01) {
     hudBadge.innerHTML = "<strong>Coarse Convex Hull</strong> (scale exaggerated)";
   } else {
@@ -540,20 +553,41 @@ function setCameraPreset(preset) {
 }
 
 function updateTopologyNote(data) {
+  let html;
   if (data.closed && data.exteriorFaceCount > 0) {
-    topologyNote.innerHTML =
+    html =
       `<strong>Closed 3D convex polyhedron (V &minus; E + F = 2):</strong> ` +
       `${data.cellFaceCount.toLocaleString()} Barish-cell faces on top + ` +
       `${data.exteriorFaceCount.toLocaleString()} gray closing facets meeting at <code>apexN</code>.`;
   } else if (data.closed) {
-    topologyNote.innerHTML =
+    html =
       `<strong>Closed 3D convex polyhedron (V &minus; E + F = 2):</strong> ` +
-      `all ${data.F.toLocaleString()} triangles cover the closed surface.`;
+      `all ${data.F.toLocaleString()} triangles covering the closed surface.`;
   } else {
-    topologyNote.innerHTML =
+    html =
       `<strong>Open surface patch (without closing vertex <code>apexN</code>):</strong> ` +
       `${data.F.toLocaleString()} triangles.`;
   }
+
+  if (data.tutteFlat) {
+    if (toggleTutte.checked) {
+      html +=
+        `<br><strong>Unpacked via area-equalized Tutte layout:</strong> all ${data.V.toLocaleString()} vertices &amp; ` +
+        `${data.F.toLocaleString()} triangles separated on the surface.`;
+    } else if (data.id === "polyhedron_n1_70v_demaine") {
+      html +=
+        `<br>In exact coordinates, tiny cap bevels cluster into ~20 visible positions (out of 70 vertices) &mdash; ` +
+        `check <strong>Unpack micro-clusters (Tutte layout)</strong> below to see all vertices.`;
+    } else {
+      const nCells = Math.round(data.cellFaceCount / 137);
+      const macroClusters = data.macroClusterCount ?? (data.n_rim + 2 * nCells);
+      html +=
+        `<br>In exact 2<sup>&minus;168</sup> coordinates, 66 of 68 vertices per cell cluster within 10<sup>&minus;3</sup>&ndash;10<sup>&minus;35</sup> ` +
+        `around 2 peaks (~${macroClusters.toLocaleString()} visible clusters of ${data.V.toLocaleString()} vertices) &mdash; ` +
+        `check <strong>Unpack micro-clusters (Tutte layout)</strong> below to see all vertices.`;
+    }
+  }
+  topologyNote.innerHTML = html;
 }
 
 function updateNControlsUI() {
@@ -641,7 +675,10 @@ function buildSceneForData(data) {
 
   if (data.tutteFlat) {
     tutteRow.style.display = "flex";
-    toggleTutte.checked = Boolean(data.default_tutte);
+    toggleTutte.checked = Boolean(data.default_tutte || preferTutte);
+    if (toggleTutte.checked && parseFloat(heightSlider.value) < 0.01) {
+      heightSlider.value = "1";
+    }
   } else {
     tutteRow.style.display = "none";
     toggleTutte.checked = false;
@@ -658,6 +695,13 @@ function buildSceneForData(data) {
   updateGeometryFromControls();
   applyVisibility();
   setCameraPreset("iso");
+}
+
+function syncTutteInUrl() {
+  const url = new URL(window.location.href);
+  if (currentData?.tutteFlat && toggleTutte.checked) url.searchParams.set("tutte", "1");
+  else url.searchParams.delete("tutte");
+  window.history.replaceState({}, "", url);
 }
 
 function normalizeModelParam(raw) {
@@ -819,6 +863,7 @@ async function init() {
     const params = new URLSearchParams(window.location.search);
     const nParam = params.get("n");
     const modeParam = params.get("mode") === "rep_1x2" ? "rep_1x2" : "optimal";
+    if (params.get("tutte") === "1") preferTutte = true;
     const requestedModel = normalizeModelParam(params.get("model"));
     const validIds = new Set(manifest.map((m) => m.id));
 
@@ -873,7 +918,15 @@ colorModeSel.addEventListener("change", () => {
   );
 });
 heightSlider.addEventListener("input", updateGeometryFromControls);
-toggleTutte.addEventListener("change", updateGeometryFromControls);
+toggleTutte.addEventListener("change", () => {
+  preferTutte = toggleTutte.checked;
+  if (toggleTutte.checked && currentData && parseFloat(heightSlider.value) < 0.01) {
+    heightSlider.value = "1";
+  }
+  if (currentData) updateTopologyNote(currentData);
+  updateGeometryFromControls();
+  syncTutteInUrl();
+});
 toggleRim.addEventListener("change", applyVisibility);
 toggleVerts.addEventListener("change", applyVisibility);
 camIso.addEventListener("click", () => setCameraPreset("iso"));
@@ -882,7 +935,12 @@ camSide.addEventListener("click", () => setCameraPreset("side"));
 btnReset.addEventListener("click", () => {
   if (!currentData) return;
   heightSlider.value = String(currentData.default_height ?? 1.0);
-  if (currentData.tutteFlat) toggleTutte.checked = Boolean(currentData.default_tutte);
+  if (currentData.tutteFlat) {
+    toggleTutte.checked = Boolean(currentData.default_tutte);
+    preferTutte = Boolean(currentData.default_tutte);
+    updateTopologyNote(currentData);
+    syncTutteInUrl();
+  }
   updateGeometryFromControls();
   setCameraPreset("iso");
 });
