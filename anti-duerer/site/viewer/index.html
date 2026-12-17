@@ -173,6 +173,49 @@
       flex-wrap: wrap;
       gap: 0.45rem;
     }
+    .n-stepper {
+      display: grid;
+      grid-template-columns: 38px 1fr 38px;
+      gap: 0.4rem;
+      align-items: center;
+    }
+    .n-stepper button {
+      font-size: 1rem;
+      line-height: 1;
+      padding: 0.4rem 0;
+    }
+    #n-input {
+      width: 100%;
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      padding: 0.36rem 0.4rem;
+      border: 1px solid var(--input-border);
+      border-radius: 6px;
+      background: var(--input-bg);
+      color: var(--text);
+    }
+    .quick-n-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+    .quick-n-btn {
+      font-size: 0.74rem;
+      padding: 0.2rem 0.45rem;
+      border-radius: 5px;
+    }
+    .poly-note {
+      font-size: 0.76rem;
+      line-height: 1.42;
+      color: var(--muted);
+      background: var(--chip-bg);
+      border: 1px solid var(--chip-border);
+      border-radius: 6px;
+      padding: 0.45rem 0.55rem;
+    }
+    .poly-note strong { color: var(--text); }
     .chip-link {
       font-size: 0.78rem;
       font-weight: 600;
@@ -278,6 +321,24 @@
       </div>
 
       <div class="section">
+        <div class="slider-head">
+          <span>Target Pieces <em>n</em> (K(P) &gt; n)</span>
+          <span class="slider-val" id="n-bound-tag">1&ndash;240</span>
+        </div>
+        <div class="n-stepper">
+          <button type="button" id="n-dec" aria-label="Decrease n">&minus;</button>
+          <input type="number" id="n-input" min="1" max="240" step="1" value="2" aria-label="Target pieces n">
+          <button type="button" id="n-inc" aria-label="Increase n">+</button>
+        </div>
+        <div class="btn-row-2">
+          <button type="button" id="n-prev-shape">&laquo; Prev Shape</button>
+          <button type="button" id="n-next-shape">Next Shape &raquo;</button>
+        </div>
+        <div class="quick-n-row" id="quick-n-row"></div>
+        <div class="poly-note" id="topology-note"></div>
+      </div>
+
+      <div class="section">
         <label class="field">
           Model
           <select id="model-select" aria-label="Select polyhedron or cap"></select>
@@ -377,7 +438,7 @@
   </script>
   <script
     type="module"
-    src="./viewer.js?v=3"
+    src="./viewer.js?v=4"
     onerror="__showViewerError('Failed to load viewer.js module \u2014 press Option+Cmd+R (Safari) or Ctrl+Shift+R to bypass cache.')"
   ></script>
 </body>

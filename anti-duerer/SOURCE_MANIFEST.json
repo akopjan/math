@@ -1,6 +1,6 @@
 {
   "prepared_by": "Arseniy Akopyan",
-  "created_utc": "2026-12-16T23:59:30.067828+00:00",
+  "created_utc": "2026-12-17T00:13:16.479958+00:00",
   "scope": "Source archive; build caches, executables, and raw proof exports excluded",
   "files": [
     {
@@ -1695,8 +1695,8 @@
     },
     {
       "path": "site/export_viewer_data.py",
-      "bytes": 13586,
-      "sha256": "e5bce7585e77d939749bb768935fbdc74d79dac47878cbbe08368a8d58a47877"
+      "bytes": 13987,
+      "sha256": "dd4326cfe673d84ea7902607e53f83bf61979112e3fbfa1854b3929d4fc966a4"
     },
     {
       "path": "site/package.json",
@@ -1704,24 +1704,29 @@
       "sha256": "a6a352bed212baee4c21db31e895f0b3f4ad229849abbf62528852e1918975a0"
     },
     {
+      "path": "site/viewer/data/barish_template.json",
+      "bytes": 5518,
+      "sha256": "c474b91d5f831f09bd81044a6a175ef815c96baed5f77094008eb70be1b2e2da"
+    },
+    {
       "path": "site/viewer/data/block_1x3_827v.json",
-      "bytes": 83066,
-      "sha256": "35ef9ac7d80a880b43744cda7f5d97d8cfc539a5ddb36a9882924653cd32ce8a"
+      "bytes": 82970,
+      "sha256": "ad86f78018238e37c8322573397b093611b74df70be1939c8bfcb66605d66bcc"
     },
     {
       "path": "site/viewer/data/block_2x2_1101v.json",
-      "bytes": 115003,
-      "sha256": "349d5ac37343e01bd897131fc9a876067b92c88f6c1f0eb3adcc3b46c1d23c0e"
+      "bytes": 114563,
+      "sha256": "ccb9cefdb2071842fec3e3d318c4c6f2baffe6d95d25c180576994ba4e1b1c23"
     },
     {
       "path": "site/viewer/data/block_4x4_4393v.json",
-      "bytes": 476165,
-      "sha256": "9655fd7cd203917ddf01b5dd22cb7b2c70bf8a929644c72a710b4dc9f2a75eac"
+      "bytes": 475141,
+      "sha256": "256e314a9b04b5a8379babedbe16e9c6905b9ef5d3cc7697dd1449ec0e7938da"
     },
     {
       "path": "site/viewer/data/cap_barish_71v.json",
-      "bytes": 8353,
-      "sha256": "3892f820334f2f235e23b288caa0af022e75cefcbe6e8cd1226105efde22694e"
+      "bytes": 8384,
+      "sha256": "6a49fcb6d3ba0cad42e46d1bea0834e8f6e2c4f5ca539eb71180fa509f11c71b"
     },
     {
       "path": "site/viewer/data/manifest.json",
@@ -1730,38 +1735,38 @@
     },
     {
       "path": "site/viewer/data/polyhedron_n1_70v_demaine.json",
-      "bytes": 6984,
-      "sha256": "236c79a7eb9692e598e10ae16facbd26c81bec0bad6bf0541327e83014d71d24"
+      "bytes": 7002,
+      "sha256": "4d023d7c3dc59f5df1fb043484be64f3f7a0b5dedeb8875ed67da19c55fa7966"
     },
     {
       "path": "site/viewer/data/polyhedron_n2_2blocks_1105v.json",
-      "bytes": 124347,
-      "sha256": "42ad5c0b290ae3892047f5a947a5596f74f3bd94ebc3a81427919124cb3dcaf8"
+      "bytes": 123590,
+      "sha256": "a2f840139bd46f8be37ff801fb800cf4d7d49a0b5e62a8fb154bcaa5dac57fb1"
     },
     {
       "path": "site/viewer/data/polyhedron_n2_828v.json",
-      "bytes": 89642,
-      "sha256": "0dc4a70156d76345d76c74f75a6dfdb31cb6ab8c318c5521aaa940cc1a007ea8"
+      "bytes": 89645,
+      "sha256": "436497f2da89123d28f26e256202e7289a5fb76ff4c98e4560752e363814d2e7"
     },
     {
       "path": "site/viewer/data/polyhedron_n3_1102v.json",
-      "bytes": 124075,
-      "sha256": "e875d33db26091a15b67779775289d3de9eb7cc5e559f18d9c9f83b98aacf58b"
+      "bytes": 122897,
+      "sha256": "293b53abc3e7ee1f4236a6ccc8de214973913d86cee026908e4b488213a90fee"
     },
     {
       "path": "site/viewer/data/polyhedron_n3_3blocks_1657v.json",
-      "bytes": 187569,
-      "sha256": "c66610a77492f69c3485ad6b40c73ec7345e0d0f5f376a38e5e5344d90a82029"
+      "bytes": 188167,
+      "sha256": "5119ac912207e6685e4c46086fa6fc2942659f0bac19bbd177c78649b8591a52"
     },
     {
       "path": "site/viewer/data/polyhedron_p3_2x2_3304v.json",
-      "bytes": 383103,
-      "sha256": "52f817155e854e3a2a31d0ce8491f36190ebbbd8ba3bd4365de45894ec62657c"
+      "bytes": 382460,
+      "sha256": "b80f6cf32520db187a9b9a10bda43a47ae1b767d1e2a10790cdca342c963569f"
     },
     {
       "path": "site/viewer/index.html",
-      "bytes": 10949,
-      "sha256": "a341c02496a52f78927917650ec75acb5a2136aaa9a5187fc03d075900648557"
+      "bytes": 12844,
+      "sha256": "c060b0e5c9192e2f5e4b8e6ff29e84610b4ee773113c88f01e8d30fc0d8c052a"
     },
     {
       "path": "site/viewer/lib/OrbitControls.js",
@@ -1779,9 +1784,14 @@
       "sha256": "55a51b908c29dfe6b9589d4556dba6fb870a14a118646f155b96b0d33e3e2bea"
     },
     {
+      "path": "site/viewer/polyhedron_builder.js",
+      "bytes": 22127,
+      "sha256": "b6476074f1e839fb84066f39d7af589ee7e5985842666930171b3145d6b1ffe3"
+    },
+    {
       "path": "site/viewer/viewer.js",
-      "bytes": 18711,
-      "sha256": "31d62d104a00420698741009f2a2e1b6c6bf3afbaba190a7bbdffb72b4f0af53"
+      "bytes": 31151,
+      "sha256": "d35d4b7024c1768a6d01f6e7ffb6f69137f642f7f7aa20e50f995a253060a4bb"
     },
     {
       "path": "verification/axioms_final_publication.log",

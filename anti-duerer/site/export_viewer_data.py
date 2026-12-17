@@ -20,10 +20,12 @@ import render_example_figures as ref  # noqa: E402
 
 
 def _center_and_normalize_pair(base_pts, h_vecs):
-    n = len(base_pts)
-    cx = sum(p[0] for p in base_pts) / n
-    cy = sum(p[1] for p in base_pts) / n
-    cz = sum(p[2] for p in base_pts) / n
+    xs = [p[0] for p in base_pts]
+    ys = [p[1] for p in base_pts]
+    zs = [p[2] for p in base_pts]
+    cx = 0.5 * (min(xs) + max(xs))
+    cy = 0.5 * (min(ys) + max(ys))
+    cz = 0.5 * (min(zs) + max(zs))
     centered = [(p[0] - cx, p[1] - cy, p[2] - cz) for p in base_pts]
     rad = max(ref.vnorm(p) for p in centered) or 1.0
     b_out = [[round(p[0] / rad, 5), round(p[1] / rad, 5), round(p[2] / rad, 5)] for p in centered]
@@ -328,6 +330,15 @@ def build_all_models() -> list[dict]:
 def main() -> None:
     out_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_OUT
     out_dir.mkdir(parents=True, exist_ok=True)
+    tmpl_pts2, tmpl_hs, tmpl_faces = ref.parse_barish_template()
+    (out_dir / "barish_template.json").write_text(
+        json.dumps({
+            "pts2": [list(p) for p in tmpl_pts2],
+            "hs": list(tmpl_hs),
+            "faces": [list(f) for f in tmpl_faces],
+        }, separators=(",", ":")),
+        encoding="utf-8",
+    )
     models = build_all_models()
     manifest = []
     for m in models:
