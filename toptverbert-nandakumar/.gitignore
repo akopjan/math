@@ -1,0 +1,7 @@
+.lake/
+lake-manifest.json.tmp
+*.olean
+*.ilean
+*.trace
+__pycache__/
+.pytest_cache/
