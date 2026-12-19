@@ -1,0 +1,240 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Waist"
+  description: >-
+    Formalization of waist inequalities for different settings:
+    (1) Gromov's waist theorem for the round sphere S^n (the original proof in Memarian arXiv:0911.3972 has gaps; here a spherical adaptation of Klartag's proof is used);
+    (2) An explicit positive lower bound on the unnormalized (n-k)-dimensional Hausdorff measure (Mathlib's muH[n-k], defined via sum of (diam U_i)^{n-k} without the unit-ball normalization factor omega_{n-k} / 2^{n-k}, in the chordal metric on S^n) of a fiber on the round sphere S^n:
+    muH[n-k](f^{-1}(y)) >= 1 / (12 * 4^n * 3^k), yielding the positive lower bound (omega_{n-k} / 2^{n-k}) / (12 * 4^n * 3^k) for conventionally normalized Hausdorff measure (motivated by Gromov's 2003 conjecture of the sharp bound vol(S^{n-k}),
+    which remains open for 1 < k < n; proved via Akopyan modification of Klartag's argument, Waists.sphere_hausdorff_waist);
+    (3) The Gaussian waist inequality on (R^n, gamma_n) (Gromov 2003, Klartag arXiv:1608.04121);
+    (4) The waist of the open unit cube (0,1)^n (Klartag arXiv:1608.04121);
+    (5) The waist of the Euclidean ball B^n(R) with arbitrary center and radius (Akopyan-Karasev, arXiv:1608.06279);
+    (6) The waist of a spherical ball of radius R < pi in S^n (Akopyan-Karasev, arXiv:1702.07513);
+    (7) The waist of a hyperbolic ball of radius R in H^n (Akopyan-Karasev, arXiv:1702.07513);
+    (8) The waist of an ellipsoid with semi-axes a_1 <= ... <= a_n (Akopyan-Karasev, arXiv:1608.06279, Corollary 1);
+    (9) The waist of a box / parallelotope (0, a_1) x ... x (0, a_n) (Akopyan-Karasev, arXiv:1608.06279, Corollary 2).
+    Supporting developments include: classical and tree Borsuk-Ulam theorems derived from
+    combinatorial Tucker-type lemmas; Prékopa-Leindler and Brunn-Minkowski inequalities;
+    spherical cap quasiconcavity; Archimedes' projection; and Frostman center measures.
+  authors:
+    - "Arseniy Akopyan"
+  responsible_maintainers:
+    - "Arseniy Akopyan"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.MG", "math.DG"]
+  msc2020: ["53C23", "52A20", "28A75", "60D05"]
+
+sources:
+  - title: "Isoperimetry of waists and subtleties in spaces"
+    authors:
+      - "Gromov, Mikhail"
+    id: "GAFA, Geom. Funct. Anal. 13 (2003), no. 1, 178–215"
+    type: "article"
+    location: "https://doi.org/10.1007/s00039-003-0414-2"
+    relationship: "formalizes"
+    license: "unknown"
+    author_endorsement: "not-contacted"
+  - title: "On Gromov's waist of the sphere theorem"
+    authors:
+      - "Memarian, Yashar"
+    id: "arXiv:0911.3972 [math.MG]"
+    type: "article"
+    location: "https://arxiv.org/abs/0911.3972"
+    relationship: "formalizes"
+    license: "arXiv.org perpetual non-exclusive"
+    author_endorsement: "not-contacted"
+  - title: "Convex geometry and waist inequalities"
+    authors:
+      - "Klartag, Bo'az"
+    id: "arXiv:1608.04121 [math.MG]"
+    type: "article"
+    location: "https://arxiv.org/abs/1608.04121"
+    relationship: "formalizes"
+    license: "arXiv.org perpetual non-exclusive"
+    author_endorsement: "not-contacted"
+  - title: "A tight estimate for the waist of the ball"
+    authors:
+      - "Akopyan, Arseniy"
+      - "Karasev, Roman"
+    id: "arXiv:1608.06279 [math.MG]"
+    type: "article"
+    location: "https://arxiv.org/abs/1608.06279"
+    relationship: "formalizes"
+    license: "arXiv.org perpetual non-exclusive"
+    author_endorsement: "participated"
+  - title: "Waist of balls in hyperbolic and spherical spaces"
+    authors:
+      - "Akopyan, Arseniy"
+      - "Karasev, Roman"
+    id: "arXiv:1702.07513 [math.MG]"
+    type: "article"
+    location: "https://arxiv.org/abs/1702.07513"
+    relationship: "formalizes"
+    license: "arXiv.org perpetual non-exclusive"
+    author_endorsement: "participated"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    The library proves nine headline waist inequalities completely without sorry:
+    for the round sphere S^n (both the sharp tubular neighborhood inequality and an explicit
+    positive lower bound on the unnormalized Hausdorff measure muH[n-k] of fibers),
+    Gaussian space (R^n, gamma_n), the unit cube (0,1)^n,
+    balls in Euclidean, spherical, and hyperbolic spaces, ellipsoids, and boxes/parallelotopes.
+    All nine headline results are stated in Challenge.lean and proved in Solution.lean,
+    audited with Comparator using only classical axioms (propext, Classical.choice, Quot.sound).
+    Supporting theory includes Tucker-type combinatorial lemmas, continuous equivariant maps,
+    Brunn's concavity principle, spherical cap quasiconcavity, and unnormalized Hausdorff measure
+    lower bounds for fibers of maps on convex bodies.
+    Theorems 1.2 and 6.1 of arXiv:1702.07513 are stated with sorry in the separate library
+    OpenProblems.lean, which is not built by default and imported by nothing else.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Waists.sphere_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.sphere_hausdorff_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.gauss_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.cube_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.ball_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.sphere_ball_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.hyp_ball_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.ellipsoid_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Waists.box_waist"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["aristotle"]
+      framework: "Aristotle"
+      tool_setup: "AI-assisted formalization in Lean 4 with Mathlib using Aristotle."
+      cost:
+        wall_time: "several weeks"
+        spend_usd: "subscription-based"
+        hardware: "cloud-based API"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: "The formalization was prepared by Arseniy Akopyan with assistance of Aristotle."
+
+fidelity:
+  divergences: >-
+    In Memarian's proof of the spherical waist theorem, center selection via projected maximal density
+    has a discontinuity across differing subspaces; this was repaired by establishing spherical cap
+    quasiconcavity (sphereMeasure_inter_tube_quasiconcave) and using continuous selection.
+    The equal-volume piece condition in Memarian's Theorem 4 is discarded following Klartag's approach,
+    as the global estimate follows by summing local estimates.
+    For the Hausdorff measure of spherical fibers (Waists.sphere_hausdorff_waist), the theorem is stated
+    using Mathlib's unnormalized Hausdorff measure muH[n-k] (defined directly from (diam U_i)^{n-k} without
+    the unit-ball volume normalization factor omega_{n-k} / 2^{n-k}, e.g. pi/4 in dimension 2, and with the
+    chordal metric induced from R^{n+1}). Furthermore, while Gromov (2003, §1.2) conjectured the sharp
+    lower bound vol(S^{n-k}), the formalization establishes the explicit positive unnormalized lower bound
+    1 / (12 * 4^n * 3^k) (corresponding to (omega_{n-k} / 2^{n-k}) / (12 * 4^n * 3^k) for conventionally
+    normalized Hausdorff measure) via Akopyan's modification of Klartag's localization argument, without
+    claiming the sharp constant.
+    The topological steps (Borsuk-Ulam and tree Borsuk-Ulam) are proved constructively from combinatorial
+    Tucker-type lemmas without requiring external algebraic topology libraries.
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Checked with Lean 4 kernel and Comparator."
+
+alignment:
+  namespace: "Waists"
+  statements:
+    - source: "Gromov (2003) / Memarian (arXiv:0911.3972) based on Klartag, Theorem 1.1"
+      lean: "Waists.sphere_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of the round sphere S^n"
+    - source: "Akopyan modification of Klartag's argument (using Klartag arXiv:1608.04121); motivated by Gromov (2003, GAFA 13, §1.2, which conjectured the sharp constant vol(S^{n-k}))"
+      lean: "Waists.sphere_hausdorff_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Explicit positive lower bound 1 / (12 * 4^n * 3^k) on the unnormalized (n-k)-dimensional Hausdorff measure muH[n-k] of a fiber on S^n (without the omega_{n-k}/2^{n-k} normalization factor, and without claiming Gromov's conjectured sharp constant vol(S^{n-k}))"
+    - source: "Gromov (2003) / Klartag (arXiv:1608.04121), Theorem 1.1"
+      lean: "Waists.gauss_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Gaussian waist theorem"
+    - source: "Klartag (arXiv:1608.04121), Theorem 1.4"
+      lean: "Waists.cube_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of the unit cube (0,1)^n"
+    - source: "Akopyan-Karasev (arXiv:1608.06279), Theorem 1"
+      lean: "Waists.ball_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of the Euclidean ball B^n(R)"
+    - source: "Akopyan-Karasev (arXiv:1702.07513), Theorem 1.1 (spherical case)"
+      lean: "Waists.sphere_ball_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of a spherical ball of radius R < pi in S^n"
+    - source: "Akopyan-Karasev (arXiv:1702.07513), Theorem 1.1 (hyperbolic case)"
+      lean: "Waists.hyp_ball_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of a hyperbolic ball of radius R in H^n"
+    - source: "Akopyan-Karasev (arXiv:1608.06279), Corollary 1"
+      lean: "Waists.ellipsoid_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of an ellipsoid"
+    - source: "Akopyan-Karasev (arXiv:1608.06279), Corollary 2"
+      lean: "Waists.box_waist"
+      module: "Challenge"
+      status: "proved"
+      note: "Waist of a box / parallelotope"
