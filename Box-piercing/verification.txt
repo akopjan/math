@@ -1,0 +1,392 @@
+Local checks for the revised documentation
+==========================================
+Lean 4.37.0, Lake build of Challenge and Solution in a fresh project build
+directory with local dependencies at the pinned versions. Build passed.
+The two exports matched the original local exports byte for byte.
+
+Lake Comparator on those exports: accepted
+Statement comparison: success
+Axiom check: success
+Lean default kernel: success
+Comparator was run locally on the exports without its nested sandbox because
+the host denied the network namespace operation required by bubblewrap.
+The exports were produced separately with leanexport and the target list
+from PalomarSubmission. Dependency resolution and compilation were separate
+from the comparison.
+
+Independent con-ron comparison (--verified)
+con-ron: accepted 17143 declarations, 1 axioms justified by the solution ../Solution.ndjson (20907 declarations accepted) (--verified)
+con-ron: theorem piercing_boxes justified by the solution
+
+Metadata, comparator configuration, source headers, line limits and package
+pins passed the corresponding local checks from PalomarSubmission at
+c18d9ea8e9c24a9e334bc0e6c0900b241162ea92. The upstream v0.4 JSON schema
+accepted formalization.yaml. The MIT text matched the SPDX template after
+substituting the year and copyright holder. actionlint 1.7.12 passed on
+the manual preflight workflow.
+
+This local record does not certify a public Git commit, the hosted Palomar
+workflow, editorial review or registration.
+
+Original module-by-module log
+=============================
+Lean verification of the complete piercing_boxes project
+Author: Arseniy Akopyan
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib revision: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Local dependency path override used for the pinned Mathlib cache.
+Every project module is checked by Lean and compiled individually in dependency order.
+=== Counting.lean ===
+Counting.lean:48:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Counting.lean:50:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Counting.lean:76:14: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+Counting.lean:79:16: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Counting.lean:80:16: warning: This simp argument is unused:
+  hv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PASS Counting.lean
+=== Sampling.lean ===
+Sampling.lean:42:15: warning: This simp argument is unused:
+  event
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [apply_ite, Finset.card_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PASS Sampling.lean
+=== EventCounts.lean ===
+PASS EventCounts.lean
+=== Design.lean ===
+PASS Design.lean
+=== IndependentClasses.lean ===
+PASS IndependentClasses.lean
+=== Auxiliary.lean ===
+PASS Auxiliary.lean
+=== Witnesses.lean ===
+Witnesses.lean:56:5: warning: Variable name `hout` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hout
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Witnesses.lean:139:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PASS Witnesses.lean
+=== MaskRows.lean ===
+MaskRows.lean:48:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MaskRows.lean:68:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MaskRows.lean:228:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PASS MaskRows.lean
+=== Gallai.lean ===
+Gallai.lean:76:0: warning: automatically included section variable(s) unused in theorem `BoxPiercing.mono_label`:
+  [DecidableEq V]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PASS Gallai.lean
+=== Encoding.lean ===
+Encoding.lean:79:14: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Encoding.lean:80:52: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Encoding.lean:88:14: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Encoding.lean:89:52: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Encoding.lean:126:24: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [TestCoordinate, Nat.mul_comm, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Encoding.lean:207:52: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+PASS Encoding.lean
+=== Clique.lean ===
+Clique.lean:87:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PASS Clique.lean
+=== FiniteFamily.lean ===
+FiniteFamily.lean:48:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FiniteFamily.lean:50:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PASS FiniteFamily.lean
+=== LocalCounting.lean ===
+LocalCounting.lean:26:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LocalCounting.lean:144:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LocalCounting.lean:52:41: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PASS LocalCounting.lean
+=== SampledFamily.lean ===
+SampledFamily.lean:34:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SampledFamily.lean:34:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SampledFamily.lean:40:10: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SampledFamily.lean:40:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SampledFamily.lean:42:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+SampledFamily.lean:42:21: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+SampledFamily.lean:188:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+SampledFamily.lean:153:31: warning: This simp argument is unused:
+  testCoordinate_card
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Coord, NC, NI, NQ, L, Q, I, Fintype.card_fun, Nat.mul_assoc, Nat.mul_comm, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SampledFamily.lean:153:51: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Coord, NC, NI, NQ, L, Q, I, testCoordinate_card, Nat.mul_assoc, Nat.mul_comm, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SampledFamily.lean:156:25: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ω, Q, I, NΩ, NQ, NI]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PASS SampledFamily.lean
+=== Masks.lean ===
+Masks.lean:116:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Masks.lean:130:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Masks.lean:140:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Masks.lean:216:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Masks.lean:217:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PASS Masks.lean
+=== Numerical.lean ===
+Numerical.lean:95:4: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+PASS Numerical.lean
+=== Growth.lean ===
+PASS Growth.lean
+=== Extension.lean ===
+Extension.lean:18:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Extension.lean:28:65: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PASS Extension.lean
+=== PolynomialLabels.lean ===
+PolynomialLabels.lean:21:10: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PolynomialLabels.lean:57:37: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PolynomialLabels.lean:73:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PolynomialLabels.lean:73:29: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PolynomialLabels.lean:77:24: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PASS PolynomialLabels.lean
+=== Lower.lean ===
+Lower.lean:65:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Lower.lean:125:2: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Lower.lean:272:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Lower.lean:284:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Lower.lean:211:8: warning: Unused tactic linter: `change
+  1 + c * h ^ 2 * p + z + (h * Fintype.card U + NI - t) ≤ h * Fintype.card U + NI` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Lower.lean:236:4: warning: Unused tactic linter: `change z * (1 + U0 * h + 1) ≤ h ^ 2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Lower.lean:265:8: warning: Unused tactic linter: `change (c + 4 * e) * h ^ 2 < (c + 5 * e) * h ^ 2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PASS Lower.lean
+=== Slicing.lean ===
+Slicing.lean:22:0: warning: automatically included section variable(s) unused in theorem `BoxPiercing.separated_symm`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Slicing.lean:27:0: warning: automatically included section variable(s) unused in theorem `BoxPiercing.packingBound_mono`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Slicing.lean:93:10: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Slicing.lean:105:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PASS Slicing.lean
+=== Asymptotic.lean ===
+PASS Asymptotic.lean
+=== Solution.lean ===
+'piercing_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Solution.lean
+=== Challenge.lean ===
+Challenge.lean:13:15: warning: declaration uses `sorry`
+PASS Challenge.lean
+=== EXACT STATEMENT CHECK ===
+PASS: Challenge and Solution theorem statements are identical.
+=== PROOF PLACEHOLDER SCAN ===
+PASS: No proof placeholders, extra axioms, unsafe definitions, or native_decide in solution modules.
+All modules compiled successfully. Challenge has the intentional independent benchmark placeholder.

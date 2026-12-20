@@ -1,0 +1,208 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Piercing boxes in high dimension"
+  authors: ["Arseniy Akopyan"]
+  responsible_maintainers: ["Arseniy Akopyan"]
+  license: MIT
+  description: >-
+    How many points are needed to meet every box in a finite family
+    of nonempty closed axis-parallel boxes in ℝᵈ if no k + 1 of them
+    are pairwise disjoint? For each fixed integer k ≥ 1, the largest
+    possible minimum is d^(⌊log₂ k⌋ + o(1)) as d tends to infinity.
+    Thus the exponent increases by one whenever k reaches a power of two.
+    A hyperplane cut gives the upper bound. For the lower bound, a
+    probabilistic construction limits how many boxes contain any one
+    point, while an edge coloring without rainbow triangles controls
+    the size of a disjoint subfamily.
+
+classification:
+  arxiv: [math.CO, math.MG]
+  msc2020: ["52A35", "52C17", "05D40"]
+
+status:
+  scope: >-
+    Both bounds hold for every fixed positive integer k and every
+    sufficiently large dimension. The conclusion determines the exponent.
+    It gives neither a leading constant nor a uniform estimate for growing k.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: piercing_boxes
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+
+alignment:
+  statements:
+    - source: "Fixed packing number, increasing dimension"
+      lean: piercing_boxes
+      module: Solution
+      status: proved
+      note: >-
+        The independent statement is in Challenge.lean. For r = ⌊log₂ k⌋
+        and every ε > 0, there is a single D(k, ε) such that for each d ≥ D
+        every admissible family can be pierced by at most d^(r + ε) points
+        and some admissible family requires at least d^(r − ε) points.
+        The latter family may depend on d. In (p,2) notation, p = k + 1.
+    - source: "Finite upper bound from a balanced cut"
+      lean: BoxPiercing.upper_bound_boxes
+      module: Slicing
+      status: proved
+      note: "For every d, at most 2^r (d + 1)^r points suffice."
+    - source: "Lower-bound construction"
+      lean: BoxPiercing.lower_progression
+      module: Lower
+      status: proved
+      note: >-
+        With p = r + 1 in this auxiliary lemma, the packing bound is 2^r
+        and every piercing set P satisfies |P| d ≥ n^p on the constructed
+        sequence. This internal p counts polynomial coefficients.
+    - source: "Passage to all sufficiently large dimensions"
+      lean: BoxPiercing.piercing_boxes_lower_of_progression
+      module: Asymptotic
+      status: proved
+      note: "Solution supplies the required sequence using lower_progression."
+
+fidelity:
+  divergences: >-
+    A box is Set.Icc a b in the coordinatewise order with a ≤ b.
+    Zero side lengths are allowed and touching counts as intersection.
+    The family and the piercing set are finite. Every subfamily is finite,
+    so its ncard is its ordinary cardinality. Lean expresses the asymptotic
+    result by the two quantified inequalities above. The finite upper
+    estimate is coarser than the binomial bound in the working notes but
+    has the same exponent. The lower bound uses auxiliary sets and finite
+    counting in place of the earlier case-by-case Gram matrix arguments.
+
+sources:
+  - title: "Прокалывание параллелепипедов. Материалы для продолжения работы"
+    type: other
+    location: "Private research notes supplied by Arseniy Akopyan, section 1"
+    relationship: other
+    note: >-
+      Source of the question, the convention for k, and the target exponent.
+      The notes record partial results. They do not contain the general proof.
+
+  - title: "The auxiliary-set construction for the fixed-packing exponent"
+    type: other
+    location: "Private mathematical discussion between Arseniy Akopyan and OpenAI ChatGPT"
+    relationship: formalizes
+    note: >-
+      Source of the general lower-bound argument. The Lean development
+      gives explicit sampling parameters, counts the exceptional outcomes
+      and carries out the transfer between dimensions. The conversation
+      is unpublished. Priority has not been established.
+
+  - title: "Covering boxes by points"
+    authors: ["D. G. Fon-Der-Flaass", "A. V. Kostochka"]
+    type: paper
+    id: "https://doi.org/10.1016/0012-365X(93)90587-J"
+    location: "Discrete Mathematics 120 (1993), 269–275"
+    relationship: adapts
+    note: "The upper proof uses their cutting argument with power-of-two thresholds."
+
+  - title: "On Point Coverings of Boxes in ℝᵈ"
+    authors: ["A. V. Akopyan"]
+    type: paper
+    id: "https://arxiv.org/abs/0706.3405v4"
+    location: "Proposition 1, page 2"
+    relationship: background
+    note: >-
+      Restates the cutting recurrence. The English journal version is
+      Intersection of Parallelepipeds in ℝᵈ, Mathematical Notes 83 (2008),
+      138–141, https://doi.org/10.1134/S0001434608010161.
+
+  - title: "Lower bounds for piercing and coloring boxes"
+    authors: ["István Tomon"]
+    type: paper
+    id: "https://doi.org/10.1016/j.aim.2023.109360"
+    location: "Section 1.1 and Theorem 1.1"
+    relationship: background
+    note: "Records the earlier k = 2 bounds and proves lower bounds for fixed dimension."
+
+  - title: "Piercing boxes and products of trees"
+    authors: ["Wei Rao", "Taehyun Eom", "Minki Kim"]
+    type: paper
+    id: "https://arxiv.org/abs/2610.16703"
+    relationship: background
+    note: "Upper bounds for fixed dimension and growing packing number."
+
+  - title: "A linear bound for piercing axis-parallel rectangles"
+    authors: ["Shira Zerbib"]
+    type: paper
+    id: "https://arxiv.org/abs/2612.25000"
+    relationship: background
+    note: "Linear upper bound for rectangles in the plane."
+
+  - title: "A tight (p,2)-theorem for axis-parallel boxes"
+    authors: ["Chaya Keller", "Shira Zerbib"]
+    type: paper
+    id: "https://hexagonmath.org/2612.03695v1"
+    location: "Preprint of 18 December 2026"
+    relationship: background
+    note: >-
+      Studies the same function HD_d(p,2) = f(p − 1,d) with d fixed
+      and p growing. The present theorem fixes p and lets d grow.
+
+  - title: "Edge colorings of complete graphs without tricolored triangles"
+    authors: ["András Gyárfás", "Gábor Simonyi"]
+    type: paper
+    id: "https://doi.org/10.1002/jgt.20001"
+    relationship: background
+    note: "Gallai colorings. The connectivity lemma used here is proved in Gallai.lean."
+
+  - title: "Turán and Ramsey Properties of Subcube Intersection Graphs"
+    authors: ["J. Robert Johnson", "Klas Markström"]
+    type: paper
+    id: "https://arxiv.org/abs/1110.4283"
+    relationship: background
+
+  - title: "Biclique Covers and Partitions"
+    authors: ["Trevor Pinto"]
+    type: paper
+    id: "https://arxiv.org/abs/1307.6363"
+    relationship: background
+    note: "Graph-theoretic context for encoding disjointness by partial Boolean words."
+
+related_formalizations:
+  - id: "https://hexagonmath.org/2612.01301v2"
+    relationship: independent
+    note: >-
+      The provenance statement reports Lean verification of Zerbib's planar
+      results. No code from that work is used here. No prior formalization
+      of the fixed-packing exponent is known to the project.
+
+automation:
+  methods:
+    - method: manual
+      prompting_notes: >-
+        Arseniy Akopyan supplied the problem and earlier notes, directed
+        the mathematical investigation and specified the intended theorem.
+    - method: agent
+      framework: "OpenAI ChatGPT"
+      tool_setup: "Lean 4.37.0, Lake and Mathlib at b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+      prompting_notes: >-
+        ChatGPT developed the general argument during the discussion,
+        wrote the Lean proofs, repaired compilation errors and prepared
+        the documentation. The request required an unconditional result
+        for all positive k with only the standard Lean axioms.
+    - method: agent
+      framework: "OpenAI ChatGPT"
+      tool_setup: "Lean export, Lake Comparator, con-ron and Palomar's metadata validators"
+      prompting_notes: >-
+        Separate checks covered the formal statement, its mathematical
+        interpretation, the source references and the repository format.
+
+review:
+  status: agent-reviewed
+  notes: >-
+    Local comparison of the exports accepted the statement and the axiom
+    list. Lean and con-ron accepted the proof. The local Comparator ran
+    without its nested sandbox. The deliberate hole in Challenge.lean is
+    excluded from the proof counts. The project has not undergone independent
+    human peer review or the hosted Palomar workflow.

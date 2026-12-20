@@ -1,0 +1,25 @@
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Set.Card
+
+/-- Fix a positive integer k. Among finite families of closed axis-parallel boxes in
+ℝᵈ with at most k pairwise disjoint members, the largest number of points needed
+to meet every box is d^(⌊log₂ k⌋ + o(1)) as d tends to infinity.
+
+The order on points is coordinatewise, so Icc a b is the box with corners a and b.
+The first bound holds for every admissible family. The second is attained as a
+lower bound by some admissible family in each sufficiently large dimension. -/
+public theorem piercing_boxes (k : ℕ) (hk : 1 ≤ k) (ε : ℝ) (hε : 0 < ε) :
+    let r : ℝ := Nat.log2 k
+    ∃ D : ℕ, ∀ d : ℕ, D ≤ d →
+      let X := Fin d → ℝ
+      let admissible (F : Set (Set X)) :=
+        F.Finite ∧
+        (∀ B ∈ F, ∃ a b : X, a ≤ b ∧ B = Set.Icc a b) ∧
+        (∀ G : Set (Set X), G ⊆ F → G.Pairwise Disjoint → G.ncard ≤ k)
+      let pierces (P : Finset X) (F : Set (Set X)) :=
+        ∀ B ∈ F, ∃ x ∈ P, x ∈ B
+      (∀ F, admissible F → ∃ P, pierces P F ∧ (P.card : ℝ) ≤ (d : ℝ) ^ (r + ε)) ∧
+      (∃ F, admissible F ∧ ∀ P, pierces P F → (d : ℝ) ^ (r - ε) ≤ (P.card : ℝ)) := by
+  sorry
