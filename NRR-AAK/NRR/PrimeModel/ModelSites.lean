@@ -1,4 +1,8 @@
-import NRR.PrimeModel.Model
+module
+
+public import NRR.PrimeModel.Model
+
+@[expose] public section
 
 /-!
 # Site family and explicit parameter actions

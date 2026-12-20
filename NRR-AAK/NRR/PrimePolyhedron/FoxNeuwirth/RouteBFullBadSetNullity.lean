@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBMixedFaceBadSetMeasurable
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.LinearAlgebra.Dimension.Constructions
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBMixedFaceBadSetMeasurable
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

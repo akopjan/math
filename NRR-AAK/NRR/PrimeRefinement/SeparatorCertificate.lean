@@ -1,7 +1,11 @@
-import NRR.PrimeModel.ChildTestMap
-import NRR.Multivalued.Separator.ToNiceMV
-import NRR.Multivalued.Separator.Fibers
-import NRR.EMP.VariableBody.Partition
+module
+
+public import NRR.PrimeModel.ChildTestMap
+public import NRR.Multivalued.Separator.ToNiceMV
+public import NRR.Multivalued.Separator.Fibers
+public import NRR.EMP.VariableBody.Partition
+
+@[expose] public section
 
 /-!
 # Prime-refinement separator certificates

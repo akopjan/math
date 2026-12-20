@@ -1,6 +1,10 @@
-import SoberonConvexBody.SphereMeasure
-import SoberonConvexBody.TensorParity
-import SoberonConvexBody.Walsh4
+module
+
+public import SoberonConvexBody.SphereMeasure
+public import SoberonConvexBody.TensorParity
+public import SoberonConvexBody.Walsh4
+
+@[expose] public section
 
 /-!
 # Integrating finite parity extraction

@@ -1,4 +1,8 @@
-import NRR.PrimeModel.ChildTestMap
+module
+
+public import NRR.PrimeModel.ChildTestMap
+
+@[expose] public section
 
 /-!
 # Endpoint orthants

@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+
+@[expose] public section
 
 /-!
 # The cellular filtration of `RPⁿ`

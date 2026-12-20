@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.Basic
-import HamSandwich.SphereOddDegree.Antipodal
-import HamSandwich.SphereOddDegree.Hausdorff
+module
+
+public import HamSandwich.SphereOddDegree.Basic
+public import HamSandwich.SphereOddDegree.Antipodal
+public import HamSandwich.SphereOddDegree.Hausdorff
+
+@[expose] public section
 
 /-!
 # Spheres and antipodal maps

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.DoubleCoverClass
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import HamSandwich.SphereOddDegree.DoubleCoverClass
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-!
 # Nontriviality of the monodromy classifying character of the double cover

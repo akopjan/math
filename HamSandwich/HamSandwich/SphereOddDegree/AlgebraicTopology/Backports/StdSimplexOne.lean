@@ -1,10 +1,14 @@
+module
+
 /-
 Copyright (c) 2026 Joël Riou. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Joël Riou
 -/
-import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplexCategoryToMkOne
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplexCategoryToMkOne
+
+@[expose] public section
 
 /-!
 # Simplices in `Δ[1]`

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryChainMap
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryChainMap
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Barycentric subdivision as a chain map

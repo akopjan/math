@@ -1,5 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
-import NRR.OddSphereDegree.SphereTopHomology
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import NRR.OddSphereDegree.SphereTopHomology
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

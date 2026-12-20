@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.BodySpace.PositiveArea
-import NRR.Geometry.ConvexBody.SupportFunctionParametric
-import NRR.Geometry.ConvexBody.WidthFamilies
+module
+
+public import Mathlib
+public import NRR.BodySpace.PositiveArea
+public import NRR.Geometry.ConvexBody.SupportFunctionParametric
+public import NRR.Geometry.ConvexBody.WidthFamilies
+
+@[expose] public section
 
 /-!
 # `NRR.BodySpace` — joint support-function and width continuity

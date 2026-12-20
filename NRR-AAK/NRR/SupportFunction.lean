@@ -1,11 +1,15 @@
-import NRR.Geometry.ConvexBody.SupportFunction
-import NRR.Geometry.ConvexBody.SupportFunctionBasic
-import NRR.Geometry.ConvexBody.SupportFunctionContinuity
-import NRR.Geometry.ConvexBody.SupportFunctionTransform
-import NRR.Geometry.ConvexBody.Width
-import NRR.Geometry.ConvexBody.WidthContinuity
-import NRR.Geometry.ConvexBody.WidthIdentities
-import NRR.Geometry.ConvexBody.PlanarCircle
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunction
+public import NRR.Geometry.ConvexBody.SupportFunctionBasic
+public import NRR.Geometry.ConvexBody.SupportFunctionContinuity
+public import NRR.Geometry.ConvexBody.SupportFunctionTransform
+public import NRR.Geometry.ConvexBody.Width
+public import NRR.Geometry.ConvexBody.WidthContinuity
+public import NRR.Geometry.ConvexBody.WidthIdentities
+public import NRR.Geometry.ConvexBody.PlanarCircle
+
+@[expose] public section
 
 /-!
 # `NRR.SupportFunction` — public support-function and width API

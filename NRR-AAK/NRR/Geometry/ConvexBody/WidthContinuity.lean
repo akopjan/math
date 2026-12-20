@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.Width
-import NRR.Geometry.ConvexBody.SupportFunctionContinuity
+module
+
+public import NRR.Geometry.ConvexBody.Width
+public import NRR.Geometry.ConvexBody.SupportFunctionContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — continuity of the width function

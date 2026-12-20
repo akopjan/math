@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.Final.FinalUnconditional
-import HamSandwich.SphereOddDegree.RPnCohomologyDimensionVanishing
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.Final.FinalUnconditional
+public import HamSandwich.SphereOddDegree.RPnCohomologyDimensionVanishing
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Odd degree theorem for odd self-maps of spheres

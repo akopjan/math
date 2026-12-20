@@ -1,9 +1,13 @@
-import Mathlib.GroupTheory.SpecificGroups.Alternating
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import NRR.BodySpace
-import NRR.EMP.VariableBody
-import NRR.Multivalued
-import NRR.TestMap.EquivarianceCore
+module
+
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import NRR.BodySpace
+public import NRR.EMP.VariableBody
+public import NRR.Multivalued
+public import NRR.TestMap.EquivarianceCore
+
+@[expose] public section
 
 /-!
 # Phase interfaces for the prime configuration model

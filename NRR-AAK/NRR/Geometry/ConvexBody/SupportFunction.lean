@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.Basic
-import NRR.Geometry.ConvexBody.Topology
+module
+
+public import NRR.Geometry.ConvexBody.Basic
+public import NRR.Geometry.ConvexBody.Topology
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — the support function

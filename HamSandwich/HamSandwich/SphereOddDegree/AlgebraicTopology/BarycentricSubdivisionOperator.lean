@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineBarycentricSubdivision
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineBarycentricSubdivision
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # Degree-wise barycentric subdivision operator on singular chains

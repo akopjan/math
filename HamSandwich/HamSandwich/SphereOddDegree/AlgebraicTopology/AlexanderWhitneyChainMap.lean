@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney cochain chain-map (Leibniz) identity

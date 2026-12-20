@@ -1,4 +1,8 @@
-import HumanVerification.CauchyCrofton.NearestProjection
+module
+
+public import HumanVerification.CauchyCrofton.NearestProjection
+
+@[expose] public section
 
 /-!
 # Monotonicity of the Hausdorff perimeter

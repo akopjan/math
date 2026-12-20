@@ -1,8 +1,12 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.EqualAreaWeightsUniqueness
-import NRR.EMP.NormalizedWeights
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.EqualAreaWeightsUniqueness
+public import NRR.EMP.NormalizedWeights
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.NormalizedWeightSelection` — canonical normalized equal‑area weight

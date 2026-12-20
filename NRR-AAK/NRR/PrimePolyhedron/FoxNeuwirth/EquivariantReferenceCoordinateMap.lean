@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
-import NRR.PrimePolyhedron.FoxNeuwirth.AffinePrismObstruction
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffinePrismObstruction
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

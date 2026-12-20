@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeightCellRigidity
-import NRR.PowerDiagram.BodyCellPartition
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeightCellRigidity
+public import NRR.PowerDiagram.BodyCellPartition
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.EqualAreaWeightMaxUnion` — the maximal-difference clopen argument

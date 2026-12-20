@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarThinSlabsBoundary
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarThinSlabsBoundary
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

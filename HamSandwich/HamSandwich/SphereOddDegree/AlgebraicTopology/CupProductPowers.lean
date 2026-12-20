@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+
+@[expose] public section
 
 /-!
 # Cup-product naturality and powers: fixed-point powers and reusable algebra

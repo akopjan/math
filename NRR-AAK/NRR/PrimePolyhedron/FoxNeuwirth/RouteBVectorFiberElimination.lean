@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBBadSetNullity
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBBadSetNullity
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
 
 /-!
 # Route B: vector-fiber elimination of the barycentric witness

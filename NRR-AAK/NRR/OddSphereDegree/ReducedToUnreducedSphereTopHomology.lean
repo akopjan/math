@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.SphereTopHomologyReduction
-import Mathlib.CategoryTheory.Limits.Shapes.Kernels
-import Mathlib.Algebra.Category.ModuleCat.Abelian
+module
+
+public import NRR.OddSphereDegree.SphereTopHomologyReduction
+public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+
+@[expose] public section
 
 /-!
 # Reduced-to-unreduced bridge for sphere top homology

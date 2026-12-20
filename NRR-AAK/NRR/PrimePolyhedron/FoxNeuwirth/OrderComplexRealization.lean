@@ -1,7 +1,12 @@
-import Mathlib
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplex
-import NRR.PrimePolyhedron.FoxNeuwirth.CanonicalConfiguration
-import NRR.PrimeModel.Model
+module
+
+public import Mathlib
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplex
+public import NRR.PrimePolyhedron.FoxNeuwirth.CanonicalConfiguration
+public import NRR.PrimeModel.Model
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

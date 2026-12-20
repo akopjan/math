@@ -1,5 +1,9 @@
-import SoberonConvexBody.GeometryCore
-import SoberonConvexBody.SphereBounds
+module
+
+public import SoberonConvexBody.GeometryCore
+public import SoberonConvexBody.SphereBounds
+
+@[expose] public section
 
 /-!
 # Radial bands intersected with thin angular strips

@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChains
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChains
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+
+@[expose] public section
 
 /-!
 # The small-chain complex and its inclusion into singular chains

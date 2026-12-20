@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionCone
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionCone
+
+@[expose] public section
 
 open CategoryTheory AlgebraicTopology Limits
 open SphereOddDegree

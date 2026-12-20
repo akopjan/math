@@ -1,4 +1,8 @@
-import SoberonConvexBody.Main
+module
+
+public import SoberonConvexBody.Main
+
+@[expose] public section
 
 /-!
 # Bridge from the internal unit-normal theorem to the literal statement

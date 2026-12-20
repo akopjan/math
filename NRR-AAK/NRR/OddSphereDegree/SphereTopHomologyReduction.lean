@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.SphereTopHomology
-import Mathlib.Algebra.Category.ModuleCat.Products
+module
+
+public import NRR.OddSphereDegree.SphereTopHomology
+public import Mathlib.Algebra.Category.ModuleCat.Products
+
+@[expose] public section
 
 /-!
 # Sphere top homology from a suspension tower

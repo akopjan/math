@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.DegreeFunctorialityAndHomotopy
+module
+
+public import NRR.OddSphereDegree.DegreeFunctorialityAndHomotopy
+
+@[expose] public section
 
 /-!
 # Degree of the antipodal map

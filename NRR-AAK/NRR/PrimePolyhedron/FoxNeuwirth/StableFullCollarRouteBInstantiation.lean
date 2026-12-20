@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBComplete
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBComplete
+
+@[expose] public section
 
 /-!
 # Concrete Route B assignment on the affine-pullback full collar

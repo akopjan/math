@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.PowerDiagram.CellAreaVector
-import NRR.EMP.WeightSpace
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.PowerDiagram.CellAreaVector
+public import NRR.EMP.WeightSpace
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.EqualAreaWeights` — equal‑area power weights (definitions and API)

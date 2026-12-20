@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionCone
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionCone
+public import Mathlib
+
+@[expose] public section
 
 open scoped BigOperators
 open CategoryTheory AlgebraicTopology Simplicial SimplexCategory Limits

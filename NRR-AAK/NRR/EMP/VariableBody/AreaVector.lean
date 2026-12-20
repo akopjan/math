@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.EMP.VariableBody.Basic
-import NRR.EMP.VariableBody.CellAreaContinuity
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.Basic
+public import NRR.EMP.VariableBody.CellAreaContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.AreaVector` — the variable-body area vector

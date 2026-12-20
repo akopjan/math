@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The cone operator for the barycentric subdivision homotopy

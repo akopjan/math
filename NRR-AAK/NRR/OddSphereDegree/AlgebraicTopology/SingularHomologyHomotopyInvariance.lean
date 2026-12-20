@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
-import NRR.OddSphereDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
+public import NRR.OddSphereDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+
+@[expose] public section
 
 /-!
 # Homotopy invariance of singular homology — unconditional

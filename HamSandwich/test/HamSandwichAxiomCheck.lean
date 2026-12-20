@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.HamSandwichPointSet
+module
+
+public import HamSandwich.SphereOddDegree.HamSandwichPointSet
+
+@[expose] public section
 
 /-!
 Small publication audit for the Ham-Sandwich endpoints.

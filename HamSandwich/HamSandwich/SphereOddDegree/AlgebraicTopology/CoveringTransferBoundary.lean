@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # The mod-2 transfer of `Sⁿ → RPⁿ` is a chain map

@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnW1Cochain
-import HamSandwich.SphereOddDegree.ConstructRPAlpha
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnW1Cochain
+public import HamSandwich.SphereOddDegree.ConstructRPAlpha
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The monodromy functional of `RPⁿ` from the `w₁` cocycle

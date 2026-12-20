@@ -1,5 +1,10 @@
-import NRR.EMP.VariableBody.CanonicalCell
-import NRR.EMP.VariableBody.HalfspaceCoefficients
+module
+
+public import NRR.EMP.VariableBody.CanonicalCell
+public import NRR.EMP.VariableBody.HalfspaceCoefficients
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

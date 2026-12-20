@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.PowerDiagram.Defs
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.Defs
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.CellAlgebra` — exact half‑space description of power cells

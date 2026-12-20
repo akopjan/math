@@ -1,8 +1,12 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
-import Mathlib.GroupTheory.Perm.Fin
-import Mathlib.GroupTheory.Perm.Sign
-import Mathlib.Order.Fin.Basic
-import Mathlib.Tactic
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+public import Mathlib.GroupTheory.Perm.Fin
+public import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.Order.Fin.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Last-face sign identity for barycentric subdivision

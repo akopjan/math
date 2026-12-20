@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityPolynomials
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityPolynomials
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

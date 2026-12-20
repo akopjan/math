@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnHomologyNotation
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
-import HamSandwich.SphereOddDegree.RPnLowDimensional
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnHomologyNotation
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+public import HamSandwich.SphereOddDegree.RPnLowDimensional
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mod-two homology and cohomology of spheres vanish above the dimension

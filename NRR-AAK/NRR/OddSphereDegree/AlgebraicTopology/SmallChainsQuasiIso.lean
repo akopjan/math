@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologyInjectivity
+module
+
+public import Mathlib
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologyInjectivity
+
+@[expose] public section
 
 /-!
 # The small-simplices theorem: small chains include as a quasi-isomorphism

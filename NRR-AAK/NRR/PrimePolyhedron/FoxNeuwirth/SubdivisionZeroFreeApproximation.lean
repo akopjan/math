@@ -1,8 +1,13 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantReferenceCoordinateMap
-import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceSubdivisionRegular
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteGenericPerturbation
-import Mathlib.Topology.UniformSpace.HeineCantor
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantReferenceCoordinateMap
+public import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceSubdivisionRegular
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteGenericPerturbation
+public import Mathlib.Topology.UniformSpace.HeineCantor
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

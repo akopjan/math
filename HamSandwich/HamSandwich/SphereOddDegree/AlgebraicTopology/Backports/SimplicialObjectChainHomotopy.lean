@@ -1,11 +1,15 @@
+module
+
 /-
 Copyright (c) 2025 Fabian Odermatt. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Fabian Odermatt
 -/
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplicialObjectHomotopy
-import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
-import Mathlib.Algebra.Homology.Homotopy
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplicialObjectHomotopy
+public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
+public import Mathlib.Algebra.Homology.Homotopy
+
+@[expose] public section
 
 /-!
 # Simplicial homotopies induce chain homotopies

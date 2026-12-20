@@ -1,4 +1,8 @@
-import NRR.Multivalued.Operations
+module
+
+public import NRR.Multivalued.Operations
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.PerimeterObservable` — normalized perimeter as a nice multivalued function

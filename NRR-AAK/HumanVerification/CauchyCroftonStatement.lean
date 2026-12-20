@@ -1,4 +1,8 @@
-import HumanVerification.InternalModel
+module
+
+public import HumanVerification.InternalModel
+
+@[expose] public section
 
 open Set MeasureTheory
 

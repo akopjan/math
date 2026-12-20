@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
-import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+module
+
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
+public import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+
+@[expose] public section
 
 /-!
 # Bridge from the actual `RPⁿ` mod-two cohomology to the algebraic model ring

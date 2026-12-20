@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.ReducedToUnreducedSphereTopHomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
-import HamSandwich.SphereOddDegree.Basic
-import Mathlib.Topology.Homotopy.Contractible
-import Mathlib.Analysis.Convex.Contractible
+module
+
+public import HamSandwich.SphereOddDegree.ReducedToUnreducedSphereTopHomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+public import HamSandwich.SphereOddDegree.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Analysis.Convex.Contractible
+
+@[expose] public section
 
 /-!
 # The ball–boundary pair route toward `Hₙ(Sⁿ; ℤ) ≅ ℤ`

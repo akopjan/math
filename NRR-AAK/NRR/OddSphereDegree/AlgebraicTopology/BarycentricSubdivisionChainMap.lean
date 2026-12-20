@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryChainMap
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryChainMap
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Barycentric subdivision as a chain map

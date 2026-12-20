@@ -1,7 +1,11 @@
-import NRR.AAK.SimplestRoute
-import NRR.PrimePolyhedron.FoxNeuwirth.ChildMapLocalHomotopy
-import NRR.PrimePolyhedron.FoxNeuwirth.ChildReferenceHomotopy
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
+module
+
+public import NRR.AAK.SimplestRoute
+public import NRR.PrimePolyhedron.FoxNeuwirth.ChildMapLocalHomotopy
+public import NRR.PrimePolyhedron.FoxNeuwirth.ChildReferenceHomotopy
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
+
+@[expose] public section
 
 /-!
 # Stable refined S6 obstruction

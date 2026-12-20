@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import HamSandwich.SphereOddDegree.MonodromyCharacter
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import HamSandwich.SphereOddDegree.MonodromyCharacter
+
+@[expose] public section
 
 /-!
 # Constructing `rpAlpha ∈ H¹(RPⁿ; F₂)` from a homology functional

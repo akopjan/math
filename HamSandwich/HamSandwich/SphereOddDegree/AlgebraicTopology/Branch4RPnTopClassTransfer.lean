@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferWitness
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferWitness
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Branch 4 — Package `RPnTopClassTransfer` (Prompt 56)

@@ -1,4 +1,8 @@
-import NRR.FairPartition.Predicates
+module
+
+public import NRR.FairPartition.Predicates
+
+@[expose] public section
 
 /-!
 # Finite-indexed convex partitions

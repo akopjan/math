@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.SphereTopHomology
-import Mathlib.Algebra.Category.ModuleCat.Products
+module
+
+public import HamSandwich.SphereOddDegree.SphereTopHomology
+public import Mathlib.Algebra.Category.ModuleCat.Products
+
+@[expose] public section
 
 /-!
 # Sharp reduction of the missing top-homology family to a suspension tower

@@ -1,4 +1,8 @@
-import NRR.PrimeModel.PrimeSymmetry
+module
+
+public import NRR.PrimeModel.PrimeSymmetry
+
+@[expose] public section
 
 /-!
 # Restricted prime-symmetry actions

@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.CompatibleRefinedChartHomotopy
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentCompose
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.CompatibleRefinedChartHomotopy
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentCompose
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

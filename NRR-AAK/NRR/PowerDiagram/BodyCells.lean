@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.PowerDiagram.Defs
-import NRR.PowerDiagram.CellGeometry
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.PowerDiagram.Defs
+public import NRR.PowerDiagram.CellGeometry
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.BodyCells` — restricted power cells as sets

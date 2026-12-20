@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremBranch2Discharged
-import HamSandwich.SphereOddDegree.Final.OddMapFixesTopClassUnconditional
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremBranch2Discharged
+public import HamSandwich.SphereOddDegree.Final.OddMapFixesTopClassUnconditional
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 07 — Final odd-degree assembly and honest audit

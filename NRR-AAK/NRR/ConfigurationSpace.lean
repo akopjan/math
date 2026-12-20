@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.ConvexBody
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+
+@[expose] public section
 
 /-!
 # `NRR.ConfigurationSpace` — configurations of distinct labelled sites

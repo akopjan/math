@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFacetWitnessRealization
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFacetWitnessRealization
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

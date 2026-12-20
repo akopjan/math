@@ -1,4 +1,8 @@
-import SoberonConvexBody.FrameBasics
+module
+
+public import SoberonConvexBody.FrameBasics
+
+@[expose] public section
 
 /-!
 # Elementary inverse estimates near the identity

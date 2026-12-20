@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0PathConnected
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0PathConnected
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Zeroth singular homology of path-connected spaces, general coefficients

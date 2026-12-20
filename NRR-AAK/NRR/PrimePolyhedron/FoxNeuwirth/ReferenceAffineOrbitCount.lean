@@ -1,9 +1,14 @@
-import Mathlib.GroupTheory.Index
-import Mathlib.Topology.Algebra.Order.Support
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-import NRR.PrimePolyhedron.FoxNeuwirth.PrimeOrbitCycle
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
+module
+
+public import Mathlib.GroupTheory.Index
+public import Mathlib.Topology.Algebra.Order.Support
+public import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import NRR.PrimePolyhedron.FoxNeuwirth.PrimeOrbitCycle
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.CellularCycle
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.CellularCycle
+
+@[expose] public section
 
 /-!
 # Explicit representatives for free finite group orbits

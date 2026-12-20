@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ModPOrbitCycle
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ModPOrbitCycle
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
+
+@[expose] public section
 
 /-!
 # Direct Fox--Neuwirth cellular obstruction cycle

@@ -1,6 +1,11 @@
-import Mathlib
-import NRR.EMP.EqualAreaWeightOutward
-import NRR.EMP.NormalizedAreaDeviation
+module
+
+public import Mathlib
+public import NRR.EMP.EqualAreaWeightOutward
+public import NRR.EMP.NormalizedAreaDeviation
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

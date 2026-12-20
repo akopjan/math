@@ -1,6 +1,10 @@
-import Mathlib.Data.ZMod.Basic
-import NRR.PrimePolyhedron.FoxNeuwirth.OrientedBoundary
-import NRR.PrimePolyhedron.FoxNeuwirth.PrimeBoundary
+module
+
+public import Mathlib.Data.ZMod.Basic
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrientedBoundary
+public import NRR.PrimePolyhedron.FoxNeuwirth.PrimeBoundary
+
+@[expose] public section
 
 /-!
 # The Fox--Neuwirth top chain modulo a prime, at the cell-orbit level

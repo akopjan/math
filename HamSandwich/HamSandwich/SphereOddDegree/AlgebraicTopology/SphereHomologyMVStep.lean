@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
-import HamSandwich.SphereOddDegree.SphereTopHomology
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import HamSandwich.SphereOddDegree.SphereTopHomology
+
+@[expose] public section
 
 /-!
 # The Mayer–Vietoris recursive step for sphere homology

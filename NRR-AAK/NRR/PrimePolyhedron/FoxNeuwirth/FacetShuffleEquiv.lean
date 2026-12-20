@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ActualCellularBoundary
-import Mathlib.Data.Fintype.Sort
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ActualCellularBoundary
+public import Mathlib.Data.Fintype.Sort
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

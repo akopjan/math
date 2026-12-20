@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
+
+@[expose] public section
 
 /-!
 # Internal-swap barycenter lemmas for barycentric subdivision

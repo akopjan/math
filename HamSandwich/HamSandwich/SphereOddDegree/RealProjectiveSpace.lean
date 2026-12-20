@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.Antipodal
+module
+
+public import HamSandwich.SphereOddDegree.Antipodal
+
+@[expose] public section
 
 /-!
 # Real projective space as an antipodal quotient

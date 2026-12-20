@@ -1,8 +1,12 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
-import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomologyHomotopyInvariance
-import NRR.OddSphereDegree.RealProjectiveSpace
-import NRR.OddSphereDegree.AlgebraicTopology.CupProductPowers
-import NRR.OddSphereDegree.AlgebraicTopology.CohomologyCupProduct
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomologyHomotopyInvariance
+public import NRR.OddSphereDegree.RealProjectiveSpace
+public import NRR.OddSphereDegree.AlgebraicTopology.CupProductPowers
+public import NRR.OddSphereDegree.AlgebraicTopology.CohomologyCupProduct
+
+@[expose] public section
 
 /-!
 # Pullback on singular cohomology of the descended odd map

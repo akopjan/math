@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.SphereTopHomology
-import NRR.OddSphereDegree.Antipodal
+module
+
+public import NRR.OddSphereDegree.SphereTopHomology
+public import NRR.OddSphereDegree.Antipodal
+
+@[expose] public section
 
 /-!
 # Strengthened sphere-degree API

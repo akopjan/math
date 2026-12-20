@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.PrimeModel.PrimeSymmetry
+module
+
+public import Mathlib
+public import NRR.PrimeModel.PrimeSymmetry
+
+@[expose] public section
 
 /-!
 # Barred permutations for the planar Fox--Neuwirth stratification

@@ -1,7 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteGenericPerturbation
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
-import Mathlib.Algebra.MvPolynomial.Polynomial
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteGenericPerturbation
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
+public import Mathlib.Algebra.MvPolynomial.Polynomial
+
+@[expose] public section
 
 /-!
 # Finite multivariate generic perturbations

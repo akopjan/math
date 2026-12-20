@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.Width
-import NRR.Geometry.ConvexBody.SupportFunctionTransform
+module
+
+public import NRR.Geometry.ConvexBody.Width
+public import NRR.Geometry.ConvexBody.SupportFunctionTransform
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — width function transformation identities

@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
-import Mathlib.GroupTheory.Perm.Sign
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+public import Mathlib.GroupTheory.Perm.Sign
+
+@[expose] public section
 
 /-!
 # Adjacent-swap sign lemma for barycentric subdivision

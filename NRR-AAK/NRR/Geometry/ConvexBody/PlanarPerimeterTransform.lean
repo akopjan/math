@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.PlanarPerimeter
-import NRR.Geometry.ConvexBody.WidthIdentities
+module
+
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+public import NRR.Geometry.ConvexBody.WidthIdentities
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — transformation laws for the planar perimeter

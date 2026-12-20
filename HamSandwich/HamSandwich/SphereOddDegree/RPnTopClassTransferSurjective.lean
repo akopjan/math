@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferSES
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
-import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import Mathlib.Algebra.Field.ZMod
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferSES
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Field.ZMod
+
+@[expose] public section
 
 /-!
 # Top-degree surjectivity of the double-cover cohomology transfer

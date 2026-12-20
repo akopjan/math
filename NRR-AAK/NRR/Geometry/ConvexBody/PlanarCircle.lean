@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.WidthContinuity
+module
+
+public import NRR.Geometry.ConvexBody.WidthContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — the angle parameterization of the unit circle

@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBGeometry
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBFacetGeometry
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBGeometry
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBFacetGeometry
+
+@[expose] public section
 
 /-!
 # Unconditional Route B perturbation on the affine-pullback full collar

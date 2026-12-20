@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Convex.StdSimplex
-import Mathlib.Topology.Algebra.Module.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Convex.StdSimplex
+public import Mathlib.Topology.Algebra.Module.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Affine barycentric subdivision maps on topological standard simplices

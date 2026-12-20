@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2RankOne
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2IntegralDegreeAction
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2RankOne
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2IntegralDegreeAction
+
+@[expose] public section
 
 /-!
 # Branch 2 Prompt 05 — Coefficient reduction to `ModTwoTopHomologyScalar`

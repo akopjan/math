@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBGeometry
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFacetTargetComposition
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBGeometry
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFacetTargetComposition
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 

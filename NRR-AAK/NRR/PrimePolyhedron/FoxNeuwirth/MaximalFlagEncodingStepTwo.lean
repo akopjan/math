@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagClassification
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagSourceCancellation
-import Mathlib.LinearAlgebra.Matrix.Permutation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagClassification
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagSourceCancellation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
+
+@[expose] public section
 
 /-!
 # Step 2: the maximal-flag determinant sign

@@ -1,9 +1,13 @@
-import Mathlib.AlgebraicTopology.SingularHomology.Basic
-import Mathlib.Topology.Homotopy.Basic
-import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
-import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
-import Mathlib.Analysis.Convex.StdSimplex
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+module
+
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
+public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
+public import Mathlib.Analysis.Convex.StdSimplex
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+
+@[expose] public section
 
 /-!
 # Prism operator for singular chains — simplicial-set cylinder fragment

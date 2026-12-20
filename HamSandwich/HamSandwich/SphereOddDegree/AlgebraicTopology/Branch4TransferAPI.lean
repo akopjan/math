@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+
+@[expose] public section
 
 /-!
 # Branch 4 — Normalized transfer API and notation (Prompt 52)

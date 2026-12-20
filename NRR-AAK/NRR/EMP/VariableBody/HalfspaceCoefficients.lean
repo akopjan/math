@@ -1,6 +1,10 @@
-import NRR.EMP.VariableBody.Basic
-import NRR.PowerDiagram.CellAreaContinuityWeights
-import NRR.ConfigurationSpace
+module
+
+public import NRR.EMP.VariableBody.Basic
+public import NRR.PowerDiagram.CellAreaContinuityWeights
+public import NRR.ConfigurationSpace
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.HalfspaceCoefficients` — moving halfspace coefficients

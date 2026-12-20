@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarOriginMarginAffinePullback
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBStepsOneToSix
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarOriginMarginAffinePullback
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBStepsOneToSix
+
+@[expose] public section
 
 /-!
 # Route B on the concrete affine-pullback full collar

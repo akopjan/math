@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivisionExact
-import Mathlib.Topology.UniformSpace.HeineCantor
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivisionExact
+public import Mathlib.Topology.UniformSpace.HeineCantor
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

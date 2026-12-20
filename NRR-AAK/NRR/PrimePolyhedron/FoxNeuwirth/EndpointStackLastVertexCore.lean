@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCells
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCells
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

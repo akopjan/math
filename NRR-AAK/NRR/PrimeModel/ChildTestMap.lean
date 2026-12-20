@@ -1,4 +1,8 @@
-import NRR.PrimeModel.ChildEquivariance
+module
+
+public import NRR.PrimeModel.ChildEquivariance
+
+@[expose] public section
 
 /-!
 # Equivariant child-evaluation test map

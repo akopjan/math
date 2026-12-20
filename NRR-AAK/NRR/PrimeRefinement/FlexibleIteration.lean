@@ -1,5 +1,9 @@
-import NRR.PrimeRefinement.Iteration
-import NRR.PrimeRefinement.FlexibleCore
+module
+
+public import NRR.PrimeRefinement.Iteration
+public import NRR.PrimeRefinement.FlexibleCore
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 

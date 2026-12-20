@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0PathConnected
-import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0PathConnected
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mayer–Vietoris base case: `H₁(S¹; ℤ) ≅ ℤ`

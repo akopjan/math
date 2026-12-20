@@ -1,4 +1,8 @@
-import NRR.Multivalued.Separator.Basic
+module
+
+public import NRR.Multivalued.Separator.Basic
+
+@[expose] public section
 
 /-!
 # Complement data for a prescribed top--bottom carrier

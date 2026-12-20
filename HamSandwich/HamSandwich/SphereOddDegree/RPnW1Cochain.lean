@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.Covering
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.Covering
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The first Stiefel–Whitney cocycle `w₁` of `RPⁿ` from the double cover

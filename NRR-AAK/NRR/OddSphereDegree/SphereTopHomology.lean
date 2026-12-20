@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.Degree
-import NRR.OddSphereDegree.RPnLowDimensional
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.Degree
+public import NRR.OddSphereDegree.RPnLowDimensional
+
+@[expose] public section
 
 /-!
 # Sphere top homology and degree interfaces

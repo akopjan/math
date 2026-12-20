@@ -1,10 +1,14 @@
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
-import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
-import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferAPI
-import HamSandwich.SphereOddDegree.Branch34OddMapFixesTopClassAssembly
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopGeneratorData
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferAPI
+public import HamSandwich.SphereOddDegree.Branch34OddMapFixesTopClassAssembly
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopGeneratorData
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 05 — Prove the Branch-4 top-class transfer nonvanishing (no `transfer_top` black box)

@@ -1,4 +1,8 @@
-import NRR.EMP.VariableBody.CanonicalCellContinuity
+module
+
+public import NRR.EMP.VariableBody.CanonicalCellContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.Children` — canonical children in the lower-area `BodySpace`

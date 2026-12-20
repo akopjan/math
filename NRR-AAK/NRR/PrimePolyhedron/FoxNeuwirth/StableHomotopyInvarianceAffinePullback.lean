@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableExactRelativeCollarConstructionAffinePullback
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableExactRelativeCollarConstructionAffinePullback
+
+@[expose] public section
 
 /-!
 # Stable homotopy invariance from the exact affine-pullback collar

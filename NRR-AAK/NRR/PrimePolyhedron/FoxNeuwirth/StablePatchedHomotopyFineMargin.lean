@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyBoundary
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarGenericity
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyBoundary
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarGenericity
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

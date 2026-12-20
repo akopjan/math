@@ -1,9 +1,13 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.NormalizedAreaDeviation
-import NRR.EMP.EqualAreaWeightCoercivity
-import NRR.Topology.OutwardFieldZero
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.NormalizedAreaDeviation
+public import NRR.EMP.EqualAreaWeightCoercivity
+public import NRR.Topology.OutwardFieldZero
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.OptimalTransportCore` — the isolated optimal‑transport core

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
-import Mathlib.Topology.Covering.Quotient
+module
+
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+public import Mathlib.Topology.Covering.Quotient
+
+@[expose] public section
 
 /-!
 # The antipodal quotient is a covering map

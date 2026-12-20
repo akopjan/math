@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
-import Mathlib.Algebra.Homology.Monoidal
-import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+
+@[expose] public section
 
 /-!
 # Cup product scaffolding — coefficient-category wiring and the cochain tensor square

@@ -1,5 +1,9 @@
-import NRR.BodySpace
-import NRR.EMP.VariableBody
+module
+
+public import NRR.BodySpace
+public import NRR.EMP.VariableBody
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.PhaseInterfaces` — prerequisite interface for the separator phase

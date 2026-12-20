@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismBoundary
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismBoundary
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

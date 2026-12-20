@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.EMP.VariableBody.AreaVector
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.AreaVector
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.EqualAreaRelation` — closedness of the equal-area relation

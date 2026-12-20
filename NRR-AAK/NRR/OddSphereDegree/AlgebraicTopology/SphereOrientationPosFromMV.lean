@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
+
+@[expose] public section
 
 /-!
 # Branch 1 finalization: the unconditional `SphereOrientationPos`

@@ -1,5 +1,9 @@
-import NRR.EMP.VariableBody.HalfspaceCoefficients
-import NRR.HalfSpace
+module
+
+public import NRR.EMP.VariableBody.HalfspaceCoefficients
+public import NRR.HalfSpace
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.IndicatorStability` — a.e. stability of cell indicators

@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeights
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeights
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.AreaVectorTarget` — area vector into the fixed total‑mass hyperplane

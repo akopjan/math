@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.FinalOddMapComparisonUnconditionalSphere
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+module
+
+public import HamSandwich.SphereOddDegree.FinalOddMapComparisonUnconditionalSphere
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+
+@[expose] public section
 
 /-!
 # Final assembly: odd self-maps of the sphere have odd degree (Prompt 62)

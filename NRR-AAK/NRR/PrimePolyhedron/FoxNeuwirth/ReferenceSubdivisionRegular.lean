@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
-import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+
+@[expose] public section
 
 /-!
 # Regularity of the S5 reference map on every barycentric refinement

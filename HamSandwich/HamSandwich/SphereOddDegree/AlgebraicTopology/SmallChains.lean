@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallSimplices
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallSimplices
+
+@[expose] public section
 
 /-!
 # The subcomplex of `𝒰`-small singular chains

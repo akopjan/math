@@ -1,12 +1,16 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
-import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0General
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularH0General
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Intermediate mod-two homology and cohomology of spheres vanish

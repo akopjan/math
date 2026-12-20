@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.SupportFunction
-import NRR.HalfSpace
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.SupportFunction
+public import NRR.HalfSpace
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.Defs` — core definitions

@@ -1,5 +1,9 @@
-import NRR.Multivalued.Separator.SignedDistance
-import NRR.Multivalued.Operations
+module
+
+public import NRR.Multivalued.Separator.SignedDistance
+public import NRR.Multivalued.Operations
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Separator.ToNiceMV` — separators as nice multivalued functions

@@ -1,4 +1,8 @@
-import NRR.Multivalued.SignedInterval
+module
+
+public import NRR.Multivalued.SignedInterval
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Separator.Basic` — top–bottom separator structure

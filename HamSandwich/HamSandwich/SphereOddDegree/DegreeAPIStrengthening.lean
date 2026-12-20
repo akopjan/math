@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.SphereTopHomology
-import HamSandwich.SphereOddDegree.Antipodal
+module
+
+public import HamSandwich.SphereOddDegree.SphereTopHomology
+public import HamSandwich.SphereOddDegree.Antipodal
+
+@[expose] public section
 
 /-!
 # Strengthening of the conditional sphere-degree API

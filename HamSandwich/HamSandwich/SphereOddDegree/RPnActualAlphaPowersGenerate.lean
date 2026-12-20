@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
-import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
+public import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+
+@[expose] public section
 
 /-!
 # The actual `actualRPAlpha` powers generate and are nonzero (Prompt 30)

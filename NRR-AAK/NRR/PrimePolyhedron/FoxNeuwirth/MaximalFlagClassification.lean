@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagEncodingStepOne
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagEncodingStepOne
+
+@[expose] public section
 
 /-!
 # Classification of maximal Fox--Neuwirth flags

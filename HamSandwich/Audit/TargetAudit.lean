@@ -1,7 +1,11 @@
-import HamSandwich.Theorems.OddDegree
-import HamSandwich.Theorems.BorsukUlam
-import HamSandwich.Theorems.HamSandwich
-import Mathlib
+module
+
+public import HamSandwich.Theorems.OddDegree
+public import HamSandwich.Theorems.BorsukUlam
+public import HamSandwich.Theorems.HamSandwich
+public import Mathlib
+
+@[expose] public section
 
 set_option autoImplicit false
 set_option warningAsError true

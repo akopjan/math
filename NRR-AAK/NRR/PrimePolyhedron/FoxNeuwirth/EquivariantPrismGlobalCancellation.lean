@@ -1,4 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

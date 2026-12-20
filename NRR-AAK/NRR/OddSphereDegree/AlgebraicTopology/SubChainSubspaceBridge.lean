@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.MayerVietoris
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
-import NRR.OddSphereDegree.BallBoundaryLES
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.MayerVietoris
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
+public import NRR.OddSphereDegree.BallBoundaryLES
+
+@[expose] public section
 
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

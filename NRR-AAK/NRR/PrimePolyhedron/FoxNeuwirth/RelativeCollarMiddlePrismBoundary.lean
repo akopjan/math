@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrism
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismNonhorizontalCancellation
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismHorizontalEndpointIdentification
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrism
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismNonhorizontalCancellation
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismHorizontalEndpointIdentification
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+
+@[expose] public section
 
 /-!
 # Bockstein nonvanishing of the reduced integral top generator

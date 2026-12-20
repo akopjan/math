@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
-import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+public import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Homology notation for spheres and real projective spaces

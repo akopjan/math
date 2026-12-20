@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SubordinateChains
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SubordinateChains
+public import Mathlib
+
+@[expose] public section
 
 open CategoryTheory AlgebraicTopology Limits
 open SphereOddDegree.AffineBarycentricSubdivision

@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnMayerVietorisSpecial
-import HamSandwich.SphereOddDegree.RPnLowDimensional
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnMayerVietorisSpecial
+public import HamSandwich.SphereOddDegree.RPnLowDimensional
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Above-dimension vanishing of the mod-2 homology of `RPⁿ`

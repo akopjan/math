@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+
+@[expose] public section
 
 /-!
 # Top-degree nonzero preservation for the double-cover transfer (Prompt 08)

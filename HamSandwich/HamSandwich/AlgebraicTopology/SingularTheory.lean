@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductPowers
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductPowers
+
+@[expose] public section
 
 /-!
 # Singular homology, cohomology, and cup products

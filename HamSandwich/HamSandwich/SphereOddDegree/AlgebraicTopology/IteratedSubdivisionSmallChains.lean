@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Finite chains eventually become small after iterated subdivision

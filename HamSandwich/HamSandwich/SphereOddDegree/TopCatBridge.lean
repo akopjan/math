@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.Basic
-import Mathlib.Topology.Category.TopCat.Sphere
+module
+
+public import HamSandwich.SphereOddDegree.Basic
+public import Mathlib.Topology.Category.TopCat.Sphere
+
+@[expose] public section
 
 /-!
 # Bridge between the raw `Sphere n` model and `TopCat.sphere n`

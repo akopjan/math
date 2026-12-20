@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarOriginMargin
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarOriginMargin
+
+@[expose] public section
 
 /-!
 # Relative-mesh completion of the fine full collar

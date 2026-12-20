@@ -1,5 +1,9 @@
-import NRR.Partition.ConvexPartition
-import NRR.Partition.PerimeterVector
+module
+
+public import NRR.Partition.ConvexPartition
+public import NRR.Partition.PerimeterVector
+
+@[expose] public section
 
 /-!
 # `NRR.FairPartition.Predicates` — the public fair-partition predicate

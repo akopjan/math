@@ -1,11 +1,15 @@
-import HamSandwich.Topology.Spheres
-import HamSandwich.Topology.RealProjectiveSpace
-import HamSandwich.AlgebraicTopology.SingularTheory
-import HamSandwich.AlgebraicTopology.Degree
-import HamSandwich.AlgebraicTopology.ProjectiveSpaceCohomology
-import HamSandwich.Theorems.OddDegree
-import HamSandwich.Theorems.BorsukUlam
-import HamSandwich.Theorems.HamSandwich
+module
+
+public import HamSandwich.Topology.Spheres
+public import HamSandwich.Topology.RealProjectiveSpace
+public import HamSandwich.AlgebraicTopology.SingularTheory
+public import HamSandwich.AlgebraicTopology.Degree
+public import HamSandwich.AlgebraicTopology.ProjectiveSpaceCohomology
+public import HamSandwich.Theorems.OddDegree
+public import HamSandwich.Theorems.BorsukUlam
+public import HamSandwich.Theorems.HamSandwich
+
+@[expose] public section
 
 /-!
 # Borsuk-Ulam and Ham-Sandwich

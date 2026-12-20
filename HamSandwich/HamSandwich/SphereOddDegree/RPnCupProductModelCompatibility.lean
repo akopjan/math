@@ -1,7 +1,11 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnSingularToCellularComparison
-import HamSandwich.SphereOddDegree.RPnCupProductGenerator
-import HamSandwich.SphereOddDegree.RPnGeneratorIdentificationTarget
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnSingularToCellularComparison
+public import HamSandwich.SphereOddDegree.RPnCupProductGenerator
+public import HamSandwich.SphereOddDegree.RPnGeneratorIdentificationTarget
+
+@[expose] public section
 
 /-!
 # Cup-product / model compatibility for `RPⁿ` (Prompt 27)

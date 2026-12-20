@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.Basic
-import Mathlib.Analysis.Normed.Module.Ball.Action
+module
+
+public import NRR.OddSphereDegree.Basic
+public import Mathlib.Analysis.Normed.Module.Ball.Action
+
+@[expose] public section
 
 /-!
 # Antipodal map API

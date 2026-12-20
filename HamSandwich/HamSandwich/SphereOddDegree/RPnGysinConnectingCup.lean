@@ -1,9 +1,13 @@
-import HamSandwich.SphereOddDegree.RPnGysinConnecting
-import HamSandwich.SphereOddDegree.RPnW1ClassEqActualRPAlpha
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferSES
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CochainCupLeibniz
-import Mathlib.Algebra.Homology.ConcreteCategory
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnGysinConnecting
+public import HamSandwich.SphereOddDegree.RPnW1ClassEqActualRPAlpha
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferSES
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CochainCupLeibniz
+public import Mathlib.Algebra.Homology.ConcreteCategory
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The Smith/Gysin connecting map is cup product with `actualRPAlpha`

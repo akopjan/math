@@ -1,9 +1,13 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnSingularCellularCupComparison
-import HamSandwich.SphereOddDegree.RPnCupProductNonvanishingTarget
-import HamSandwich.SphereOddDegree.RPnDegreeOneGenerator
-import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
-import HamSandwich.SphereOddDegree.ActualRPAlpha
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnSingularCellularCupComparison
+public import HamSandwich.SphereOddDegree.RPnCupProductNonvanishingTarget
+public import HamSandwich.SphereOddDegree.RPnDegreeOneGenerator
+public import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
+public import HamSandwich.SphereOddDegree.ActualRPAlpha
+
+@[expose] public section
 
 /-!
 # Branch 3 Prompt 45 — generator cup nonvanishing and actual α-power nonvanishing

@@ -1,4 +1,8 @@
-import SoberonConvexBody.Geometry
+module
+
+public import SoberonConvexBody.Geometry
+
+@[expose] public section
 
 #print axioms SoberonConvexBody.radial_integral_formula
 #print axioms SoberonConvexBody.highScale_pos

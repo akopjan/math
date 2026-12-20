@@ -1,9 +1,13 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.PowerDiagram.Defs
-import NRR.PowerDiagram.CellGeometry
-import NRR.PowerDiagram.CellOverlap
-import NRR.PowerDiagram.BodyCells
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.PowerDiagram.Defs
+public import NRR.PowerDiagram.CellGeometry
+public import NRR.PowerDiagram.CellOverlap
+public import NRR.PowerDiagram.BodyCells
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.BodyCellPartition` — partition properties of restricted cells

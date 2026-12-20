@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
-import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
-import HamSandwich.SphereOddDegree.ModTwoDegreeComparison
-import HamSandwich.SphereOddDegree.ConstructRPAlpha
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
+public import HamSandwich.SphereOddDegree.ModTwoDegreeComparison
+public import HamSandwich.SphereOddDegree.ConstructRPAlpha
+
+@[expose] public section
 
 /-!
 # Final odd-map cohomological comparison

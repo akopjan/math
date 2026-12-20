@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismVertexParameters
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismVertexParameters
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false

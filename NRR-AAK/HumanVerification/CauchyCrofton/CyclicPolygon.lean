@@ -1,4 +1,8 @@
-import HumanVerification.CauchyCrofton.Radial
+module
+
+public import HumanVerification.CauchyCrofton.Radial
+
+@[expose] public section
 
 /-!
 # Cyclic convex polygons inscribed in a planar convex body

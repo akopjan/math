@@ -1,6 +1,10 @@
-import NRR.Geometry.ConvexBody.PlanarPerimeter
-import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
-import NRR.Geometry.ConvexBody.WidthFamilies
+module
+
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+public import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
+public import NRR.Geometry.ConvexBody.WidthFamilies
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — continuity of the planar perimeter

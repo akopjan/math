@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+
+@[expose] public section
 
 /-!
 # Relative cohomology of the one-cell pair `(RPⁿ, RPⁿ⁻¹)` over `F₂` (cellular step)

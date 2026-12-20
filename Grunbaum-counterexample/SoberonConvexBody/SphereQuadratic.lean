@@ -1,4 +1,8 @@
-import SoberonConvexBody.SphereParity
+module
+
+public import SoberonConvexBody.SphereParity
+
+@[expose] public section
 
 /-!
 # Degree at most two under the coordinate sign characters

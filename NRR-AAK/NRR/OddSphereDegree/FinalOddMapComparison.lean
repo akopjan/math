@@ -1,7 +1,11 @@
-import NRR.OddSphereDegree.RPnTopClassAlphaPower
-import NRR.OddSphereDegree.RPnCohomologyRingBridge
-import NRR.OddSphereDegree.ModTwoDegreeComparison
-import NRR.OddSphereDegree.ConstructRPAlpha
+module
+
+public import NRR.OddSphereDegree.RPnTopClassAlphaPower
+public import NRR.OddSphereDegree.RPnCohomologyRingBridge
+public import NRR.OddSphereDegree.ModTwoDegreeComparison
+public import NRR.OddSphereDegree.ConstructRPAlpha
+
+@[expose] public section
 
 /-!
 # Conditional odd-map cohomological comparison

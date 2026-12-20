@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.BarredPermutation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.BarredPermutation
+
+@[expose] public section
 
 /-!
 # Orientations for Fox--Neuwirth cells

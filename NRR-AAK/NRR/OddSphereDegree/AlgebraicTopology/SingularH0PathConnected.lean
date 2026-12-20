@@ -1,7 +1,11 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SingularH0
-import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularH0
+public import NRR.OddSphereDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import Mathlib
+
+@[expose] public section
 
 open CategoryTheory AlgebraicTopology Limits
 open SphereOddDegree

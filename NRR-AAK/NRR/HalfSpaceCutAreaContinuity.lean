@@ -1,8 +1,12 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.Geometry.ConvexBody.HalfspaceCut
-import NRR.HalfSpace
-import NRR.HalfSpaceCutArea
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.Geometry.ConvexBody.HalfspaceCut
+public import NRR.HalfSpace
+public import NRR.HalfSpaceCutArea
+
+@[expose] public section
 
 /-!
 # `NRR.HalfSpaceCutAreaContinuity` — continuity of fixed-normal cut areas

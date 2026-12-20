@@ -1,6 +1,10 @@
-import NRR.Geometry.ConvexBody.SupportFunction
-import NRR.Geometry.ConvexBody.AffineOps
-import NRR.Geometry.ConvexBody.LinearImage
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunction
+public import NRR.Geometry.ConvexBody.AffineOps
+public import NRR.Geometry.ConvexBody.LinearImage
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — algebraic and geometric properties of the support function

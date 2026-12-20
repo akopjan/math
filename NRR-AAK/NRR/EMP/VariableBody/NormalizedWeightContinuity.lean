@@ -1,10 +1,14 @@
-import Mathlib
-import NRR.EMP.VariableBody.Basic
-import NRR.EMP.VariableBody.AreaVector
-import NRR.EMP.VariableBody.EqualAreaRelation
-import NRR.EMP.VariableBody.WeightBounds
-import NRR.EMP.VariableBody.WeightBox
-import NRR.EMP.VariableBody.ClosedGraph
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.Basic
+public import NRR.EMP.VariableBody.AreaVector
+public import NRR.EMP.VariableBody.EqualAreaRelation
+public import NRR.EMP.VariableBody.WeightBounds
+public import NRR.EMP.VariableBody.WeightBox
+public import NRR.EMP.VariableBody.ClosedGraph
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.NormalizedWeightContinuity` — continuity of the selected weight

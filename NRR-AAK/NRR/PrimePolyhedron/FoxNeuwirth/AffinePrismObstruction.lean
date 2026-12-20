@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
-import NRR.PrimeRefinement.ProjectedZeroSet
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
+public import NRR.PrimeRefinement.ProjectedZeroSet
+
+@[expose] public section
 
 /-!
 # Affine prism obstruction on the prime-orbit cycle

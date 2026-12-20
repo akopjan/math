@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SmallSimplices
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallSimplices
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # A Lebesgue number for a singular simplex against an open cover

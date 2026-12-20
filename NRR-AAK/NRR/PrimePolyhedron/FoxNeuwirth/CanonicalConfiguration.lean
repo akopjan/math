@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.BarredPermutation
-import NRR.ConfigurationSpace
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.BarredPermutation
+public import NRR.ConfigurationSpace
+
+@[expose] public section
 
 /-!
 # Canonical configurations of barred permutations

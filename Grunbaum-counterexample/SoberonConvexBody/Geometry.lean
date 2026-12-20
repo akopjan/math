@@ -1,6 +1,10 @@
-import SoberonConvexBody.GeometryCore
-import SoberonConvexBody.ShellStability
-import SoberonConvexBody.RadialLocalization
+module
+
+public import SoberonConvexBody.GeometryCore
+public import SoberonConvexBody.ShellStability
+public import SoberonConvexBody.RadialLocalization
+
+@[expose] public section
 
 noncomputable section
 namespace SoberonConvexBody

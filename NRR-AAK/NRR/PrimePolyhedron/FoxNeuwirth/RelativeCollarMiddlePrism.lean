@@ -1,8 +1,12 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismAffine
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGlobalCancellation
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismAffine
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGlobalCancellation
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+
+@[expose] public section
 
 /-!
 # The common-level staircase prism as an explicit relative-collar cell system

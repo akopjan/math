@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.FinalOddMapComparison
+module
+
+public import HamSandwich.SphereOddDegree.FinalOddMapComparison
+
+@[expose] public section
 
 /-!
 # Kronecker pairing and the cohomology top-class action (Prompt 14)

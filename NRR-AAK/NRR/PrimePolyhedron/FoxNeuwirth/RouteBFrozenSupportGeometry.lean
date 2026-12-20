@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

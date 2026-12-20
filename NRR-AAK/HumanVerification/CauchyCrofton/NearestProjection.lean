@@ -1,5 +1,9 @@
-import HumanVerification.CauchyCrofton.Basic
-import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+module
+
+public import HumanVerification.CauchyCrofton.Basic
+public import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+
+@[expose] public section
 
 open Set MeasureTheory
 open scoped ENNReal NNReal

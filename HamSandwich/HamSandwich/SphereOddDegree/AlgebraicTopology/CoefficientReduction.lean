@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
-import HamSandwich.SphereOddDegree.FinalOddMapComparison
-import Mathlib.Algebra.Module.ZMod
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
+public import HamSandwich.SphereOddDegree.FinalOddMapComparison
+public import Mathlib.Algebra.Module.ZMod
+
+@[expose] public section
 
 /-!
 # Coefficient reduction `Hₙ(X; ℤ) → Hₙ(X; F₂)` and generator nonvanishing

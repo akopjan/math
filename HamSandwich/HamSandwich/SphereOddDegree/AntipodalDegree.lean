@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.DegreeFunctorialityAndHomotopy
+module
+
+public import HamSandwich.SphereOddDegree.DegreeFunctorialityAndHomotopy
+
+@[expose] public section
 
 /-!
 # Degree of the antipodal map

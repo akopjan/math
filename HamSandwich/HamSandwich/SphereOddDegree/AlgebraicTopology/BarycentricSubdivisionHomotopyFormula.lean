@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyOperator
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyOperator
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The barycentric subdivision chain-homotopy formula `∂H + H∂ = id - sd`

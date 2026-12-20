@@ -1,6 +1,11 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyOperator
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
-import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyOperator
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

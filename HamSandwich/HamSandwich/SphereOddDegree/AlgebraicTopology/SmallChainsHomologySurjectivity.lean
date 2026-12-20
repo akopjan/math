@@ -1,7 +1,11 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
-import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
+
+@[expose] public section
 
 /-!
 # The small-chain inclusion is surjective on homology

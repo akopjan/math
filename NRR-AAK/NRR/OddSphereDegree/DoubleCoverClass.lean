@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.Monodromy
-import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
-import Mathlib.GroupTheory.Perm.Sign
+module
+
+public import NRR.OddSphereDegree.Monodromy
+public import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+public import Mathlib.GroupTheory.Perm.Sign
+
+@[expose] public section
 
 set_option linter.style.haveILetI false
 

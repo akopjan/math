@@ -1,9 +1,13 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.BodySpace.AreaRigidity
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.PowerCellPositiveArea
-import NRR.PowerDiagram.BodyCells
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.BodySpace.AreaRigidity
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.PowerCellPositiveArea
+public import NRR.PowerDiagram.BodyCells
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.EqualAreaWeightCellRigidity` — maximal weight differences fix a cell

@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagSourceCancellation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagSourceCancellation
+
+@[expose] public section
 
 /-!
 # Step 1: recovering maximal-flag codes

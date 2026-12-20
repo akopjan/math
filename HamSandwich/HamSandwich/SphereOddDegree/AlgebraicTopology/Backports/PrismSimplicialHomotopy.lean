@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.StdSimplexOne
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplicialObjectChainHomotopy
-import HamSandwich.SphereOddDegree.AlgebraicTopology.PrismOperator
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.StdSimplexOne
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.SimplicialObjectChainHomotopy
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.PrismOperator
+
+@[expose] public section
 
 /-!
 # Combinatorial simplicial homotopy from a topological homotopy (prism, link L4)

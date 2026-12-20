@@ -1,5 +1,9 @@
-import SoberonConvexBody.AffineBall
-import SoberonConvexBody.ShellStability
+module
+
+public import SoberonConvexBody.AffineBall
+public import SoberonConvexBody.ShellStability
+
+@[expose] public section
 
 /-!
 # Simultaneous low and high coefficient estimates near an orthogonal frame

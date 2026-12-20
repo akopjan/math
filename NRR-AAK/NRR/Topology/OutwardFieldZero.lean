@@ -1,7 +1,12 @@
-import Mathlib
-import NRR.OddSphereDegree.DegreePositiveIntegration
-import NRR.OddSphereDegree.AlgebraicTopology.SphereOrientationPosFromMV
-import NRR.OddSphereDegree.BallBoundaryLES
+module
+
+public import Mathlib
+public import NRR.OddSphereDegree.DegreePositiveIntegration
+public import NRR.OddSphereDegree.AlgebraicTopology.SphereOrientationPosFromMV
+public import NRR.OddSphereDegree.BallBoundaryLES
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

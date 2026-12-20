@@ -1,8 +1,12 @@
-import Mathlib
-import NRR.PowerDiagram.BodyCells
-import NRR.PowerDiagram.CellAreaVector
-import NRR.EMP.EqualAreaWeights
-import NRR.Geometry.ConvexBody.PositiveAreaInterior
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.BodyCells
+public import NRR.PowerDiagram.CellAreaVector
+public import NRR.EMP.EqualAreaWeights
+public import NRR.Geometry.ConvexBody.PositiveAreaInterior
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.PowerCellPositiveArea` — positive area of equal‑area cells

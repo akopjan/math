@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionCylinderCombinatorics
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteSimplexDoubleBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionCylinderCombinatorics
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteSimplexDoubleBoundary
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

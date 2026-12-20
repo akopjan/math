@@ -1,5 +1,9 @@
-import SoberonConvexBody.BallLocalization
-import SoberonConvexBody.Stability
+module
+
+public import SoberonConvexBody.BallLocalization
+public import SoberonConvexBody.Stability
+
+@[expose] public section
 
 /-!
 # Transfer of localization from the ball to the radial model

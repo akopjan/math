@@ -1,4 +1,8 @@
-import NRR.PrimeModel.PhaseInterfaces
+module
+
+public import NRR.PrimeModel.PhaseInterfaces
+
+@[expose] public section
 
 /-!
 # Algebra on the zero-sum representation

@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.EMP.PowerPartitionPerimeter
-import NRR.ConfigurationSpace
+module
+
+public import Mathlib
+public import NRR.EMP.PowerPartitionPerimeter
+public import NRR.ConfigurationSpace
+
+@[expose] public section
 
 /-!
 # `NRR.TestMap.EquivarianceCore` — power-partition relabelling

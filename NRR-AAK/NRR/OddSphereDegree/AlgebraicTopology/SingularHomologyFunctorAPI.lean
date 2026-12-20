@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyToChainHomotopy
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyToChainHomotopy
+
+@[expose] public section
 
 /-!
 # Singular homology functor API (specialization layer)

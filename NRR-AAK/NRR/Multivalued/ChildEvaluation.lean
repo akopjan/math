@@ -1,5 +1,9 @@
-import NRR.Multivalued.Operations
-import NRR.Multivalued.PhaseInterfaces
+module
+
+public import NRR.Multivalued.Operations
+public import NRR.Multivalued.PhaseInterfaces
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.ChildEvaluation` — nice multivalued functions on continuous children

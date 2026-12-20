@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineInternalSwapLemmas
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineInternalSwapLemmas
+
+@[expose] public section
 
 /-!
 # Internal face equality for affine barycentric subdivision

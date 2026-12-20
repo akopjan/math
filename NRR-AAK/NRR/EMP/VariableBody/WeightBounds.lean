@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.EMP.VariableBody.Basic
-import NRR.EMP.VariableBody.CompactSiteFamily
-import NRR.EMP.PowerCellPositiveArea
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.Basic
+public import NRR.EMP.VariableBody.CompactSiteFamily
+public import NRR.EMP.PowerCellPositiveArea
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.WeightBounds` — uniform coordinate bounds

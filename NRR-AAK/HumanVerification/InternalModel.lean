@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.Geometry.ConvexBody.PlanarPerimeter
-import NRR.Partition.ConvexPartition
-import NRR.FairPartition.Predicates
+module
+
+public import Mathlib
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+public import NRR.Partition.ConvexPartition
+public import NRR.FairPartition.Predicates
+
+@[expose] public section
 
 open Set MeasureTheory
 

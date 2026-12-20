@@ -1,16 +1,20 @@
-import NRR.PrimeModel.PhaseInterfaces
-import NRR.PrimeModel.ZeroSumAlgebra
-import NRR.PrimeModel.CoordinateDecomposition
-import NRR.PrimeModel.PrimeSymmetry
-import NRR.PrimeModel.Actions
-import NRR.PrimeModel.FixedVectors
-import NRR.PrimeModel.EquivariantMap
-import NRR.PrimeModel.Model
-import NRR.PrimeModel.ModelSites
-import NRR.PrimeModel.ChildEquivariance
-import NRR.PrimeModel.ChildTestMap
-import NRR.PrimeModel.BoundaryOrthants
-import NRR.PrimeModel.AugmentedReference
+module
+
+public import NRR.PrimeModel.PhaseInterfaces
+public import NRR.PrimeModel.ZeroSumAlgebra
+public import NRR.PrimeModel.CoordinateDecomposition
+public import NRR.PrimeModel.PrimeSymmetry
+public import NRR.PrimeModel.Actions
+public import NRR.PrimeModel.FixedVectors
+public import NRR.PrimeModel.EquivariantMap
+public import NRR.PrimeModel.Model
+public import NRR.PrimeModel.ModelSites
+public import NRR.PrimeModel.ChildEquivariance
+public import NRR.PrimeModel.ChildTestMap
+public import NRR.PrimeModel.BoundaryOrthants
+public import NRR.PrimeModel.AugmentedReference
+
+@[expose] public section
 
 /-!
 # Prime configuration-model interface

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
-import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
+public import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
+
+@[expose] public section
 
 /-!
 # Branch 1 assembly: the unconditional `SphereSuspensionTower`

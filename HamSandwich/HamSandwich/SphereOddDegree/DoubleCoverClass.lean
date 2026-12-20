@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.Monodromy
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import Mathlib.GroupTheory.Perm.Sign
+module
+
+public import HamSandwich.SphereOddDegree.Monodromy
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import Mathlib.GroupTheory.Perm.Sign
+
+@[expose] public section
 
 /-!
 # The canonical `ZMod 2` monodromy class of the double cover `S^n → RP n`

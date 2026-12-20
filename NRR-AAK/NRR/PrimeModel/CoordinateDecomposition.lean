@@ -1,4 +1,9 @@
-import NRR.PrimeModel.ZeroSumAlgebra
+module
+
+public import NRR.PrimeModel.ZeroSumAlgebra
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

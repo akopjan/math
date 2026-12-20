@@ -1,5 +1,10 @@
-import NRR.Multivalued.Separator.Fibers
-import NRR.Multivalued.Separator.Distance
+module
+
+public import NRR.Multivalued.Separator.Fibers
+public import NRR.Multivalued.Separator.Distance
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

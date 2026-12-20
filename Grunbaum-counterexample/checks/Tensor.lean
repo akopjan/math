@@ -1,4 +1,8 @@
-import SoberonConvexBody.Tensors
+module
+
+public import SoberonConvexBody.Tensors
+
+@[expose] public section
 
 #print axioms SoberonConvexBody.Tensors.zero_can_be_reframed_to_standard
 #print axioms SoberonConvexBody.Tensors.obstruction_ne_zero_near_standard

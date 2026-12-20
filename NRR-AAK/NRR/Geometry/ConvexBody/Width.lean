@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.SupportFunction
-import NRR.Geometry.ConvexBody.SupportFunctionBasic
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunction
+public import NRR.Geometry.ConvexBody.SupportFunctionBasic
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — the width function

@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
+
+@[expose] public section
 
 /-!
 # Cup-product naturality and powers

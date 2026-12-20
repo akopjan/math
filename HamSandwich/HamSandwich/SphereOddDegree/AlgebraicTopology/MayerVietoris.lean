@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietorisSES
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietorisSES
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The singular Mayer–Vietoris long exact sequence and connecting isomorphism

@@ -1,14 +1,18 @@
-import NRR.BodySpace.Basic
-import NRR.BodySpace.Topology
-import NRR.BodySpace.ConvexClosed
-import NRR.BodySpace.Compactness
-import NRR.BodySpace.BoundaryNull
-import NRR.BodySpace.MembershipStability
-import NRR.BodySpace.AreaContinuity
-import NRR.BodySpace.PositiveArea
-import NRR.BodySpace.SupportWidthContinuity
-import NRR.BodySpace.PerimeterContinuity
-import NRR.BodySpace.FullBody
+module
+
+public import NRR.BodySpace.Basic
+public import NRR.BodySpace.Topology
+public import NRR.BodySpace.ConvexClosed
+public import NRR.BodySpace.Compactness
+public import NRR.BodySpace.BoundaryNull
+public import NRR.BodySpace.MembershipStability
+public import NRR.BodySpace.AreaContinuity
+public import NRR.BodySpace.PositiveArea
+public import NRR.BodySpace.SupportWidthContinuity
+public import NRR.BodySpace.PerimeterContinuity
+public import NRR.BodySpace.FullBody
+
+@[expose] public section
 
 /-!
 # `NRR.BodySpace` — convex-body hyperspace

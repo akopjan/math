@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorDefs
+module
+
+public import SoberonConvexBody.TensorDefs
+
+@[expose] public section
 
 /-!
 # Multilinearity and symmetry of the concrete tensors

@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologyInjectivity
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologyInjectivity
+
+@[expose] public section
 
 /-!
 # The small-simplices theorem: small chains include as a quasi-isomorphism

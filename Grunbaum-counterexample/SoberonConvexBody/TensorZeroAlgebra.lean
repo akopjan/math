@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorDefs
+module
+
+public import SoberonConvexBody.TensorDefs
+
+@[expose] public section
 
 /-!
 # Exact algebra for the zero-set analysis

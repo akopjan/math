@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularSimplexLebesgueNumber
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularSimplexLebesgueNumber
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Each singular simplex eventually becomes small after iterated subdivision

@@ -1,10 +1,14 @@
-import NRR.PrimeRefinement.SeparatorCertificate
-import NRR.PrimeRefinement.ProjectedZeroSet
-import NRR.PrimeRefinement.Core
-import NRR.PrimeRefinement.IndexedPartition
-import NRR.PrimeRefinement.Iteration
-import NRR.PrimeRefinement.FlexibleCore
-import NRR.PrimeRefinement.FlexibleIteration
+module
+
+public import NRR.PrimeRefinement.SeparatorCertificate
+public import NRR.PrimeRefinement.ProjectedZeroSet
+public import NRR.PrimeRefinement.Core
+public import NRR.PrimeRefinement.IndexedPartition
+public import NRR.PrimeRefinement.Iteration
+public import NRR.PrimeRefinement.FlexibleCore
+public import NRR.PrimeRefinement.FlexibleIteration
+
+@[expose] public section
 
 /-!
 # `NRR.PrimeRefinement` — prime refinement after the Fox--Neuwirth separator

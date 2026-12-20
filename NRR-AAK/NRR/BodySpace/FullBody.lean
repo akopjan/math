@@ -1,4 +1,8 @@
-import NRR.BodySpace.PositiveArea
+module
+
+public import NRR.BodySpace.PositiveArea
+
+@[expose] public section
 
 /-!
 # The full parent body as a hyperspace point

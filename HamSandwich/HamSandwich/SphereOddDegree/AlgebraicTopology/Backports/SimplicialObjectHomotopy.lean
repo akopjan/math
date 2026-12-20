@@ -1,10 +1,14 @@
+module
+
 /-
 Copyright (c) 2025 Fabian Odermatt. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Fabian Odermatt
 -/
-import Mathlib.AlgebraicTopology.SimplicialObject.Basic
-import Mathlib.AlgebraicTopology.SimplexCategory.Basic
+public import Mathlib.AlgebraicTopology.SimplicialObject.Basic
+public import Mathlib.AlgebraicTopology.SimplexCategory.Basic
+
+@[expose] public section
 
 /-!
 # Simplicial homotopies of simplicial objects

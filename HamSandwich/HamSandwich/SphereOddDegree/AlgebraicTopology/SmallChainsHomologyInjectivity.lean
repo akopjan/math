@@ -1,9 +1,13 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
-import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionHomotopySmall
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionHomotopySmall
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+
+@[expose] public section
 
 /-!
 # The small-chain inclusion is injective on homology

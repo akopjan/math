@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ChartMapCollarRepresentation
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionEndpointCollar
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ChartMapCollarRepresentation
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionEndpointCollar
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

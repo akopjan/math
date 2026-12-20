@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerEqGeneratorNoCup
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerEqGeneratorNoCup
+
+@[expose] public section
 
 /-!
 # Cup product of `RPⁿ` generators, from actual α-powers (no cup-product structure)

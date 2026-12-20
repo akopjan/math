@@ -1,8 +1,13 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.AffineBarycentricSubdivisionCarrier
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagClassification
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionCharts
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
-import NRR.PrimePolyhedron.FoxNeuwirth.PrimeOrbitCycle
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffineBarycentricSubdivisionCarrier
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagClassification
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionCharts
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+public import NRR.PrimePolyhedron.FoxNeuwirth.PrimeOrbitCycle
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismCharts
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismCharts
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

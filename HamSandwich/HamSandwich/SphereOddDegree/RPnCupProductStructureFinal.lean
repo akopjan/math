@@ -1,8 +1,12 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCupProductNonvanishing
-import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowersGenerate
-import HamSandwich.SphereOddDegree.RPnGeneratorCupNoCup
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCupProductNonvanishing
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowersGenerate
+public import HamSandwich.SphereOddDegree.RPnGeneratorCupNoCup
+
+@[expose] public section
 
 /-!
 # Branch 3 Prompt 74 — Unconditional assembly of `RPnCupProductStructure`

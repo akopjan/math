@@ -1,1 +1,5 @@
-import SoberonConvexBody.Main
+module
+
+public import SoberonConvexBody.Main
+
+@[expose] public section

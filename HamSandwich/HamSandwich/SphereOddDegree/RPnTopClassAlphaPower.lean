@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+module
+
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+
+@[expose] public section
 
 /-!
 # The `RPⁿ` top class and the nonvanishing of `αⁿ`

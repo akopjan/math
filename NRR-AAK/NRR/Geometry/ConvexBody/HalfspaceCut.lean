@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.Basic
+module
+
+public import NRR.Geometry.ConvexBody.Basic
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — cutting a convex body by a closed halfspace

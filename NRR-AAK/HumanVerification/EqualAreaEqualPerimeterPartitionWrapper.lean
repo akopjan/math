@@ -1,5 +1,9 @@
-import HumanVerification.Transfer
-import HumanVerification.CauchyCrofton.Theorem
+module
+
+public import HumanVerification.Transfer
+public import HumanVerification.CauchyCrofton.Theorem
+
+@[expose] public section
 
 open Set MeasureTheory
 

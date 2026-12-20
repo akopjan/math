@@ -1,4 +1,8 @@
-import NRR.PrimeRefinement.SeparatorCertificate
+module
+
+public import NRR.PrimeRefinement.SeparatorCertificate
+
+@[expose] public section
 
 /-!
 # Model-independent prime-refinement steps

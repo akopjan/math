@@ -1,4 +1,8 @@
-import NRR.PrimeModel.FixedVectors
+module
+
+public import NRR.PrimeModel.FixedVectors
+
+@[expose] public section
 
 /-!
 # Elementary equivariant-map API

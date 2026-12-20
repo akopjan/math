@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # `NRR.Representation.ZeroSum` — zero-sum real-valued target type (public API)

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CochainCupLeibniz
-import Mathlib.Algebra.Homology.ConcreteCategory
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CochainCupLeibniz
+public import Mathlib.Algebra.Homology.ConcreteCategory
+
+@[expose] public section
 
 /-!
 # Cohomology-level singular cup product over `ZMod 2`

@@ -1,7 +1,11 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+
+@[expose] public section
 
 /-!
 # Coefficient-model bridge for singular homology

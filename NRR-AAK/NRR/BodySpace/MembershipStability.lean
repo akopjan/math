@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.BodySpace.ConvexClosed
+module
+
+public import Mathlib
+public import NRR.BodySpace.ConvexClosed
+
+@[expose] public section
 
 /-!
 # Pointwise membership stability for Hausdorff-convergent convex subbodies

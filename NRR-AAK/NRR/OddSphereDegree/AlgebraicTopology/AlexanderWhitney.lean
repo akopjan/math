@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.CupProductScaffolding
-import Mathlib.Data.Finset.NatAntidiagonal
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.CupProductScaffolding
+public import Mathlib.Data.Finset.NatAntidiagonal
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney diagonal — combinatorial and simplex-level layer

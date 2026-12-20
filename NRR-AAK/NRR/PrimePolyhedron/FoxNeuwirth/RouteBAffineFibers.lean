@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBMixedFaceIncidence
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBMixedFaceIncidence
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

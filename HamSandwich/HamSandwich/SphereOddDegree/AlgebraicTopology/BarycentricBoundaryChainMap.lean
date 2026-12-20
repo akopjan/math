@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Chain-level barycentric boundary commutation `∂ ∘ sd = sd ∘ ∂`

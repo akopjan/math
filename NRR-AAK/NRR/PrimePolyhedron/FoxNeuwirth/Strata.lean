@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.CanonicalConfiguration
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.CanonicalConfiguration
+
+@[expose] public section
 
 /-!
 # Planar Fox--Neuwirth strata

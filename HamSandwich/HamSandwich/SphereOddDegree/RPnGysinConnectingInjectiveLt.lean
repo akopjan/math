@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnGysinConnectingInjective
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+module
+
+public import HamSandwich.SphereOddDegree.RPnGysinConnectingInjective
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+
+@[expose] public section
 
 /-!
 # Unconditional injectivity of the Smith/Gysin connecting map below `n`

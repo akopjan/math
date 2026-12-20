@@ -1,5 +1,9 @@
-import SoberonConvexBody.FrameBasics
-import SoberonConvexBody.TensorLocal
+module
+
+public import SoberonConvexBody.FrameBasics
+public import SoberonConvexBody.TensorLocal
+
+@[expose] public section
 
 /-!
 # Classification of the unperturbed zeros

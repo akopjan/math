@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # Cochain cup Leibniz identity and its descent consequences

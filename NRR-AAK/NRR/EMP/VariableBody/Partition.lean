@@ -1,5 +1,9 @@
-import NRR.EMP.VariableBody.Children
-import NRR.EMP.PartitionFromPowerDiagram
+module
+
+public import NRR.EMP.VariableBody.Children
+public import NRR.EMP.PartitionFromPowerDiagram
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.Partition` — the variable-body equal-area power partition

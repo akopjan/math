@@ -1,7 +1,11 @@
-import NRR.OddSphereDegree.AlgebraicTopology.CohomologyCupProduct
-import Mathlib.Algebra.Module.Injective
-import Mathlib.Algebra.Category.ModuleCat.Injective
-import Mathlib.RingTheory.Ideal.Lattice
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.CohomologyCupProduct
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.Algebra.Category.ModuleCat.Injective
+public import Mathlib.RingTheory.Ideal.Lattice
+
+@[expose] public section
 
 /-!
 # The Kronecker (evaluation) classifier `Hⁿ(X; F₂) → Hom(Hₙ(X; F₂), F₂)`

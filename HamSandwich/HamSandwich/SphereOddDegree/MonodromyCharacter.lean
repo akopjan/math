@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.MonodromyNontrivial
+module
+
+public import HamSandwich.SphereOddDegree.MonodromyNontrivial
+
+@[expose] public section
 
 /-!
 # The abelianized monodromy classifying character of the double cover

@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.KroneckerNaturality
-import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
-import NRR.OddSphereDegree.MonodromyCharacter
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.KroneckerNaturality
+public import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+public import NRR.OddSphereDegree.MonodromyCharacter
+
+@[expose] public section
 
 /-!
 # Constructing the degree-one projective cohomology class

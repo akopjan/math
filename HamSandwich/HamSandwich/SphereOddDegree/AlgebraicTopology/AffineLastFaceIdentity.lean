@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineBarycentricSubdivision
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineBarycentricSubdivision
+
+@[expose] public section
 
 /-!
 # Last-face affine identity for barycentric subdivision

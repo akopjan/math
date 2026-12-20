@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+
+@[expose] public section
 
 /-!
 # Final assumption aliases (Prompt 61)

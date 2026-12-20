@@ -1,5 +1,9 @@
-import SoberonConvexBody.EllipsoidExpansion
-import SoberonConvexBody.PolarGeneral
+module
+
+public import SoberonConvexBody.EllipsoidExpansion
+public import SoberonConvexBody.PolarGeneral
+
+@[expose] public section
 
 /-!
 # Walsh integrals after straightening four affine hyperplanes

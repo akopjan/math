@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedReferenceApproximation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedReferenceApproximation
+
+@[expose] public section
 
 /-!
 # Zero-free coordinate lifts of the two Fox--Neuwirth reference maps

@@ -1,4 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismStableRelativeBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismStableRelativeBoundary
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

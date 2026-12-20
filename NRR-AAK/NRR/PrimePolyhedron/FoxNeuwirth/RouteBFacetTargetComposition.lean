@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBEndpointFacetTargets
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentReverse
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBEndpointFacetTargets
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentReverse
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
-import HamSandwich.SphereOddDegree.BallBoundaryLES
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
+public import HamSandwich.SphereOddDegree.BallBoundaryLES
+
+@[expose] public section
 
 /-!
 # Bridge: subordinate-chain complex ≅ singular chains of the subspace

@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.SupportFunctionBasic
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunctionBasic
+
+@[expose] public section
 
 set_option linter.unusedVariables false
 

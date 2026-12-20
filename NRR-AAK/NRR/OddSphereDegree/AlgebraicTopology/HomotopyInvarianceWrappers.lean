@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+
+@[expose] public section
 
 /-!
 # Chain-homotopy wrappers for singular homology

@@ -1,9 +1,14 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.AreaVectorTarget
-import NRR.EMP.VariableBody.CompactSiteFamily
-import NRR.PowerDiagram.BodyCellPartition
-import NRR.PowerDiagram.CellAreaVector
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.AreaVectorTarget
+public import NRR.EMP.VariableBody.CompactSiteFamily
+public import NRR.PowerDiagram.BodyCellPartition
+public import NRR.PowerDiagram.CellAreaVector
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

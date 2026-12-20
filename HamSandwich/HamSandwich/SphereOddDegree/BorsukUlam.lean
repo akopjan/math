@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremUnconditional
-import HamSandwich.SphereOddDegree.DegreeAPIStrengthening
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremUnconditional
+public import HamSandwich.SphereOddDegree.DegreeAPIStrengthening
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The Borsuk–Ulam theorem

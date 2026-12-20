@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+module
+
+public import Mathlib
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+
+@[expose] public section
 
 open CategoryTheory AlgebraicTopology
 open SphereOddDegree.AffineBarycentricSubdivision

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvariance
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvariance
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+
+@[expose] public section
 
 /-!
 # Homotopy invariance of singular homology — unconditional

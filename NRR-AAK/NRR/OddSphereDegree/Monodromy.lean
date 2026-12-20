@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.Covering
-import Mathlib.Topology.Homotopy.Lifting
+module
+
+public import NRR.OddSphereDegree.Covering
+public import Mathlib.Topology.Homotopy.Lifting
+
+@[expose] public section
 
 /-!
 # Monodromy of the canonical double cover `S^n → RP n`

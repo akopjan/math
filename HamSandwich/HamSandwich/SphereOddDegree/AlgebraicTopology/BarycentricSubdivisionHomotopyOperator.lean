@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionCone
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionCone
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The recursive homotopy operator between identity and barycentric subdivision

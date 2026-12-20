@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.EMP.VariableBody.Phase1Interface
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.Phase1Interface
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.CompactSiteFamily` — uniform bounds and separation

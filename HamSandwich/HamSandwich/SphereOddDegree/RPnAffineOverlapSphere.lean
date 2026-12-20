@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnAffineCellContractible
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnAffineCellContractible
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyMVStep
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The affine overlap `U ∩ V` is homotopy equivalent to `Sⁿ`

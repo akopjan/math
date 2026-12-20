@@ -1,20 +1,24 @@
-import NRR.EMP.VariableBody.Phase1Interface
-import NRR.EMP.VariableBody.Basic
-import NRR.EMP.VariableBody.HalfspaceCoefficients
-import NRR.EMP.VariableBody.IndicatorStability
-import NRR.EMP.VariableBody.CellAreaContinuity
-import NRR.EMP.VariableBody.AreaVector
-import NRR.EMP.VariableBody.EqualAreaRelation
-import NRR.EMP.VariableBody.CompactSiteFamily
-import NRR.EMP.VariableBody.WeightBounds
-import NRR.EMP.VariableBody.WeightBox
-import NRR.EMP.VariableBody.ClosedGraph
-import NRR.EMP.VariableBody.NormalizedWeightContinuity
-import NRR.EMP.VariableBody.CanonicalCell
-import NRR.EMP.VariableBody.CanonicalCellGraph
-import NRR.EMP.VariableBody.CanonicalCellContinuity
-import NRR.EMP.VariableBody.Children
-import NRR.EMP.VariableBody.Partition
+module
+
+public import NRR.EMP.VariableBody.Phase1Interface
+public import NRR.EMP.VariableBody.Basic
+public import NRR.EMP.VariableBody.HalfspaceCoefficients
+public import NRR.EMP.VariableBody.IndicatorStability
+public import NRR.EMP.VariableBody.CellAreaContinuity
+public import NRR.EMP.VariableBody.AreaVector
+public import NRR.EMP.VariableBody.EqualAreaRelation
+public import NRR.EMP.VariableBody.CompactSiteFamily
+public import NRR.EMP.VariableBody.WeightBounds
+public import NRR.EMP.VariableBody.WeightBox
+public import NRR.EMP.VariableBody.ClosedGraph
+public import NRR.EMP.VariableBody.NormalizedWeightContinuity
+public import NRR.EMP.VariableBody.CanonicalCell
+public import NRR.EMP.VariableBody.CanonicalCellGraph
+public import NRR.EMP.VariableBody.CanonicalCellContinuity
+public import NRR.EMP.VariableBody.Children
+public import NRR.EMP.VariableBody.Partition
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody` — variable-body equal-area power partitions

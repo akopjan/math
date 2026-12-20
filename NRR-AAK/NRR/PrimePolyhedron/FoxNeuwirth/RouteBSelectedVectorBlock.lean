@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBCoordinateSplit
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBCoordinateSplit
+
+@[expose] public section
 
 /-!
 # Route B: the actual selected local vector block

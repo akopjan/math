@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AffineInternalSwapLemmas
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineInternalSwapLemmas
+
+@[expose] public section
 
 /-!
 # Internal face equality for affine barycentric subdivision

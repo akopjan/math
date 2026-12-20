@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
-import NRR.PrimePolyhedron.FoxNeuwirth.NegativeReferenceCoordinateMap
-import Mathlib.Topology.UniformSpace.HeineCantor
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
+public import NRR.PrimePolyhedron.FoxNeuwirth.NegativeReferenceCoordinateMap
+public import Mathlib.Topology.UniformSpace.HeineCantor
+
+@[expose] public section
 
 /-!
 # Local zero-free homotopies for the child-map family

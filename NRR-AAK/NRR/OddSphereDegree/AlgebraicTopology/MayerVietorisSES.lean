@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.OddSphereDegree.AlgebraicTopology.CoordinateProjection
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsQuasiIso
+module
+
+public import Mathlib
+public import NRR.OddSphereDegree.AlgebraicTopology.CoordinateProjection
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsQuasiIso
+
+@[expose] public section
 
 open CategoryTheory AlgebraicTopology Limits TopologicalSpace
 open SphereOddDegree.AffineBarycentricSubdivision

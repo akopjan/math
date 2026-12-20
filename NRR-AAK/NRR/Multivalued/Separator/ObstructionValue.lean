@@ -1,4 +1,8 @@
-import NRR.Multivalued.Separator.Complement
+module
+
+public import NRR.Multivalued.Separator.Complement
+
+@[expose] public section
 
 /-!
 # Separators from locally constant obstruction values

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.BorsukUlam
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.BorsukUlam
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The ham sandwich theorem for continuous (finite) measures

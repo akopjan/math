@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.PlanarPerimeter
-import NRR.Geometry.ConvexBody.Width
+module
+
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+public import NRR.Geometry.ConvexBody.Width
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — monotonicity of the planar perimeter

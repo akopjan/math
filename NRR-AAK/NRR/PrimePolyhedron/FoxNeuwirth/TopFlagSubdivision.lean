@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.TopIncidenceComplex
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
-import Mathlib.LinearAlgebra.Matrix.Permutation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopIncidenceComplex
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
+public import Mathlib.LinearAlgebra.Matrix.Permutation
+
+@[expose] public section
 
 /-!
 # Top-flag subdivision of the Fox--Neuwirth cellular cycle

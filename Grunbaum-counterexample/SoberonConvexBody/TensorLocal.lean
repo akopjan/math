@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorZeroAlgebra
+module
+
+public import SoberonConvexBody.TensorZeroAlgebra
+
+@[expose] public section
 
 /-!
 # Local elimination of tensor zeros

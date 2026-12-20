@@ -1,17 +1,21 @@
-import NRR.Multivalued.PhaseInterfaces
-import NRR.Multivalued.SignedInterval
-import NRR.Multivalued.Nice
-import NRR.Multivalued.ZeroSet
-import NRR.Multivalued.Operations
-import NRR.Multivalued.PerimeterObservable
-import NRR.Multivalued.ChildEvaluation
-import NRR.Multivalued.Separator.Basic
-import NRR.Multivalued.Separator.Complement
-import NRR.Multivalued.Separator.Fibers
-import NRR.Multivalued.Separator.Distance
-import NRR.Multivalued.Separator.SignedDistance
-import NRR.Multivalued.Separator.ToNiceMV
-import NRR.Multivalued.Separator.ObstructionValue
+module
+
+public import NRR.Multivalued.PhaseInterfaces
+public import NRR.Multivalued.SignedInterval
+public import NRR.Multivalued.Nice
+public import NRR.Multivalued.ZeroSet
+public import NRR.Multivalued.Operations
+public import NRR.Multivalued.PerimeterObservable
+public import NRR.Multivalued.ChildEvaluation
+public import NRR.Multivalued.Separator.Basic
+public import NRR.Multivalued.Separator.Complement
+public import NRR.Multivalued.Separator.Fibers
+public import NRR.Multivalued.Separator.Distance
+public import NRR.Multivalued.Separator.SignedDistance
+public import NRR.Multivalued.Separator.ToNiceMV
+public import NRR.Multivalued.Separator.ObstructionValue
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued` — nice multivalued functions and top–bottom separators

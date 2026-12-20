@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnGysinConnectingCup
-import HamSandwich.SphereOddDegree.RPnGysinConnectingInjectiveLt
-import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
+module
+
+public import HamSandwich.SphereOddDegree.RPnGysinConnectingCup
+public import HamSandwich.SphereOddDegree.RPnGysinConnectingInjectiveLt
+public import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
+
+@[expose] public section
 
 /-!
 # Unconditional nonvanishing of the powers of the actual class `α = actualRPAlpha`

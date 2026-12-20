@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremBranch2Discharged
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremBranch2Discharged
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 01 — Direct final path via the actual class `actualRPAlpha n`

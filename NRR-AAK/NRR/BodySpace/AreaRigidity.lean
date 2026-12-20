@@ -1,6 +1,11 @@
-import Mathlib
-import NRR.BodySpace.Basic
-import NRR.Geometry.ConvexBody.PositiveAreaInterior
+module
+
+public import Mathlib
+public import NRR.BodySpace.Basic
+public import NRR.Geometry.ConvexBody.PositiveAreaInterior
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

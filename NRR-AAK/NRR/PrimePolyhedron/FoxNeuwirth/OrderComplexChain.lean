@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
-import NRR.PrimePolyhedron.FoxNeuwirth.OrientedBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrientedBoundary
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
-import HamSandwich.SphereOddDegree.SphereTopHomology
-import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
-import HamSandwich.SphereOddDegree.ReducedToUnreducedSphereTopHomology
-import HamSandwich.SphereOddDegree.AntipodalDegree
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
+public import HamSandwich.SphereOddDegree.SphereTopHomology
+public import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
+public import HamSandwich.SphereOddDegree.ReducedToUnreducedSphereTopHomology
+public import HamSandwich.SphereOddDegree.AntipodalDegree
+
+@[expose] public section
 
 /-!
 # Topological degree of sphere maps

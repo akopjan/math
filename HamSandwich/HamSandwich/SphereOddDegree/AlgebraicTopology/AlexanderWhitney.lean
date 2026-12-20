@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductScaffolding
-import Mathlib.Data.Finset.NatAntidiagonal
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductScaffolding
+public import Mathlib.Data.Finset.NatAntidiagonal
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney diagonal — combinatorial and simplex-level layer

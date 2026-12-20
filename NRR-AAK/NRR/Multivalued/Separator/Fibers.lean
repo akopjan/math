@@ -1,4 +1,8 @@
-import NRR.Multivalued.Separator.Basic
+module
+
+public import NRR.Multivalued.Separator.Basic
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Separator.Fibers` — vertical fibers meet the carrier

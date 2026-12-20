@@ -1,8 +1,12 @@
-import NRR.EMP.VariableBody.Phase1Interface
-import NRR.PowerDiagram.BodyCells
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.WeightSpace
-import NRR.EMP.NormalizedWeightSelection
+module
+
+public import NRR.EMP.VariableBody.Phase1Interface
+public import NRR.PowerDiagram.BodyCells
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.WeightSpace
+public import NRR.EMP.NormalizedWeightSelection
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.Basic` — variable-body power-diagram vocabulary

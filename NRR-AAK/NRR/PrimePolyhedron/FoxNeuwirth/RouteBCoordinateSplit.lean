@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBVectorFiberElimination
-import Mathlib
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBVectorFiberElimination
+public import Mathlib
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

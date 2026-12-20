@@ -1,6 +1,10 @@
-import NRR.EMP.VariableBody.CanonicalCellGraph
-import NRR.EMP.VariableBody.ClosedGraph
-import NRR.BodySpace.AreaRigidity
+module
+
+public import NRR.EMP.VariableBody.CanonicalCellGraph
+public import NRR.EMP.VariableBody.ClosedGraph
+public import NRR.BodySpace.AreaRigidity
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.CanonicalCellContinuity` — closed graph and continuity of cells

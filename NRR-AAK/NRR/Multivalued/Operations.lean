@@ -1,4 +1,8 @@
-import NRR.Multivalued.ZeroSet
+module
+
+public import NRR.Multivalued.ZeroSet
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Operations` — constructors and transformations of nice multivalued functions

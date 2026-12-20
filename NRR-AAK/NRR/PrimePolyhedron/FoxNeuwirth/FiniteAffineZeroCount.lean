@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
-import NRR.PrimePolyhedron.FiniteCells
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceZero
+public import NRR.PrimePolyhedron.FiniteCells
+
+@[expose] public section
 
 /-!
 # Finite affine zero counts on Fox--Neuwirth incidence cycles

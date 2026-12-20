@@ -1,11 +1,15 @@
-import NRR.PowerDiagram.Defs
-import NRR.PowerDiagram.CellAlgebra
-import NRR.PowerDiagram.CellGeometry
-import NRR.PowerDiagram.CellOverlap
-import NRR.PowerDiagram.BodyCells
-import NRR.PowerDiagram.BodyCellPartition
-import NRR.PowerDiagram.CellAreaContinuityWeights
-import NRR.PowerDiagram.CellAreaVector
+module
+
+public import NRR.PowerDiagram.Defs
+public import NRR.PowerDiagram.CellAlgebra
+public import NRR.PowerDiagram.CellGeometry
+public import NRR.PowerDiagram.CellOverlap
+public import NRR.PowerDiagram.BodyCells
+public import NRR.PowerDiagram.BodyCellPartition
+public import NRR.PowerDiagram.CellAreaContinuityWeights
+public import NRR.PowerDiagram.CellAreaVector
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram` — weighted Voronoi / power diagrams

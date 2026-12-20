@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentCompose
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarReverse
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarAssignmentCompose
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarReverse
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

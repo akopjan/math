@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackAffinePullbackCore
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierEquivariant
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackAffinePullbackCore
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierEquivariant
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false

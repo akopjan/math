@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFullBadSetNullity
-import Mathlib.Topology.Algebra.MvPolynomial
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFullBadSetNullity
+public import Mathlib.Topology.Algebra.MvPolynomial
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

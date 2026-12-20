@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProduct
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney face maps and degree bookkeeping

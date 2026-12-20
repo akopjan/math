@@ -1,5 +1,9 @@
-import NRR.PrimeRefinement.SeparatorCertificate
-import NRR.Multivalued.Separator.Complement
+module
+
+public import NRR.PrimeRefinement.SeparatorCertificate
+public import NRR.Multivalued.Separator.Complement
+
+@[expose] public section
 
 /-!
 # Projection of the simultaneous child-zero set

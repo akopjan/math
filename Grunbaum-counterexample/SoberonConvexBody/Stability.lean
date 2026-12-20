@@ -1,5 +1,9 @@
-import Mathlib
-import SoberonConvexBody.GeometryCore
+module
+
+public import Mathlib
+public import SoberonConvexBody.GeometryCore
+
+@[expose] public section
 
 /-!
 # Stability of Walsh coefficients under symmetric difference

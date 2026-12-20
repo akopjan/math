@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyFaceMaps
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney cochain chain-map (Leibniz) identity

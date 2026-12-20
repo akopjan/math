@@ -1,5 +1,9 @@
-import SoberonConvexBody.BallCompactness
-import SoberonConvexBody.QuantitativeFrame
+module
+
+public import SoberonConvexBody.BallCompactness
+public import SoberonConvexBody.QuantitativeFrame
+
+@[expose] public section
 
 /-!
 # Linear localization from small low coefficients

@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Chain-level barycentric boundary commutation `∂ ∘ sd = sd ∘ ∂`

@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.RealProjectiveSpace
-import Mathlib.Topology.Covering.Quotient
+module
+
+public import NRR.OddSphereDegree.RealProjectiveSpace
+public import Mathlib.Topology.Covering.Quotient
+
+@[expose] public section
 
 /-!
 # The antipodal quotient is a covering map

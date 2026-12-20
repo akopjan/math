@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Smallness/carrier control of the subdivision homotopy terms

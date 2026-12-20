@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.Final
+module
+
+public import HamSandwich.SphereOddDegree.Final
+
+@[expose] public section
 
 /-!
 Small publication audit for the odd-degree endpoints.

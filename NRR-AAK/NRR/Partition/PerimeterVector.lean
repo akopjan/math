@@ -1,6 +1,10 @@
-import NRR.Partition.ConvexPartition
-import NRR.AreaPerimeter
-import NRR.Representation.ZeroSum
+module
+
+public import NRR.Partition.ConvexPartition
+public import NRR.AreaPerimeter
+public import NRR.Representation.ZeroSum
+
+@[expose] public section
 
 /-!
 # `NRR.Partition.PerimeterVector` — perimeter vector of a convex partition

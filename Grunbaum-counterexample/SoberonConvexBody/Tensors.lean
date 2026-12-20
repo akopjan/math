@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorZeroClassification
+module
+
+public import SoberonConvexBody.TensorZeroClassification
+
+@[expose] public section
 
 /-!
 # Global tensor obstruction

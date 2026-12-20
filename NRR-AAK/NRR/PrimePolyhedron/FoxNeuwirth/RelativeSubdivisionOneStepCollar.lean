@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepBoundary
+
+@[expose] public section
 
 /-!
 # Endpoint-identified one-step subdivision collar

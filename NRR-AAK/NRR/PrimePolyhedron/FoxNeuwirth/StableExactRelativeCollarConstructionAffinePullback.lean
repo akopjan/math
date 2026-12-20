@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBInstantiation
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivisionExact
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteBInstantiation
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivisionExact
+
+@[expose] public section
 
 /-!
 # Exact relative stable collar from the affine-pullback Route B perturbation

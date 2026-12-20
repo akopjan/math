@@ -1,10 +1,14 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2RankOne
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopClass
-import HamSandwich.SphereOddDegree.TopCatBridge
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2RankOne
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopClass
+public import HamSandwich.SphereOddDegree.TopCatBridge
+
+@[expose] public section
 
 /-!
 # Prompt 04 Lean target: construct sphere mod-two top homology generator data

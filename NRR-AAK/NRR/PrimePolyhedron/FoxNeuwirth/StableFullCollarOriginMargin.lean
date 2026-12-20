@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyFineMargin
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyFineMargin
+
+@[expose] public section
 
 /-!
 # Full-collar origin-margin packaging

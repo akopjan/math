@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.BodySpace.Basic
+module
+
+public import Mathlib
+public import NRR.BodySpace.Basic
+
+@[expose] public section
 
 /-!
 # `NRR.ConvexSubbody` — inherited Hausdorff topology and hyperspace embedding

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.WeightSpace` — finite‑dimensional algebra of normalized weights

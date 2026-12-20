@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Subordinate singular chains for a single subset

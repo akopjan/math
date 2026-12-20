@@ -1,4 +1,8 @@
-import SoberonConvexBody.BallLocal
+module
+
+public import SoberonConvexBody.BallLocal
+
+@[expose] public section
 
 /-!
 # Qualitative rigidity of the low Walsh equations on a ball

@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitney
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitney
+
+@[expose] public section
 
 /-!
 # Cochain-level singular cup product (Alexander–Whitney formula)

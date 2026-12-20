@@ -1,12 +1,16 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnDegreeOneGenerator
-import HamSandwich.SphereOddDegree.ActualRPAlpha
-import HamSandwich.SphereOddDegree.RPnMonodromyFunctional
-import HamSandwich.SphereOddDegree.MonodromyNontrivial
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
-import HamSandwich.SphereOddDegree.RPnCupProductGenerator
-import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnDegreeOneGenerator
+public import HamSandwich.SphereOddDegree.ActualRPAlpha
+public import HamSandwich.SphereOddDegree.RPnMonodromyFunctional
+public import HamSandwich.SphereOddDegree.MonodromyNontrivial
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+public import HamSandwich.SphereOddDegree.RPnCupProductGenerator
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # The actual `rpAlpha` equals the model degree-one generator (Prompt 29)

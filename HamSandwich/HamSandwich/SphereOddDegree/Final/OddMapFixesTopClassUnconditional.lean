@@ -1,9 +1,13 @@
-import HamSandwich.SphereOddDegree.RPnActualTopPowerFinalAssembly
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
-import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonvanishingUnconditional
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualTopPowerFinalAssembly
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonvanishingUnconditional
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 06 — Assemble `OddMapFixesTopClass n` from the isolated top-dimension gap

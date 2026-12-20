@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+
+@[expose] public section
 
 /-!
 # Branch 3 Prompt 44: the cellular cup-product structure for `RPⁿ` over `F₂`

@@ -1,4 +1,8 @@
-import SoberonConvexBody.FrameBasics
+module
+
+public import SoberonConvexBody.FrameBasics
+
+@[expose] public section
 
 /-!
 # Quantitative orthonormalization of four almost orthogonal unit vectors

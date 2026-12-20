@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainComplex
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Subordinate singular chains for a single subset

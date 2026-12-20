@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericPerturbation
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericPerturbation
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

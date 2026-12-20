@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowersGenerate
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowersGenerate
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+
+@[expose] public section
 
 /-!
 # Assembling the `RPnGeneratorIdentification n` branch (Prompt 32)

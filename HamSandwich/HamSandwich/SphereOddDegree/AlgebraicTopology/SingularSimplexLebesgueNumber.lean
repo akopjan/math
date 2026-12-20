@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallSimplices
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallSimplices
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # A Lebesgue number for a singular simplex against an open cover

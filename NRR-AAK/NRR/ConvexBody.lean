@@ -1,5 +1,9 @@
-import NRR.Geometry.ConvexBody.Interior
-import NRR.Geometry.ConvexBody.PlanarCircle
+module
+
+public import NRR.Geometry.ConvexBody.Interior
+public import NRR.Geometry.ConvexBody.PlanarCircle
+
+@[expose] public section
 
 /-!
 # `NRR.ConvexBody` — public convex‑body API (unified over the geometry layer)

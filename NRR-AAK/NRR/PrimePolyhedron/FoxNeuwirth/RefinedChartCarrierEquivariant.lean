@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierCore
-import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierCore
+public import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarCompose
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarCompose
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

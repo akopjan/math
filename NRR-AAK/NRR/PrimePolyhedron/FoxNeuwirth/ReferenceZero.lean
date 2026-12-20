@@ -1,5 +1,9 @@
-import Mathlib.GroupTheory.SpecificGroups.Alternating
-import NRR.PrimePolyhedron.FoxNeuwirth.TopCellModel
+module
+
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopCellModel
+
+@[expose] public section
 
 /-!
 # The reference zero orbit in the Fox--Neuwirth top-cell model

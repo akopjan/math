@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteMultivariateGenericPerturbation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityNonzero
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteMultivariateGenericPerturbation
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false

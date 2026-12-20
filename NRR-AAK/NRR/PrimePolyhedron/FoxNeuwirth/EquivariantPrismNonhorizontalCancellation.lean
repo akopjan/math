@@ -1,7 +1,12 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGlobalCancellation
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierEquivariant
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGlobalCancellation
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedChartCarrierEquivariant
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

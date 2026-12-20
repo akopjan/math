@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnHomologyDimensionVanishing
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnHomologyDimensionVanishing
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerNaturality
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mod-two cohomology of `RPⁿ` vanishes above the dimension

@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+
+@[expose] public section
 
 /-!
 # Open-cover-small singular simplices

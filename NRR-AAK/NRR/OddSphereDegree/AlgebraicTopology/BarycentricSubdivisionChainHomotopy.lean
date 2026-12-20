@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
+public import Mathlib
+
+@[expose] public section
 
 open scoped BigOperators
 open CategoryTheory AlgebraicTopology Simplicial SimplexCategory Limits

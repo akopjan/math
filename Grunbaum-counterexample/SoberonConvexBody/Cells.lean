@@ -1,5 +1,9 @@
-import Mathlib
-import SoberonConvexBody.Walsh4
+module
+
+public import Mathlib
+public import SoberonConvexBody.Walsh4
+
+@[expose] public section
 
 /-!
 # Sign cells and the finite Walsh criterion

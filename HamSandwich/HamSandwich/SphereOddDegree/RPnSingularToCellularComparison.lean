@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCellularCochainStructure
-import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCellularCochainStructure
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
+
+@[expose] public section
 
 /-!
 # Singular-to-cellular cochain comparison for `RPⁿ` (additive)

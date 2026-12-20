@@ -1,7 +1,11 @@
-import Mathlib.Algebra.Homology.Opposite
-import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
-import NRR.OddSphereDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+module
+
+public import Mathlib.Algebra.Homology.Opposite
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
+public import NRR.OddSphereDegree.AlgebraicTopology.Backports.PrismSimplicialHomotopy
+
+@[expose] public section
 
 /-!
 # Homotopy invariance of singular cohomology — UNCONDITIONAL

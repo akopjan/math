@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.CompatibleChartMapOneStep
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.CompatibleChartMapOneStep
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

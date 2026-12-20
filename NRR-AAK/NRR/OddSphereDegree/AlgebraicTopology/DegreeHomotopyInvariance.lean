@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.Degree
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.Degree
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+
+@[expose] public section
 
 /-!
 # Homotopy invariance of the topological degree — unconditional

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
-import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNoCup
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+
+@[expose] public section
 
 /-!
 # Identifying the actual α-powers with the canonical additive generator (no cup)

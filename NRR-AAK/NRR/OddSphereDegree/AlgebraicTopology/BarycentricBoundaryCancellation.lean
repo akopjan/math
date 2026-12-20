@@ -1,10 +1,14 @@
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
-import NRR.OddSphereDegree.AlgebraicTopology.AffineInternalSwapFace
-import NRR.OddSphereDegree.AlgebraicTopology.PermSignAdjacentSwap
-import NRR.OddSphereDegree.AlgebraicTopology.AffineLastFaceIdentity
-import NRR.OddSphereDegree.AlgebraicTopology.PermSignLastFaceFinished
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineInternalSwapFace
+public import NRR.OddSphereDegree.AlgebraicTopology.PermSignAdjacentSwap
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineLastFaceIdentity
+public import NRR.OddSphereDegree.AlgebraicTopology.PermSignLastFaceFinished
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Generator-level barycentric boundary cancellation `∂ (sd σ) = sd (∂ σ)`

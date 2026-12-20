@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferBoundary
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferBoundary
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+
+@[expose] public section
 
 /-!
 # Descending the mod-2 transfer to homology and cohomology

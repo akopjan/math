@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomologyHomotopyInvariance
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductPowers
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomologyHomotopyInvariance
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CupProductPowers
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CohomologyCupProduct
+
+@[expose] public section
 
 /-!
 # Pullback on singular cohomology of the descended odd map

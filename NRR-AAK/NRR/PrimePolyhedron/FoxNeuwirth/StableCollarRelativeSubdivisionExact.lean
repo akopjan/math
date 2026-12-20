@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarRelativeSubdivision
+
+@[expose] public section
 
 /-!
 # Exact relative stable-collar interface

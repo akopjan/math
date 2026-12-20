@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnAffineCover
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyAboveDimension
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnAffineCover
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyAboveDimension
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The deleted-north chart of `RP (n+1)` deformation retracts onto `RP n`

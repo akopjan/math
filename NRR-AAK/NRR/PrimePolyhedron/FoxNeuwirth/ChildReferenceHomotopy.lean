@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableObstructionCount
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableObstructionCount
+
+@[expose] public section
 
 /-!
 # Endpoint homotopies for the child-coordinate family

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferAPI
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferAPI
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Branch 4 — Transfer on the cell top class (Prompt 53)

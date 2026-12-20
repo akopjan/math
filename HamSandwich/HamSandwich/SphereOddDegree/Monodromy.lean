@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.Covering
-import Mathlib.Topology.Homotopy.Lifting
+module
+
+public import HamSandwich.SphereOddDegree.Covering
+public import Mathlib.Topology.Homotopy.Lifting
+
+@[expose] public section
 
 /-!
 # Monodromy of the canonical double cover `S^n → RP n`

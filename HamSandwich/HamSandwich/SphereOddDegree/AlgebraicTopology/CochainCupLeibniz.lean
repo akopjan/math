@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # Cochain cup Leibniz identity and its descent consequences

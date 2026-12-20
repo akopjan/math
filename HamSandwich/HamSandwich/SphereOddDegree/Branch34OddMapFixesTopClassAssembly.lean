@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
-import HamSandwich.SphereOddDegree.Branch3RPnGeneratorIdentificationFromCellular
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonvanishing
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+public import HamSandwich.SphereOddDegree.Branch3RPnGeneratorIdentificationFromCellular
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonvanishing
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 09 — Assemble `OddMapFixesTopClass n` from Branch 3 and Branch 4

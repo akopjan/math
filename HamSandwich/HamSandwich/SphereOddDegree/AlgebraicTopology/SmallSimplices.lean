@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricBoundaryCancellation
+
+@[expose] public section
 
 /-!
 # Open-cover-small singular simplices

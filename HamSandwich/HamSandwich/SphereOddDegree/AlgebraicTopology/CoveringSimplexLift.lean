@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.Covering
-import HamSandwich.SphereOddDegree.Monodromy
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import Mathlib.Analysis.Convex.Contractible
-import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+module
+
+public import HamSandwich.SphereOddDegree.Covering
+public import HamSandwich.SphereOddDegree.Monodromy
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+
+@[expose] public section
 
 /-!
 # Lifting singular simplices through the double cover `Sⁿ → RPⁿ`

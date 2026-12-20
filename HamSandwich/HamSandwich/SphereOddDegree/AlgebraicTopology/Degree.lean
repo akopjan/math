@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.TopCatBridge
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvariance
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import HamSandwich.SphereOddDegree.TopCatBridge
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvariance
+public import Mathlib.LinearAlgebra.Determinant
+
+@[expose] public section
 
 /-!
 # Toward a topological degree of self-maps of spheres

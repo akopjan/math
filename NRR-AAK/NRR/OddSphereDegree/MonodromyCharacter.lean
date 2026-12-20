@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.MonodromyNontrivial
+module
+
+public import NRR.OddSphereDegree.MonodromyNontrivial
+
+@[expose] public section
 
 /-!
 # The abelianized monodromy classifying character of the double cover

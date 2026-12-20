@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+
+@[expose] public section
 
 /-!
 # Branch 3 Prompt 41: normalizing the cup-nonvanishing target API for `RPⁿ`

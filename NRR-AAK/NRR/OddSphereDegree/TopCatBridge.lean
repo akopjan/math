@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.Basic
-import Mathlib.Topology.Category.TopCat.Sphere
+module
+
+public import NRR.OddSphereDegree.Basic
+public import Mathlib.Topology.Category.TopCat.Sphere
+
+@[expose] public section
 
 /-!
 # Bridge between `Sphere n` and `TopCat.sphere n`

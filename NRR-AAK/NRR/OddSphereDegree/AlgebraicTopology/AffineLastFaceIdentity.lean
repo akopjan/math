@@ -1,4 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

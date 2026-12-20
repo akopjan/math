@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarCompose
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarThinSlabsEndpoints
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarCompose
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarThinSlabsEndpoints
+
+@[expose] public section
 
 /-!
 # Relative subdivision collars for arbitrary endpoint levels

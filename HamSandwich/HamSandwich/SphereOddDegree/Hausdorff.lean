@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
+module
+
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+
+@[expose] public section
 
 /-!
 # Topological properties of `RP n`

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
-import HamSandwich.SphereOddDegree.RealProjectiveSpaceInclusion
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.InducedOnRPCohomology
+public import HamSandwich.SphereOddDegree.RealProjectiveSpaceInclusion
+
+@[expose] public section
 
 /-!
 # Pullbacks on singular cohomology of the equatorial inclusions

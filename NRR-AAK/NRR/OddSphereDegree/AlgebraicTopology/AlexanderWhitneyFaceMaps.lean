@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
+
+@[expose] public section
 
 /-!
 # Alexander–Whitney face maps and degree bookkeeping

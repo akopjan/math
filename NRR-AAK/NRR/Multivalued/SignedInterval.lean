@@ -1,4 +1,8 @@
-import NRR.Multivalued.PhaseInterfaces
+module
+
+public import NRR.Multivalued.PhaseInterfaces
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.SignedInterval` — the signed interval `[-1, 1]`

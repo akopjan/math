@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Separator.Distance` — distance to a closed nonempty set

@@ -1,5 +1,9 @@
-import NRR.PrimeRefinement.SeparatorCertificate
-import NRR.PrimePolyhedron.FoxNeuwirth
+module
+
+public import NRR.PrimeRefinement.SeparatorCertificate
+public import NRR.PrimePolyhedron.FoxNeuwirth
+
+@[expose] public section
 
 /-!
 # Prime-refinement separator interface and consequences

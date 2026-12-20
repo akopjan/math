@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityPolynomials
-import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericityPolynomials
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffineSubdivisionDeterminant
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

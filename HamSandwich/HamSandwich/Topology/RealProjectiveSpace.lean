@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
-import HamSandwich.SphereOddDegree.RealProjectiveSpaceInclusion
-import HamSandwich.SphereOddDegree.Covering
+module
+
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+public import HamSandwich.SphereOddDegree.RealProjectiveSpaceInclusion
+public import HamSandwich.SphereOddDegree.Covering
+
+@[expose] public section
 
 /-!
 # Real projective space

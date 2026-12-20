@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRelativeMesh
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarComposeDescribed
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackIteratedAffinePullback
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRelativeMesh
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarComposeDescribed
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

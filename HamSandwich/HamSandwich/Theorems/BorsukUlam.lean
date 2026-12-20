@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.BorsukUlam
+module
+
+public import HamSandwich.SphereOddDegree.BorsukUlam
+
+@[expose] public section
 
 /-!
 # Borsuk-Ulam theorem

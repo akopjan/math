@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitney
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitney
+
+@[expose] public section
 
 /-!
 # Cochain-level singular cup product (Alexander–Whitney formula)

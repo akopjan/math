@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremUnconditional
+module
+
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremUnconditional
+
+@[expose] public section
 
 /-!
 # Odd Degree Theorem

@@ -1,4 +1,8 @@
-import SoberonConvexBody.ShellBounds
+module
+
+public import SoberonConvexBody.ShellBounds
+
+@[expose] public section
 
 /-!
 # Quadratic stability of the radial shell

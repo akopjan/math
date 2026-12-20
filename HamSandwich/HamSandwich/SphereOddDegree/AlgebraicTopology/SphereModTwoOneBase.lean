@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereHomologyS1BaseMV
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mod-two Mayer–Vietoris base case: `H₁(S¹; F₂) ≅ F₂`

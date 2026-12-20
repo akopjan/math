@@ -1,5 +1,9 @@
-import Mathlib
-import HumanVerification.EqualAreaEqualPerimeterPartitionWrapper
+module
+
+public import Mathlib
+public import HumanVerification.EqualAreaEqualPerimeterPartitionWrapper
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericPerturbation
-import Mathlib.Topology.UniformSpace.HeineCantor
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismGenericPerturbation
+public import Mathlib.Topology.UniformSpace.HeineCantor
+
+@[expose] public section
 
 /-!
 # Quantitative zero-free margin after staircase refinement

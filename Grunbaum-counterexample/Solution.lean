@@ -1,4 +1,8 @@
-import SoberonConvexBody.ComparatorBridge
+module
+
+public import SoberonConvexBody.ComparatorBridge
+
+@[expose] public section
 
 /-!
 # Proved solution

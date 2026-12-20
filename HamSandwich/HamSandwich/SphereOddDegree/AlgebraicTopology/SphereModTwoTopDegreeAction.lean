@@ -1,13 +1,17 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2IntegralDegreeAction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.ConstructModTwoTopClassComparison
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopGeneratorData
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoCoeffBridge
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoBockstein
-import HamSandwich.SphereOddDegree.TopCatBridge
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2IntegralDegreeAction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch2CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.ConstructModTwoTopClassComparison
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopGeneratorData
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoCoeffBridge
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoBockstein
+public import HamSandwich.SphereOddDegree.TopCatBridge
+
+@[expose] public section
 
 /-!
 # Prompt 05: degree action on the sphere mod-two top class

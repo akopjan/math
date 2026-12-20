@@ -1,4 +1,8 @@
-import SoberonConvexBody.GeometryCore
+module
+
+public import SoberonConvexBody.GeometryCore
+
+@[expose] public section
 
 /-!
 # Polar integration for an arbitrary measurable radial region

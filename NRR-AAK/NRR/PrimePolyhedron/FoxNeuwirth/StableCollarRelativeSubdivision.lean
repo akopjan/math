@@ -1,7 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarExistenceAudit
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarGenericity
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableCollarExistenceAudit
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarGenericity
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+
+@[expose] public section
 
 /-!
 # Relative subdivision cobordisms for stable endpoint counts

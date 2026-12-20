@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheorem
-import HamSandwich.SphereOddDegree.Final.FinalAssumptionAliases
+module
+
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheorem
+public import HamSandwich.SphereOddDegree.Final.FinalAssumptionAliases
+
+@[expose] public section
 
 /-!
 # Canonical-degree form of the conditional odd-degree theorem

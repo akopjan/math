@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.Orientation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.Orientation
+
+@[expose] public section
 
 /-!
 # Oriented Fox--Neuwirth facet incidences

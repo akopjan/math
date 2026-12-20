@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SmallSimplices
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallSimplices
+
+@[expose] public section
 
 /-!
 # The subcomplex of `𝒰`-small singular chains

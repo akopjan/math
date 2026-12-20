@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.Backports.StdSimplexOne
-import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
-import NRR.OddSphereDegree.AlgebraicTopology.PrismOperator
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.Backports.StdSimplexOne
+public import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
+public import NRR.OddSphereDegree.AlgebraicTopology.PrismOperator
+
+@[expose] public section
 
 /-!
 # Combinatorial simplicial homotopy from a topological homotopy (prism, link L4)

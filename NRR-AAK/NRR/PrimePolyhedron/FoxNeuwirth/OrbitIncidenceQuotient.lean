@@ -1,6 +1,11 @@
-import Mathlib.GroupTheory.GroupAction.Basic
-import Mathlib.GroupTheory.GroupAction.Quotient
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
+module
+
+public import Mathlib.GroupTheory.GroupAction.Basic
+public import Mathlib.GroupTheory.GroupAction.Quotient
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

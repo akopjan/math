@@ -1,6 +1,11 @@
-import NRR.Geometry.ConvexBody.WidthContinuity
-import NRR.Geometry.ConvexBody.WidthIdentities
-import NRR.Geometry.ConvexBody.SupportFunctionParametric
+module
+
+public import NRR.Geometry.ConvexBody.WidthContinuity
+public import NRR.Geometry.ConvexBody.WidthIdentities
+public import NRR.Geometry.ConvexBody.SupportFunctionParametric
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

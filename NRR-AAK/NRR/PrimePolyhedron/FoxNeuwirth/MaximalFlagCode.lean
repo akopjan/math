@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
-import NRR.OddSphereDegree.AlgebraicTopology.PermSignAdjacentSwap
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
+public import NRR.OddSphereDegree.AlgebraicTopology.PermSignAdjacentSwap
+
+@[expose] public section
 
 /-!
 # Explicit codes and internal pairings for maximal Fox--Neuwirth flags

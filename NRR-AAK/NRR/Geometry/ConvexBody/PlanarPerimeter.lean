@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.PlanarCircle
+module
+
+public import NRR.Geometry.ConvexBody.PlanarCircle
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — the planar Cauchy perimeter

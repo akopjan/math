@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.RPnCohomologyRingModel
-import NRR.OddSphereDegree.RPnTopClassAlphaPower
-import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+module
+
+public import NRR.OddSphereDegree.RPnCohomologyRingModel
+public import NRR.OddSphereDegree.RPnTopClassAlphaPower
+public import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+
+@[expose] public section
 
 /-!
 # Bridge from RP singular cohomology to the truncated polynomial model

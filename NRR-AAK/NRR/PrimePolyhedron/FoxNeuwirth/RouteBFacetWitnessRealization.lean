@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSelectedVectorBlock
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSelectedVectorBlock
+
+@[expose] public section
 
 /-!
 # Realizing local facet witnesses with frozen boundary parameters

@@ -1,7 +1,11 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
-import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
-import HamSandwich.SphereOddDegree.RPnRelativeCohomologyOneCell
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingModel
+public import HamSandwich.SphereOddDegree.RPnRelativeCohomologyOneCell
+
+@[expose] public section
 
 /-!
 # Cellular cochain complex model for `RPⁿ` over `F₂`

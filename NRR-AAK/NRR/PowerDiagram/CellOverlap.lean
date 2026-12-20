@@ -1,8 +1,12 @@
-import Mathlib
-import NRR.PowerDiagram.Defs
-import NRR.PowerDiagram.CellAlgebra
-import NRR.PowerDiagram.CellGeometry
-import NRR.HalfSpace
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.Defs
+public import NRR.PowerDiagram.CellAlgebra
+public import NRR.PowerDiagram.CellGeometry
+public import NRR.HalfSpace
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.CellOverlap` — null overlap of distinct power cells

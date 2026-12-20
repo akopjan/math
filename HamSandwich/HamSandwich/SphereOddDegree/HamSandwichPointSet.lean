@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.HamSandwich
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.HamSandwich
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The ham sandwich theorem for finite point sets in `ℝ^{n+1}`

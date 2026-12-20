@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvarianceWrappers
-import NRR.OddSphereDegree.AlgebraicTopology.PrismOperator
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvarianceWrappers
+public import NRR.OddSphereDegree.AlgebraicTopology.PrismOperator
+
+@[expose] public section
 
 /-!
 # Singular-homology homotopy invariance from a prism operator

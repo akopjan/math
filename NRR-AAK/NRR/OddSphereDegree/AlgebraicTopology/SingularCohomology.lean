@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import Mathlib.Algebra.Homology.Opposite
-import Mathlib.CategoryTheory.Linear.Yoneda
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import Mathlib.Algebra.Homology.Opposite
+public import Mathlib.CategoryTheory.Linear.Yoneda
+
+@[expose] public section
 
 /-!
 # Singular cohomology functor (dualization of the singular chain complex)

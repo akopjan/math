@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.AntipodalDegree
+module
+
+public import NRR.OddSphereDegree.AntipodalDegree
+
+@[expose] public section
 
 /-!
 # Mod-two comparison of integer degree

@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorMultilinear
+module
+
+public import SoberonConvexBody.TensorMultilinear
+
+@[expose] public section
 
 /-!
 # Exact finite parity extraction

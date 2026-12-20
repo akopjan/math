@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackLastVertexCore
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackLastVertexCore
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollar
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

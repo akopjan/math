@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnDeletedNorthDeformation
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnDeletedNorthDeformation
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The affine chart `V = RP^(n+1) \ RP^n ≃ R^(n+1)` and its contractibility

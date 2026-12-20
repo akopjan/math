@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.RealProjectiveSpace
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyToChainHomotopy
+module
+
+public import NRR.OddSphereDegree.RealProjectiveSpace
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyToChainHomotopy
+
+@[expose] public section
 
 /-!
 # Low-dimensional real projective space: `RP⁰`

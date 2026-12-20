@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+
+@[expose] public section
 
 /-!
 # The small-chain complex and its inclusion into singular chains

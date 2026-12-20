@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+public import Mathlib
+
+@[expose] public section
 
 open scoped BigOperators
 open CategoryTheory AlgebraicTopology Limits

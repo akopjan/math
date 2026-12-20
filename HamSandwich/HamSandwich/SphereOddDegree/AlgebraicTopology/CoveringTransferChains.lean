@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringSimplexLift
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringSimplexLift
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularCohomology
+
+@[expose] public section
 
 /-!
 # The mod-2 transfer of the double cover `Sⁿ → RPⁿ` on singular chains

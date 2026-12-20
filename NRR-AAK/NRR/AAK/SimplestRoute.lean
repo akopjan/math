@@ -1,14 +1,18 @@
-import NRR.Multivalued.Separator.ObstructionValue
-import NRR.PrimePolyhedron.FoxNeuwirth.FacetShuffleEquiv
-import NRR.PrimePolyhedron.FoxNeuwirth.TopIncidenceComplex
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
-import NRR.PrimeRefinement
-import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagSubdivision
-import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagCode
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagBridge
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+module
+
+public import NRR.Multivalued.Separator.ObstructionValue
+public import NRR.PrimePolyhedron.FoxNeuwirth.FacetShuffleEquiv
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopIncidenceComplex
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
+public import NRR.PrimeRefinement
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagSubdivision
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagCode
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagBridge
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+
+@[expose] public section
 
 /-!
 # AAK simplest route

@@ -1,6 +1,10 @@
-import HumanVerification.InternalModel
-import NRR.Geometry.ConvexBody.PlanarPerimeterMonotonicity
-import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
+module
+
+public import HumanVerification.InternalModel
+public import NRR.Geometry.ConvexBody.PlanarPerimeterMonotonicity
+public import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
+
+@[expose] public section
 
 /-!
 # Cauchy–Crofton bridge: basic set-up

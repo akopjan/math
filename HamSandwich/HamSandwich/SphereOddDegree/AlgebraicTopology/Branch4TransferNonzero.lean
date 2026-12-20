@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferTopClass
-import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferTopClass
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Branch 4 — Transfer nonzero from the cell model (Prompt 54)

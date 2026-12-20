@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.BodySpace.BoundaryNull
-import NRR.BodySpace.MembershipStability
+module
+
+public import Mathlib
+public import NRR.BodySpace.BoundaryNull
+public import NRR.BodySpace.MembershipStability
+
+@[expose] public section
 
 /-!
 # Continuity of the area functional on `NRR.ConvexSubbody`

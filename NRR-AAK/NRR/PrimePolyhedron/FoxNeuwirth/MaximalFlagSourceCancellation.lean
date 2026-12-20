@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagBridge
-import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagBridge
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagTerminalCancellation
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricFiniteCancellation
+
+@[expose] public section
 
 /-!
 # Source-sum cancellation for maximal Fox--Neuwirth flags

@@ -1,7 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionCharts
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
-import NRR.PrimePolyhedron.FoxNeuwirth.AffinePrismObstruction
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionCharts
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceAffineOrbitCount
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffinePrismObstruction
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+
+@[expose] public section
 
 /-!
 # Affine maps on iterated subdivisions of the Fox--Neuwirth cycle

@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AntipodalDegree
+module
+
+public import HamSandwich.SphereOddDegree.AntipodalDegree
+
+@[expose] public section
 
 /-!
 # Mod-two comparison of the integer degree

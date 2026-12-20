@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCells
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointFaceRefinement
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCells
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointFaceRefinement
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

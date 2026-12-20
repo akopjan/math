@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCellularDiagonal
-import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCellularDiagonal
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureConstruction
+
+@[expose] public section
 
 /-!
 # Branch 3 Prompt 44 — the singular ⌣ cellular cup comparison on generators for `RPⁿ`

@@ -1,4 +1,9 @@
-import NRR.PrimeModel.BoundaryOrthants
+module
+
+public import NRR.PrimeModel.BoundaryOrthants
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

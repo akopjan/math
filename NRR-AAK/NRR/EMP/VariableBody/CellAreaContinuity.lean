@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.EMP.VariableBody.Basic
-import NRR.EMP.VariableBody.IndicatorStability
+module
+
+public import Mathlib
+public import NRR.EMP.VariableBody.Basic
+public import NRR.EMP.VariableBody.IndicatorStability
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.CellAreaContinuity` — joint continuity of cell area

@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.ActualRPAlpha
+module
+
+public import HamSandwich.SphereOddDegree.ActualRPAlpha
+
+@[expose] public section
 
 /-!
 # Identifying the Gysin/Smith degree-one class with `actualRPAlpha`

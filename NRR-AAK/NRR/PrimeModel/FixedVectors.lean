@@ -1,4 +1,8 @@
-import NRR.PrimeModel.Actions
+module
+
+public import NRR.PrimeModel.Actions
+
+@[expose] public section
 
 /-!
 # Fixed-vector rigidity

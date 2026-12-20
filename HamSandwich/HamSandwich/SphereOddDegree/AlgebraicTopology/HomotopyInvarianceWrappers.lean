@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+
+@[expose] public section
 
 /-!
 # Chain-homotopy API wrappers toward singular homology homotopy invariance

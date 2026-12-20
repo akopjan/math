@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.PowerDiagram.BodyCells
-import NRR.EMP.NormalizedWeightSelection
-import NRR.EMP.PowerCellPositiveArea
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.BodyCells
+public import NRR.EMP.NormalizedWeightSelection
+public import NRR.EMP.PowerCellPositiveArea
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.PowerPartitionPieces` — equal‑area power cells as convex bodies

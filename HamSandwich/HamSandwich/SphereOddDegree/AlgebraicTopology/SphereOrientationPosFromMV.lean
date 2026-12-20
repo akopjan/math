@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereSuspensionTowerFromMV
+
+@[expose] public section
 
 /-!
 # Branch 1 finalization: the unconditional `SphereOrientationPos`

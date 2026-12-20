@@ -1,5 +1,9 @@
-import NRR.BodySpace
-import NRR.ConfigurationSpace
+module
+
+public import NRR.BodySpace
+public import NRR.ConfigurationSpace
+
+@[expose] public section
 
 /-!
 # Convex-body interface for variable-body power partitions

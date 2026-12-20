@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.OptimalTransportCore
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.OptimalTransportCore
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.EqualAreaWeightsExistence` — existence of equal‑area power weights

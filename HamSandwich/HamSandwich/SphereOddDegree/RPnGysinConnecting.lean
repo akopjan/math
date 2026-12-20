@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
-import Mathlib.Algebra.Homology.HomologySequence
-import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import Mathlib.Algebra.Exact
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
+public import Mathlib.Algebra.Homology.HomologySequence
+public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import Mathlib.Algebra.Exact
+
+@[expose] public section
 
 /-!
 # The Smith/Gysin connecting map in cohomology for `Sⁿ → RPⁿ`

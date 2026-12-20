@@ -1,8 +1,13 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.EqualAreaWeights
-import NRR.EMP.WeightShift
-import NRR.EMP.EqualAreaWeightsExistence
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.EqualAreaWeights
+public import NRR.EMP.WeightShift
+public import NRR.EMP.EqualAreaWeightsExistence
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

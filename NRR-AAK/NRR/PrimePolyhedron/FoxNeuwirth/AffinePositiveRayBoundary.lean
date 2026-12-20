@@ -1,11 +1,16 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
-import Mathlib.LinearAlgebra.Matrix.Adjugate
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.Matrix.Nondegenerate
-import Mathlib.Order.Interval.Finset.Basic
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexChain
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+public import Mathlib.Order.Interval.Finset.Basic
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fin.Tuple.Basic
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

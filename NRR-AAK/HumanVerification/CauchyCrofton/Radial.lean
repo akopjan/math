@@ -1,4 +1,8 @@
-import HumanVerification.CauchyCrofton.Basic
+module
+
+public import HumanVerification.CauchyCrofton.Basic
+
+@[expose] public section
 
 /-!
 # Radial boundary points of a planar convex body

@@ -1,4 +1,8 @@
-import NRR.Multivalued.SignedInterval
+module
+
+public import NRR.Multivalued.SignedInterval
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.Nice` — nice multivalued functions

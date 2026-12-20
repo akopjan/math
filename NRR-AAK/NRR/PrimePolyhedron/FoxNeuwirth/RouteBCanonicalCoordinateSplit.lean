@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSelectedVectorBlock
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.Logic.Equiv.Set
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSelectedVectorBlock
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.Logic.Equiv.Set
+
+@[expose] public section
 
 /-!
 # Route B: canonical split of the selected local vector block

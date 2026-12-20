@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.RPnCohomologyRingModel
-import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+module
+
+public import NRR.OddSphereDegree.RPnCohomologyRingModel
+public import NRR.OddSphereDegree.AlgebraicTopology.InducedOnRPCohomology
+
+@[expose] public section
 
 /-!
 # Projective top-class and model power API

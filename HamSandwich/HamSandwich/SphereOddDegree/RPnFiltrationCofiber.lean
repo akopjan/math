@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnInclusionCohomology
-import HamSandwich.SphereOddDegree.Hausdorff
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnInclusionCohomology
+public import HamSandwich.SphereOddDegree.Hausdorff
+
+@[expose] public section
 
 /-!
 # The `RPⁿ` filtration, equatorial inclusions, and the cofiber setup

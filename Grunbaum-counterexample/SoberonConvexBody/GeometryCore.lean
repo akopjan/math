@@ -1,8 +1,12 @@
-import Mathlib
-import SoberonConvexBody.Walsh4
-import SoberonConvexBody.Cells
-import SoberonConvexBody.Tensors
-import SoberonConvexBody.FrameGeometry
+module
+
+public import Mathlib
+public import SoberonConvexBody.Walsh4
+public import SoberonConvexBody.Cells
+public import SoberonConvexBody.Tensors
+public import SoberonConvexBody.FrameGeometry
+
+@[expose] public section
 
 /-!
 # Geometric and measure-theoretic reduction

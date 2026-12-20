@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.BodySpace.Basic
+module
+
+public import Mathlib
+public import NRR.BodySpace.Basic
+
+@[expose] public section
 
 /-!
 # Boundary nullity for compact convex subbodies

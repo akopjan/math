@@ -1,5 +1,9 @@
-import SoberonConvexBody.FrameGeometry
-import SoberonConvexBody.TensorZeroAlgebra
+module
+
+public import SoberonConvexBody.FrameGeometry
+public import SoberonConvexBody.TensorZeroAlgebra
+
+@[expose] public section
 
 #print axioms SoberonConvexBody.Tensors.signAverage4_high123
 #print axioms SoberonConvexBody.Tensors.signAverage4_high0123

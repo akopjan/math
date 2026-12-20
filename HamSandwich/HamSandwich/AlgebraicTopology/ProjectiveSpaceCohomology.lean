@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.ConstructRPAlpha
-import HamSandwich.SphereOddDegree.ActualRPAlpha
-import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
-import HamSandwich.SphereOddDegree.RPnCohomologyDimensionVanishing
+module
+
+public import HamSandwich.SphereOddDegree.ConstructRPAlpha
+public import HamSandwich.SphereOddDegree.ActualRPAlpha
+public import HamSandwich.SphereOddDegree.RPAlphaEqualsModelGenerator
+public import HamSandwich.SphereOddDegree.RPnCohomologyDimensionVanishing
+
+@[expose] public section
 
 /-!
 # Cohomology of real projective space

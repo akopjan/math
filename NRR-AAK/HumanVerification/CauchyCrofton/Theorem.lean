@@ -1,7 +1,11 @@
-import HumanVerification.CauchyCrofton.PolygonCauchy
-import HumanVerification.CauchyCrofton.PolygonApproximation
-import HumanVerification.CauchyCrofton.HausdorffMonotonicity
-import HumanVerification.CauchyCroftonStatement
+module
+
+public import HumanVerification.CauchyCrofton.PolygonCauchy
+public import HumanVerification.CauchyCrofton.PolygonApproximation
+public import HumanVerification.CauchyCrofton.HausdorffMonotonicity
+public import HumanVerification.CauchyCroftonStatement
+
+@[expose] public section
 
 /-!
 # The Cauchy–Crofton bridge

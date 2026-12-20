@@ -1,5 +1,9 @@
-import Mathlib
-import SoberonConvexBody.WulffVolume
+module
+
+public import Mathlib
+public import SoberonConvexBody.WulffVolume
+
+@[expose] public section
 
 /-!
 # Comparing Soberon's exact radial model with the linear radial model

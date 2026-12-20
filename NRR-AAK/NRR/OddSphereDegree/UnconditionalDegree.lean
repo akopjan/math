@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.ModTwoDegreeComparison
-import NRR.OddSphereDegree.SphereTopHomologyReduction
+module
+
+public import NRR.OddSphereDegree.ModTwoDegreeComparison
+public import NRR.OddSphereDegree.SphereTopHomologyReduction
+
+@[expose] public section
 
 /-!
 # Bundled sphere degree setup

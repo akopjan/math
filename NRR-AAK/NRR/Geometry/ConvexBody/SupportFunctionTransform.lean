@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.SupportFunctionBasic
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunctionBasic
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — support-function transformation API

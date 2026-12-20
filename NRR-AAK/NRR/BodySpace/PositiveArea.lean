@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.BodySpace.Compactness
-import NRR.BodySpace.AreaContinuity
-import NRR.Geometry.ConvexBody.PositiveAreaInterior
+module
+
+public import Mathlib
+public import NRR.BodySpace.Compactness
+public import NRR.BodySpace.AreaContinuity
+public import NRR.Geometry.ConvexBody.PositiveAreaInterior
+
+@[expose] public section
 
 /-!
 # `NRR.BodySpace` — lower-area subspace and the positive-area solid bridge

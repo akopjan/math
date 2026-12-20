@@ -1,5 +1,9 @@
-import NRR.EMP.PartitionFromPowerDiagram
-import NRR.Partition.PerimeterVector
+module
+
+public import NRR.EMP.PartitionFromPowerDiagram
+public import NRR.Partition.PerimeterVector
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.PowerPartitionPerimeter` — perimeter vector of the canonical power partition

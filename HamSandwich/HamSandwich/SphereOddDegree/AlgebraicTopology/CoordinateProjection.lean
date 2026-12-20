@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SubordinateChains
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SubordinateChains
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Coordinate "keep" projections on singular chains

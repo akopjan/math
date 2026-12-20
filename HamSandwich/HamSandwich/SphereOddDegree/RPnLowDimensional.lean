@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+module
+
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+
+@[expose] public section
 
 /-!
 # Low-dimensional real projective space: `RP⁰`

@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteB
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFrozenSupportGeometry
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarRouteB
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFrozenSupportGeometry
+
+@[expose] public section
 
 /-!
 # Geometric Route B inputs for the affine-pullback full collar

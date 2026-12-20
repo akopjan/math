@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.HamSandwich
-import HamSandwich.SphereOddDegree.HamSandwichPointSet
+module
+
+public import HamSandwich.SphereOddDegree.HamSandwich
+public import HamSandwich.SphereOddDegree.HamSandwichPointSet
+
+@[expose] public section
 
 /-!
 # Ham-Sandwich theorems

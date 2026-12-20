@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoveringTransferHomology
+
+@[expose] public section
 
 /-!
 # Naturality of the double-cover transfer for odd self-maps

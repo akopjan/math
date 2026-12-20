@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.RPnGysinConnecting
+module
+
+public import HamSandwich.SphereOddDegree.RPnGysinConnecting
+
+@[expose] public section
 
 /-!
 # Injectivity of the Smith/Gysin connecting map in degrees below `n`

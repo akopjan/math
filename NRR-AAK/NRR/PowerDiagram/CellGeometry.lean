@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.PowerDiagram.Defs
-import NRR.PowerDiagram.CellAlgebra
-import NRR.HalfSpace
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.Defs
+public import NRR.PowerDiagram.CellAlgebra
+public import NRR.HalfSpace
+
+@[expose] public section
 
 /-!
 # Geometry of power cells

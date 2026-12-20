@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyAboveDimension
-import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
-import HamSandwich.SphereOddDegree.Hausdorff
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyAboveDimension
+public import HamSandwich.SphereOddDegree.RPnFiltrationCofiber
+public import HamSandwich.SphereOddDegree.Hausdorff
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The affine two-set cover of `RP (n+1)`

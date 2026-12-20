@@ -1,9 +1,14 @@
-import Mathlib.Topology.MetricSpace.Pseudo.Pi
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
-import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
-import NRR.PrimePolyhedron.FoxNeuwirth.RegularApproximationStability
+module
+
+public import Mathlib.Topology.MetricSpace.Pseudo.Pi
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpointsCore
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrismEndpoints
+public import NRR.PrimePolyhedron.FoxNeuwirth.ExplicitAffineRelativeCollarStokes
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismSubdivisionMargin
+public import NRR.PrimePolyhedron.FoxNeuwirth.RegularApproximationStability
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

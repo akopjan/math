@@ -1,4 +1,8 @@
-import HumanVerification.CauchyCrofton.CyclicPolygon
+module
+
+public import HumanVerification.CauchyCrofton.CyclicPolygon
+
+@[expose] public section
 
 /-!
 # Hausdorff perimeter of an inscribed cyclic polygon

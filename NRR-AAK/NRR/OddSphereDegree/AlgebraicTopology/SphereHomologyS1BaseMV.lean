@@ -1,7 +1,12 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SphereHomologyMVStep
-import NRR.OddSphereDegree.AlgebraicTopology.SingularH0PathConnected
-import NRR.OddSphereDegree.AlgebraicTopology.MayerVietoris
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SphereHomologyMVStep
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularH0PathConnected
+public import NRR.OddSphereDegree.AlgebraicTopology.MayerVietoris
+public import Mathlib
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

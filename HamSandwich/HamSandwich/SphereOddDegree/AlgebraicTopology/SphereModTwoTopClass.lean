@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoOneBase
-import HamSandwich.SphereOddDegree.SphereModelTransport
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.SphereModTwoHomologyVanishing
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoOneBase
+public import HamSandwich.SphereOddDegree.SphereModelTransport
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mod-two top homology class of the sphere (Branch 2 construction)

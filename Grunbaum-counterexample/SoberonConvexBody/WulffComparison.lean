@@ -1,5 +1,9 @@
-import Mathlib
-import SoberonConvexBody.Geometry
+module
+
+public import Mathlib
+public import SoberonConvexBody.Geometry
+
+@[expose] public section
 
 /-!
 # Quantitative comparison of the Wulff body with its radial first-order model

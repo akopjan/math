@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.DoubleCoverClass
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import NRR.OddSphereDegree.DoubleCoverClass
+public import Mathlib.Analysis.Normed.Module.Connected
+
+@[expose] public section
 
 /-!
 # Nontriviality of the monodromy classifying character of the double cover

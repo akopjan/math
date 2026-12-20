@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+
+@[expose] public section
 
 /-!
 # Branch 2 Prompt 04 — Integral degree action on the chosen top generator

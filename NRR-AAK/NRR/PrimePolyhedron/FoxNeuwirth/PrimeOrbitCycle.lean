@@ -1,7 +1,12 @@
-import Mathlib.GroupTheory.SpecificGroups.Alternating
-import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagEncodingStepTwo
-import NRR.PrimePolyhedron.FoxNeuwirth.OrbitIncidenceQuotient
-import NRR.PrimePolyhedron.FoxNeuwirth.OrbitRepresentatives
+module
+
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import NRR.PrimePolyhedron.FoxNeuwirth.MaximalFlagEncodingStepTwo
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrbitIncidenceQuotient
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrbitRepresentatives
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

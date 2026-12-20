@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
-import HamSandwich.SphereOddDegree.BallBoundaryLES
+module
+
+public import HamSandwich.SphereOddDegree.SphereTopHomologyReduction
+public import HamSandwich.SphereOddDegree.BallBoundaryLES
+
+@[expose] public section
 
 /-!
 # Transport of sphere top-homology between sphere models

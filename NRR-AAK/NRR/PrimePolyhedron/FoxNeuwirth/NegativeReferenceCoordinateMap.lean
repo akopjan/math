@@ -1,4 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.PositiveReferenceCoordinateMap
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.PositiveReferenceCoordinateMap
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

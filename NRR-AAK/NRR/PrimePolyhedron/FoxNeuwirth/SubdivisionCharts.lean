@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
-import NRR.PrimePolyhedron.FiniteCells
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.OrderComplexRealization
+public import NRR.PrimePolyhedron.FiniteCells
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+
+@[expose] public section
 
 /-!
 # Barycentric subdivision charts for the Fox--Neuwirth order complex

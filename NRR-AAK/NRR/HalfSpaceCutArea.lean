@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.Geometry.ConvexBody.HalfspaceCut
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.Geometry.ConvexBody.HalfspaceCut
+
+@[expose] public section
 
 /-!
 # `NRR.HalfSpaceCutArea` — area of fixed-normal halfspace cuts

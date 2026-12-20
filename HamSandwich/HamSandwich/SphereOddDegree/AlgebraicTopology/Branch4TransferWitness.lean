@@ -1,7 +1,11 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonzero
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
-import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferNonzero
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNonzero
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferAssembly
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Branch 4 — Construct `TopHomologyTransferNonzeroWitness` (Prompt 55)

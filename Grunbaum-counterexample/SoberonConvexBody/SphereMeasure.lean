@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorDefs
+module
+
+public import SoberonConvexBody.TensorDefs
+
+@[expose] public section
 
 /-!
 # Rotations and null coordinate sections of the unit sphere

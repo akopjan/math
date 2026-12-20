@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyToChainHomotopy
+
+@[expose] public section
 
 /-!
 # Singular homology functor API (specialization layer)

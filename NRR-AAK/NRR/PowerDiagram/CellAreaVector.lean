@@ -1,8 +1,12 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.PowerDiagram.BodyCells
-import NRR.PowerDiagram.BodyCellPartition
-import NRR.PowerDiagram.CellAreaContinuityWeights
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.PowerDiagram.BodyCells
+public import NRR.PowerDiagram.BodyCellPartition
+public import NRR.PowerDiagram.CellAreaContinuityWeights
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.CellAreaVector` — the restricted power‑cell area vector

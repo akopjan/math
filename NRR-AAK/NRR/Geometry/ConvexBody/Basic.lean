@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — bundled compact convex bodies with nonempty interior

@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopDegreeAction
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereModTwoTopDegreeAction
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 06 — Assemble `ModTwoTopClassComparison` unconditionally

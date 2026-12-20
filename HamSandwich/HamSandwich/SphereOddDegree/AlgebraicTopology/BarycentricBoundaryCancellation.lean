@@ -1,10 +1,14 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionOperator
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineInternalSwapFace
-import HamSandwich.SphereOddDegree.AlgebraicTopology.PermSignAdjacentSwap
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineLastFaceIdentity
-import HamSandwich.SphereOddDegree.AlgebraicTopology.PermSignLastFaceFinished
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricFiniteCancellation
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionOperator
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineInternalSwapFace
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.PermSignAdjacentSwap
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AffineLastFaceIdentity
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.PermSignLastFaceFinished
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricFiniteCancellation
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Generator-level barycentric boundary cancellation `∂ (sd σ) = sd (∂ σ)`

@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionCylinderCombinatorics
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrism
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismAffine
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionCylinderCombinatorics
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeCollarMiddlePrism
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismAffine
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false

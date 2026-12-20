@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+
+@[expose] public section
 
 /-!
 # Prime-equivariant coordinate maps

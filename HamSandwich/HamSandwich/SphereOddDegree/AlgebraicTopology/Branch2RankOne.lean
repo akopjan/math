@@ -1,6 +1,10 @@
-import Mathlib.Algebra.Module.Basic
-import Mathlib.Algebra.Module.ZMod
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+module
+
+public import Mathlib.Algebra.Module.Basic
+public import Mathlib.Algebra.Module.ZMod
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+
+@[expose] public section
 
 /-!
 # Branch 2 Prompt 03 — Rank-one `ZMod 2` module action lemma

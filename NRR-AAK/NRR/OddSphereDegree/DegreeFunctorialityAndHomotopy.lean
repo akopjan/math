@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.DegreeAPIStrengthening
+module
+
+public import NRR.OddSphereDegree.DegreeAPIStrengthening
+
+@[expose] public section
 
 /-!
 # Degree functoriality and homotopy invariance (consolidation layer)

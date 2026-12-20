@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
-import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-import Mathlib.Algebra.Homology.HomologySequence
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
+public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.Algebra.Homology.HomologySequence
+
+@[expose] public section
 
 /-!
 # The mod-2 Smith short exact sequence of the double cover `Sⁿ → RPⁿ`

@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceCoordinateLift
-import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ReferenceCoordinateLift
+public import NRR.PrimePolyhedron.FoxNeuwirth.RefinedAffineMap
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

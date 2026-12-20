@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.DegreeAPIStrengthening
+module
+
+public import HamSandwich.SphereOddDegree.DegreeAPIStrengthening
+
+@[expose] public section
 
 /-!
 # Degree functoriality and homotopy invariance (consolidation layer)

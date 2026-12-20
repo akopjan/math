@@ -1,5 +1,10 @@
-import Mathlib
-import NRR.HalfSpace
+module
+
+public import Mathlib
+public import NRR.HalfSpace
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

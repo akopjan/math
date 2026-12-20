@@ -1,8 +1,12 @@
-import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
-import HamSandwich.SphereOddDegree.ConstructRPAlpha
-import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.LinearAlgebra.Basis.Basic
+module
+
+public import HamSandwich.SphereOddDegree.RPnCohomologyRingBridge
+public import HamSandwich.SphereOddDegree.ConstructRPAlpha
+public import HamSandwich.SphereOddDegree.RPnAdditiveCohomology
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.Basis.Basic
+
+@[expose] public section
 
 /-!
 # Identifying the cup-product generator of `RPⁿ`: actual `rpAlpha` and its powers

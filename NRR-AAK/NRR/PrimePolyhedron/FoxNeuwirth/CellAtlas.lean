@@ -1,4 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.TopCellModel
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopCellModel
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

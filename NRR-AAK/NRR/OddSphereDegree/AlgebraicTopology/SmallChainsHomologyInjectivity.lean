@@ -1,9 +1,13 @@
-import Mathlib
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionHomotopySmall
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+module
+
+public import Mathlib
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainComplex
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionHomotopySmall
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChainsHomologySurjectivity
+
+@[expose] public section
 
 open CategoryTheory Limits AlgebraicTopology
 open SphereOddDegree.AffineBarycentricSubdivision

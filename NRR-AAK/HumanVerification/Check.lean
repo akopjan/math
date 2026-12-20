@@ -1,4 +1,8 @@
-import HumanVerification.Main
+module
+
+public import HumanVerification.Main
+
+@[expose] public section
 
 #check HumanVerification.ConvexFigure
 #check HumanVerification.ConvexFigure.area

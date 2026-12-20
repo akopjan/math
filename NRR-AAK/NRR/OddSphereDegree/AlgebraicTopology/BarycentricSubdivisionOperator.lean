@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
-import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
-import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.AffineBarycentricSubdivision
+public import NRR.OddSphereDegree.AlgebraicTopology.CupProduct
+public import NRR.OddSphereDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # Degree-wise barycentric subdivision operator on singular chains

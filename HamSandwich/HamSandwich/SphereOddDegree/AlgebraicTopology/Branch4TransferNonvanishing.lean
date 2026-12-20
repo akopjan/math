@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferWitness
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4RPnTopClassTransfer
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4TransferWitness
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Branch4RPnTopClassTransfer
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 08 Lean patch: prove nonvanishing of the RP^n top-class transfer to the sphere

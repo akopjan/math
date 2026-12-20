@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.H1ClassifierZMod2
+
+@[expose] public section
 
 /-!
 # Naturality and bijectivity of the Kronecker classifier over `F₂`

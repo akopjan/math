@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackAffinePullbackDescent
-import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EndpointStackAffinePullbackDescent
+public import NRR.PrimePolyhedron.FoxNeuwirth.StablePatchedHomotopyBoundary
+
+@[expose] public section
 
 /-!
 # Compatible refined-chart maps and PL-ended homotopies

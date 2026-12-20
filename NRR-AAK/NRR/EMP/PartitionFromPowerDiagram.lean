@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.Partition.ConvexPartition
-import NRR.PowerDiagram.BodyCellPartition
-import NRR.EMP.PowerPartitionPieces
+module
+
+public import Mathlib
+public import NRR.Partition.ConvexPartition
+public import NRR.PowerDiagram.BodyCellPartition
+public import NRR.EMP.PowerPartitionPieces
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.PartitionFromPowerDiagram` — the canonical equal‑area power partition

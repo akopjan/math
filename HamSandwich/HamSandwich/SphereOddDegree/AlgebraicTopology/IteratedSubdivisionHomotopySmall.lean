@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.IteratedSubdivisionSmallChains
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Smallness/carrier control of the subdivision homotopy terms

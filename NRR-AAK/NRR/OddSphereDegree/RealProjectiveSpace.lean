@@ -1,4 +1,8 @@
-import NRR.OddSphereDegree.Antipodal
+module
+
+public import NRR.OddSphereDegree.Antipodal
+
+@[expose] public section
 
 /-!
 # Real projective space as an antipodal quotient

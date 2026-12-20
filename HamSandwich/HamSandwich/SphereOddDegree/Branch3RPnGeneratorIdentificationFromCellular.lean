@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnGeneratorIdentification
-import HamSandwich.SphereOddDegree.RPnCupProductStructureFinal
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnGeneratorIdentification
+public import HamSandwich.SphereOddDegree.RPnCupProductStructureFinal
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Branch 3 generator identification from the additive cellular datum alone (Prompt 03)

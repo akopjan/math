@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.BodySpace.Topology
+module
+
+public import Mathlib
+public import NRR.BodySpace.Topology
+
+@[expose] public section
 
 /-!
 # Closedness of convexity in the Hausdorff hyperspace

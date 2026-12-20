@@ -1,5 +1,10 @@
-import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
-import Mathlib.Topology.MetricSpace.Pseudo.Defs
+module
+
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

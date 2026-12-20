@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.PowerDiagram.BodyCells
-import NRR.PowerDiagram.CellAlgebra
-import NRR.Geometry.HalfspaceFiniteIntersectionAreaContinuity
+module
+
+public import Mathlib
+public import NRR.PowerDiagram.BodyCells
+public import NRR.PowerDiagram.CellAlgebra
+public import NRR.Geometry.HalfspaceFiniteIntersectionAreaContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.PowerDiagram.CellAreaContinuityWeights`

@@ -1,4 +1,8 @@
-import NRR.AAK.MainTheoremAffinePullback
+module
+
+public import NRR.AAK.MainTheoremAffinePullback
+
+@[expose] public section
 
 /-!
 # NRR

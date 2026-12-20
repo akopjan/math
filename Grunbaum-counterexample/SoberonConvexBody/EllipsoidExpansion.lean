@@ -1,7 +1,11 @@
-import Mathlib
-import SoberonConvexBody.NearIdentity
-import SoberonConvexBody.EllipsoidScalar
-import SoberonConvexBody.SphereQuadratic
+module
+
+public import Mathlib
+public import SoberonConvexBody.NearIdentity
+public import SoberonConvexBody.EllipsoidScalar
+public import SoberonConvexBody.SphereQuadratic
+
+@[expose] public section
 
 /-!
 # A uniform quadratic radial expansion for an affine image of the unit ball

@@ -1,5 +1,9 @@
-import Mathlib
-import NRR.PrimeModel
+module
+
+public import Mathlib
+public import NRR.PrimeModel
+
+@[expose] public section
 
 /-!
 # Finite polyhedral cell data

@@ -1,4 +1,8 @@
-import SoberonConvexBody.BallReflection
+module
+
+public import SoberonConvexBody.BallReflection
+
+@[expose] public section
 
 /-!
 # Compact localization of small low Walsh coefficients

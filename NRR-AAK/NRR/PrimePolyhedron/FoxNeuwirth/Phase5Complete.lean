@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.CellAtlas
-import NRR.PrimePolyhedron.FoxNeuwirth.PrimeBoundary
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.CellAtlas
+public import NRR.PrimePolyhedron.FoxNeuwirth.PrimeBoundary
+
+@[expose] public section
 
 /-!
 # Fox–Neuwirth prime configuration model

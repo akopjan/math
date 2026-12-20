@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainMap
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionHomotopyFormula
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Barycentric subdivision is chain-homotopic to the identity

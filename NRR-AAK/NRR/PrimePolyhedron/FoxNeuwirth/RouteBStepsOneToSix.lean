@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFullBadSetNullity
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFullBadSetNullity
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBSmallGenericPerturbation
+
+@[expose] public section
 
 /-!
 # Route B, Steps 1--6

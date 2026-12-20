@@ -1,6 +1,11 @@
-import HamSandwich.Theorems.OddDegree
-import HamSandwich.Theorems.BorsukUlam
-import HamSandwich.Theorems.HamSandwich
+module
+
+public import HamSandwich.Theorems.OddDegree
+public import HamSandwich.Theorems.BorsukUlam
+public import HamSandwich.Theorems.HamSandwich
+
+@[expose] public section
+
 set_option autoImplicit false
 set_option warningAsError true
 #check SphereOddDegree.Sphere

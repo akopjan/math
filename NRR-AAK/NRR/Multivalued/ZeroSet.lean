@@ -1,4 +1,8 @@
-import NRR.Multivalued.Nice
+module
+
+public import NRR.Multivalued.Nice
+
+@[expose] public section
 
 /-!
 # `NRR.Multivalued.ZeroSet` — zero sets, fibers, and existence of zeros

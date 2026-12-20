@@ -1,7 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
-import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
-import NRR.PrimeModel.ChildTestMap
-import Mathlib.Topology.Homotopy.Basic
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
+public import NRR.PrimePolyhedron.FoxNeuwirth.CoordinateEquivariance
+public import NRR.PrimeModel.ChildTestMap
+public import Mathlib.Topology.Homotopy.Basic
+
+@[expose] public section
 
 /-!
 # Equivariant zero-free coordinate homotopies

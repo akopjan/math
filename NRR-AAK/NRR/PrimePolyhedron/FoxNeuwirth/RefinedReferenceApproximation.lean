@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantReferenceCoordinateMap
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionZeroFreeApproximation
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantReferenceCoordinateMap
+
+@[expose] public section
 
 /-!
 # Explicit refined approximations at the two reference endpoints

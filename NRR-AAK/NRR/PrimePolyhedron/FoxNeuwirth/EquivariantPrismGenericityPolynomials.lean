@@ -1,7 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismVertexParameters
-import NRR.PrimePolyhedron.FoxNeuwirth.AffinePositiveRayBoundary
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantPrismVertexParameters
+public import NRR.PrimePolyhedron.FoxNeuwirth.AffinePositiveRayBoundary
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
 
 /-!
 # Genericity polynomials for the equivariant refined prism

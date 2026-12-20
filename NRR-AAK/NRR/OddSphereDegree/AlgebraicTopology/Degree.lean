@@ -1,7 +1,11 @@
-import NRR.OddSphereDegree.TopCatBridge
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
-import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import NRR.OddSphereDegree.TopCatBridge
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyFunctorAPI
+public import NRR.OddSphereDegree.AlgebraicTopology.HomotopyInvariance
+public import Mathlib.LinearAlgebra.Determinant
+
+@[expose] public section
 
 /-!
 # Topological degree relative to a sphere orientation

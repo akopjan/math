@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvarianceWrappers
-import HamSandwich.SphereOddDegree.AlgebraicTopology.PrismOperator
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.HomotopyInvarianceWrappers
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.PrismOperator
+
+@[expose] public section
 
 /-!
 # Homotopy invariance of singular homology — conditional packaging

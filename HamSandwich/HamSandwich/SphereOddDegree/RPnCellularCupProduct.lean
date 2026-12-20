@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCellularCochain
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCellularCochain
+
+@[expose] public section
 
 /-!
 # The model-side cellular cup product of `RPⁿ` over `F₂ = ZMod 2`

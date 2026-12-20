@@ -1,6 +1,10 @@
-import Mathlib
-import SoberonConvexBody.SupportExpansion
-import SoberonConvexBody.Cells
+module
+
+public import Mathlib
+public import SoberonConvexBody.SupportExpansion
+public import SoberonConvexBody.Cells
+
+@[expose] public section
 
 noncomputable section
 

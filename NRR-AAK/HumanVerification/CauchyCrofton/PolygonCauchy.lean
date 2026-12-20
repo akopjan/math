@@ -1,5 +1,9 @@
-import HumanVerification.CauchyCrofton.PolygonHausdorff
-import HumanVerification.CauchyCrofton.CyclicSum
+module
+
+public import HumanVerification.CauchyCrofton.PolygonHausdorff
+public import HumanVerification.CauchyCrofton.CyclicSum
+
+@[expose] public section
 
 /-!
 # Cauchy perimeter of an inscribed cyclic polygon

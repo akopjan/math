@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
-import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerTopClassAction
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoefficientReduction
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.KroneckerTopClassAction
+
+@[expose] public section
 
 /-!
 # Construction of `ModTwoTopClassComparison e` (Prompt 15)

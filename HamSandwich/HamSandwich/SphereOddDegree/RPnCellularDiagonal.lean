@@ -1,6 +1,10 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCellularCupProduct
-import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCellularCupProduct
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.AlexanderWhitneyChainMap
+
+@[expose] public section
 
 /-!
 # The RPⁿ cellular diagonal coefficient formula

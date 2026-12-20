@@ -1,4 +1,8 @@
-import NRR.PrimeModel.EquivariantMap
+module
+
+public import NRR.PrimeModel.EquivariantMap
+
+@[expose] public section
 
 /-!
 # Abstract compact prime configuration model

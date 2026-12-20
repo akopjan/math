@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
-import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferSurjective
+public import HamSandwich.SphereOddDegree.RPnTopClassTransferNaturality
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+
+@[expose] public section
 
 /-!
 # Assembly of `RPnTopClassTransfer n` (Prompt 09)

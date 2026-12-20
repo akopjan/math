@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.RPnMonodromyFunctional
+module
+
+public import HamSandwich.SphereOddDegree.RPnMonodromyFunctional
+
+@[expose] public section
 
 /-!
 # The actual canonical class `actualRPAlpha n ∈ H¹(RPⁿ; F₂)` and its naturality

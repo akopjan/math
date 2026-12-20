@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
-import HamSandwich.SphereOddDegree.RPnInclusionCohomology
+module
+
+public import HamSandwich.SphereOddDegree.RPnTopClassAlphaPower
+public import HamSandwich.SphereOddDegree.RPnInclusionCohomology
+
+@[expose] public section
 
 /-!
 # Additive mod-two cohomology of `RPⁿ` (cellular computation)

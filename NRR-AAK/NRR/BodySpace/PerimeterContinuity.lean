@@ -1,6 +1,10 @@
-import Mathlib
-import NRR.BodySpace.SupportWidthContinuity
-import NRR.AreaPerimeter
+module
+
+public import Mathlib
+public import NRR.BodySpace.SupportWidthContinuity
+public import NRR.AreaPerimeter
+
+@[expose] public section
 
 /-!
 # `NRR.BodySpace` — perimeter continuity for positive lower area

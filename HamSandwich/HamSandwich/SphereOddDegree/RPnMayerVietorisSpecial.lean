@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.RPnAffineOverlapSphere
-import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.RPnAffineOverlapSphere
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.MayerVietoris
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mayer–Vietoris specialization for the affine cover of `RP (n+1)`

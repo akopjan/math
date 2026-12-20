@@ -1,1 +1,5 @@
-import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplexOne
+module
+
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplexOne
+
+@[expose] public section

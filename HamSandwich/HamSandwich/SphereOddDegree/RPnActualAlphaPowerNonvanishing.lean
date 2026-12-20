@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnCupProductGenerator
-import HamSandwich.SphereOddDegree.FinalOddMapComparison
+module
+
+public import HamSandwich.SphereOddDegree.RPnCupProductGenerator
+public import HamSandwich.SphereOddDegree.FinalOddMapComparison
+
+@[expose] public section
 
 /-!
 # Actual nonvanishing of `αⁿ` in `Hⁿ(RPⁿ; F₂)`, and the simplified final assembly

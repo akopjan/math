@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.CoordinateProjection
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsQuasiIso
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.CoordinateProjection
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SmallChainsQuasiIso
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The singular Mayer–Vietoris short exact sequence for a two-set open cover

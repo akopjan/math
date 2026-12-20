@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.PowerDiagram
-import NRR.EMP.EqualAreaWeights
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.PowerDiagram
+public import NRR.EMP.EqualAreaWeights
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.WeightShift` — additive‑constant shift invariance of power weights

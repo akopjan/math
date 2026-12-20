@@ -1,6 +1,11 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBCanonicalCoordinateSplit
-import Mathlib.Topology.Maps.Proper.Basic
-import Mathlib.MeasureTheory.Measure.Prod
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBCanonicalCoordinateSplit
+public import Mathlib.Topology.Maps.Proper.Basic
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
+
 set_option backward.isDefEq.respectTransparency false
 
 /-!

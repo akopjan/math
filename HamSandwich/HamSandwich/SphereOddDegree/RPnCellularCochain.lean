@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCellularFiltration
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCellularFiltration
+
+@[expose] public section
 
 /-!
 # Cellular cochain groups of `RPⁿ` over `F₂ = ZMod 2`

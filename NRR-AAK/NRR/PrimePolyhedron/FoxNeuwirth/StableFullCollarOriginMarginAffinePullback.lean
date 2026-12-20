@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarConstructionAffinePullback
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableFullCollarConstructionAffinePullback
+
+@[expose] public section
 
 /-!
 # Unconditional full-collar origin margin from the affine-pullback construction

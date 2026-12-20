@@ -1,5 +1,9 @@
-import NRR.AAK.SimplestRouteS6Refined
-import NRR.PrimePolyhedron.FoxNeuwirth.StableHomotopyInvarianceAffinePullback
+module
+
+public import NRR.AAK.SimplestRouteS6Refined
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableHomotopyInvarianceAffinePullback
+
+@[expose] public section
 
 /-!
 # Unconditional AAK theorem from the affine-pullback stable collar

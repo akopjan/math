@@ -1,5 +1,9 @@
-import Mathlib
-import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+module
+
+public import Mathlib
+public import HamSandwich.SphereOddDegree.RPnCupProductModelCompatibility
+
+@[expose] public section
 
 /-!
 # The model-identified degree-one generator of `RPⁿ` (Prompt 28)

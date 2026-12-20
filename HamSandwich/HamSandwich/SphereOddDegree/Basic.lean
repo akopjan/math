@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Normed.Group.BallSphere
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import Mathlib.Analysis.Normed.Group.BallSphere
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Basic sphere and odd-map interface

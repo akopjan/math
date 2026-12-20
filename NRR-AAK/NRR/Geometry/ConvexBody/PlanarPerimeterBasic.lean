@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.PlanarPerimeter
+module
+
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — basic scalar properties of the planar perimeter

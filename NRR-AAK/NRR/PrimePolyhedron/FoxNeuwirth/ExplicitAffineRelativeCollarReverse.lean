@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCollar
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RelativeSubdivisionOneStepCollar
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 

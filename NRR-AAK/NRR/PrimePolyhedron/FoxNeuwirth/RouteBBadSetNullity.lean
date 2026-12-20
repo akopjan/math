@@ -1,5 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBAffineFibers
-import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFiniteAvoidance
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBAffineFibers
+public import NRR.PrimePolyhedron.FoxNeuwirth.RouteBFiniteAvoidance
+
+@[expose] public section
 
 /-!
 # Route B, Step 5: bad-set nullity certificates and finite avoidance

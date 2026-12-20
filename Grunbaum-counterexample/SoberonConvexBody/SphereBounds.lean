@@ -1,5 +1,9 @@
-import SoberonConvexBody.SphereMeasure
-import SoberonConvexBody.FrameBasics
+module
+
+public import SoberonConvexBody.SphereMeasure
+public import SoberonConvexBody.FrameBasics
+
+@[expose] public section
 
 /-!
 # Explicit thin-strip estimates on the four-dimensional unit sphere

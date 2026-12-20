@@ -1,5 +1,9 @@
-import NRR.EMP.VariableBody.AreaVector
-import NRR.EMP.VariableBody.NormalizedWeightContinuity
+module
+
+public import NRR.EMP.VariableBody.AreaVector
+public import NRR.EMP.VariableBody.NormalizedWeightContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.VariableBody.CanonicalCell` — the canonical variable-body power cell

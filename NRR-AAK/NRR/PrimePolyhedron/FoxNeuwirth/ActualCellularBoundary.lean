@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.ModPOrbitCycle
-import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.ModPOrbitCycle
+public import NRR.PrimePolyhedron.FoxNeuwirth.FiniteAffineZeroCount
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
 set_option linter.unnecessarySimpa false

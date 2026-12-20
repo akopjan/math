@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.FinalOddMapComparison
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+module
+
+public import HamSandwich.SphereOddDegree.FinalOddMapComparison
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SphereOrientationPosFromMV
+
+@[expose] public section
 
 /-!
 # Final odd-map comparison with Branch 1 closed (unconditional sphere homology)

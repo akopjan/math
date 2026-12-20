@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.UnconditionalDegree
-import NRR.OddSphereDegree.FinalOddMapComparison
-import NRR.OddSphereDegree.AlgebraicTopology.DegreeHomotopyInvariance
+module
+
+public import NRR.OddSphereDegree.UnconditionalDegree
+public import NRR.OddSphereDegree.FinalOddMapComparison
+public import NRR.OddSphereDegree.AlgebraicTopology.DegreeHomotopyInvariance
+
+@[expose] public section
 
 /-!
 # Positive-dimensional degree from bundled sphere orientations

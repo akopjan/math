@@ -1,4 +1,8 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.Strata
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.Strata
+
+@[expose] public section
 
 /-!
 # Top Fox--Neuwirth cells

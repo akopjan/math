@@ -1,8 +1,12 @@
-import Mathlib.Data.Nat.Factors
-import NRR.PrimeRefinement.Core
-import NRR.PrimeRefinement.IndexedPartition
-import NRR.BodySpace.FullBody
-import NRR.Multivalued.PerimeterObservable
+module
+
+public import Mathlib.Data.Nat.Factors
+public import NRR.PrimeRefinement.Core
+public import NRR.PrimeRefinement.IndexedPartition
+public import NRR.BodySpace.FullBody
+public import NRR.Multivalued.PerimeterObservable
+
+@[expose] public section
 
 set_option backward.isDefEq.respectTransparency false
 

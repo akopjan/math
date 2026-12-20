@@ -1,4 +1,8 @@
-import NRR.PrimeModel.ModelSites
+module
+
+public import NRR.PrimeModel.ModelSites
+
+@[expose] public section
 
 /-!
 # Equivariance of variable-body children

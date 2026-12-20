@@ -1,4 +1,8 @@
-import NRR.ConvexBody
+module
+
+public import NRR.ConvexBody
+
+@[expose] public section
 
 /-!
 # `NRR.ConvexSubbody` — fixed-parent convex subbodies

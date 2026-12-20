@@ -1,8 +1,13 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SmallChains
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
-import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
-import NRR.OddSphereDegree.AlgebraicTopology.SingularSimplexLebesgueNumber
-import Mathlib
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SmallChains
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionDiameter
+public import NRR.OddSphereDegree.AlgebraicTopology.BarycentricSubdivisionIter
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularSimplexLebesgueNumber
+public import Mathlib
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

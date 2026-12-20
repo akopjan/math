@@ -1,7 +1,11 @@
-import Mathlib
-import NRR.ConvexBody
-import NRR.EMP.AreaVectorTarget
-import NRR.EMP.WeightSpace
+module
+
+public import Mathlib
+public import NRR.ConvexBody
+public import NRR.EMP.AreaVectorTarget
+public import NRR.EMP.WeightSpace
+
+@[expose] public section
 
 /-!
 # `NRR.EMP.NormalizedAreaDeviation` — the deviation map on zero-sum weights

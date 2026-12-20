@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
-import Mathlib.Algebra.Homology.Monoidal
-import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularCohomology
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+
+@[expose] public section
 
 /-!
 # Cochain tensor-product infrastructure for the cup product

@@ -1,6 +1,10 @@
-import SoberonConvexBody.FrameBasics
-import SoberonConvexBody.SphereParity
-import SoberonConvexBody.Cells
+module
+
+public import SoberonConvexBody.FrameBasics
+public import SoberonConvexBody.SphereParity
+public import SoberonConvexBody.Cells
+
+@[expose] public section
 
 /-!
 # Orthonormal-frame coordinates

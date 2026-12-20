@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionCone
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.SubChainSubspaceBridge
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionCone
+
+@[expose] public section
 
 /-!
 # Zeroth singular homology of path-connected spaces

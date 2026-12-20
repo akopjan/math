@@ -1,9 +1,13 @@
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.Algebra.Polynomial.Div
-import Mathlib.Algebra.Polynomial.Coeff
-import Mathlib.Data.ZMod.Basic
-import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.LinearAlgebra.Dimension.Finrank
+module
+
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.RingTheory.AdjoinRoot
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+
+@[expose] public section
 
 /-!
 # The algebraic target ring `F₂[α] / (αⁿ⁺¹)` of the `RPⁿ` mod-two cohomology computation

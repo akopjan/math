@@ -1,6 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismCharts
-import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
-import Mathlib.GroupTheory.GroupAction.Quotient
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.SubdivisionPrismCharts
+public import NRR.PrimePolyhedron.FoxNeuwirth.EquivariantCoordinateHomotopy
+public import Mathlib.GroupTheory.GroupAction.Quotient
+
+@[expose] public section
 
 /-!
 # Finite equivariant parameter space for refined prism vertices

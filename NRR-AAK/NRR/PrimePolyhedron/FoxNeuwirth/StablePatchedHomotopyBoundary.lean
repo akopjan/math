@@ -1,4 +1,9 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.StableEndpointBridges
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.StableEndpointBridges
+
+@[expose] public section
+
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false
 set_option linter.unusedTactic false

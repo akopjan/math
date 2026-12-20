@@ -1,5 +1,9 @@
-import Mathlib
-import SoberonConvexBody.RadialComparison
+module
+
+public import Mathlib
+public import SoberonConvexBody.RadialComparison
+
+@[expose] public section
 
 /-!
 # Quadratic obstruction expansion for the convex Wulff body

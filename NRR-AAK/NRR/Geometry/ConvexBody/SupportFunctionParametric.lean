@@ -1,4 +1,8 @@
-import NRR.Geometry.ConvexBody.SupportFunctionContinuity
+module
+
+public import NRR.Geometry.ConvexBody.SupportFunctionContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.Geometry.ConvexBody` — support-function continuity under body parameters

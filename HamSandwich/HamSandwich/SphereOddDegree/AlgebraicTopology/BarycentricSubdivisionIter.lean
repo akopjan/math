@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainHomotopy
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.BarycentricSubdivisionChainHomotopy
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Iterated barycentric subdivision is chain-homotopic to the identity

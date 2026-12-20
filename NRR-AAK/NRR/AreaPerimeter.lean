@@ -1,10 +1,14 @@
-import NRR.ConvexBody
-import NRR.SupportFunction
-import NRR.Geometry.ConvexBody.PlanarPerimeter
-import NRR.Geometry.ConvexBody.PlanarPerimeterBasic
-import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
-import NRR.Geometry.ConvexBody.PlanarPerimeterMonotonicity
-import NRR.Geometry.ConvexBody.PlanarPerimeterContinuity
+module
+
+public import NRR.ConvexBody
+public import NRR.SupportFunction
+public import NRR.Geometry.ConvexBody.PlanarPerimeter
+public import NRR.Geometry.ConvexBody.PlanarPerimeterBasic
+public import NRR.Geometry.ConvexBody.PlanarPerimeterTransform
+public import NRR.Geometry.ConvexBody.PlanarPerimeterMonotonicity
+public import NRR.Geometry.ConvexBody.PlanarPerimeterContinuity
+
+@[expose] public section
 
 /-!
 # `NRR.AreaPerimeter` — planar Cauchy perimeter

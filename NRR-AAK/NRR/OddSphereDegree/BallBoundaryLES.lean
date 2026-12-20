@@ -1,8 +1,12 @@
-import NRR.OddSphereDegree.ReducedToUnreducedSphereTopHomology
-import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
-import NRR.OddSphereDegree.Basic
-import Mathlib.Topology.Homotopy.Contractible
-import Mathlib.Analysis.Convex.Contractible
+module
+
+public import NRR.OddSphereDegree.ReducedToUnreducedSphereTopHomology
+public import NRR.OddSphereDegree.AlgebraicTopology.SingularHomologyHomotopyInvariance
+public import NRR.OddSphereDegree.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Analysis.Convex.Contractible
+
+@[expose] public section
 
 /-!
 # Ball--boundary long-exact-sequence route for sphere homology

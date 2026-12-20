@@ -1,4 +1,8 @@
-import SoberonConvexBody.TensorParity
+module
+
+public import SoberonConvexBody.TensorParity
+
+@[expose] public section
 
 noncomputable section
 namespace SoberonConvexBody

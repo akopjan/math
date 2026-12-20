@@ -1,5 +1,9 @@
-import HumanVerification.CauchyCroftonStatement
-import NRR.AAK.MainTheoremAffinePullback
+module
+
+public import HumanVerification.CauchyCroftonStatement
+public import NRR.AAK.MainTheoremAffinePullback
+
+@[expose] public section
 
 open Set MeasureTheory
 

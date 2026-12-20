@@ -1,5 +1,10 @@
-import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagSubdivision
-import NRR.PrimePolyhedron.FoxNeuwirth.FacetShuffleEquiv
+module
+
+public import NRR.PrimePolyhedron.FoxNeuwirth.TopFlagSubdivision
+public import NRR.PrimePolyhedron.FoxNeuwirth.FacetShuffleEquiv
+
+@[expose] public section
+
 set_option linter.unusedVariables false
 set_option linter.unusedSectionVars false
 set_option linter.unnecessarySeqFocus false

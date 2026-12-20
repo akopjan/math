@@ -1,6 +1,10 @@
-import Mathlib
-import SoberonConvexBody.WulffComparison
-import SoberonConvexBody.Stability
+module
+
+public import Mathlib
+public import SoberonConvexBody.WulffComparison
+public import SoberonConvexBody.Stability
+
+@[expose] public section
 
 /-!
 # Second-order volume comparison for the Wulff body

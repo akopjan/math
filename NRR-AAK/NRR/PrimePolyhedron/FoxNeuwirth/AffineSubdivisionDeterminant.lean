@@ -1,6 +1,10 @@
-import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.LinearAlgebra.Matrix.Permutation
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.IteratedSubdivisionSmallSimplex
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permutation
+
+@[expose] public section
 
 open scoped BigOperators
 open SphereOddDegree

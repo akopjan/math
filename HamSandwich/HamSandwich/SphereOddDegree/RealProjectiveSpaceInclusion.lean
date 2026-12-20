@@ -1,4 +1,8 @@
-import HamSandwich.SphereOddDegree.RealProjectiveSpace
+module
+
+public import HamSandwich.SphereOddDegree.RealProjectiveSpace
+
+@[expose] public section
 
 /-!
 # The equatorial inclusions `Sⁿ ↪ Sⁿ⁺¹` and `RPⁿ ↪ RPⁿ⁺¹`

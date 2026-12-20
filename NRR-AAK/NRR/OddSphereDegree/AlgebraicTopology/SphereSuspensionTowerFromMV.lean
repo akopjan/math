@@ -1,5 +1,9 @@
-import NRR.OddSphereDegree.AlgebraicTopology.SphereHomologyS1BaseMV
-import NRR.OddSphereDegree.SphereTopHomologyReduction
+module
+
+public import NRR.OddSphereDegree.AlgebraicTopology.SphereHomologyS1BaseMV
+public import NRR.OddSphereDegree.SphereTopHomologyReduction
+
+@[expose] public section
 
 /-!
 # Branch 1 assembly: the unconditional `SphereSuspensionTower`

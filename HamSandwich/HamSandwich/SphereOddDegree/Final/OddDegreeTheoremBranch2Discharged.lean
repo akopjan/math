@@ -1,6 +1,10 @@
-import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremCanonical
-import HamSandwich.SphereOddDegree.AlgebraicTopology.ModTwoTopClassComparisonUnconditional
-import Mathlib
+module
+
+public import HamSandwich.SphereOddDegree.Final.OddDegreeTheoremCanonical
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.ModTwoTopClassComparisonUnconditional
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Prompt 10 — Discharge the remaining Branch-2 assumption of the final theorem

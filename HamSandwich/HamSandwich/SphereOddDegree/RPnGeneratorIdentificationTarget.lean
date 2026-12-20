@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.RPnCupProductGenerator
-import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+module
+
+public import HamSandwich.SphereOddDegree.RPnCupProductGenerator
+public import HamSandwich.SphereOddDegree.RPnActualAlphaPowerNonvanishing
+
+@[expose] public section
 
 /-!
 # The exact target of the `RPnGeneratorIdentification` branch, and its minimal inputs

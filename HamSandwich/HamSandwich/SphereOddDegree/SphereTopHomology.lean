@@ -1,5 +1,9 @@
-import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
-import HamSandwich.SphereOddDegree.RPnLowDimensional
+module
+
+public import HamSandwich.SphereOddDegree.AlgebraicTopology.Degree
+public import HamSandwich.SphereOddDegree.RPnLowDimensional
+
+@[expose] public section
 
 /-!
 # Top singular homology of spheres: abbreviations, model bridge, low-dim cases
