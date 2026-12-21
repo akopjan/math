@@ -1,0 +1,252 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Isometric PL approximation in positive codimension"
+  description: >-
+    Can every short piecewise linear immersion of a finite Euclidean polyhedron
+    be approximated by isometric PL immersions in the same ambient space?
+    This project formulates a generalization of the Burago–Zalgaller surface
+    theorem to complexes of dimension at most n in Euclidean N-space for every
+    N > n. Each approximant must be exactly isometric on every simplex of a
+    finite subdivision. If the prescribed map is an embedding, the approximant
+    must also be an embedding. The Lean statement and 104 auxiliary theorems are checked. The general proof is pending. Snapshots 5 and 6 add 34 untested draft supporting theorems.
+  authors:
+    - "Arseniy Akopyan"
+  responsible_maintainers:
+    - "Arseniy Akopyan"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.MG", "math.GT"]
+  msc2020: ["57Q35", "57Q55", "52B70"]
+
+sources:
+  - title: "Isometric piecewise linear immersions of two-dimensional manifolds with polyhedral metrics into ℝ³"
+    authors: ["Yuri D. Burago", "Victor A. Zalgaller"]
+    type: "article"
+    id: "https://www.mathnet.ru/eng/aa555"
+    location: >-
+      Algebra i Analiz 7 (1995), no. 3, 76–95. English translation in
+      St. Petersburg Mathematical Journal 7 (1996), no. 3, 369–385.
+      Theorem 1.4, Definition 1.2, Remark 1.10 and Example 1.11.
+    relationship: "adapts"
+    note: >-
+      The primary source for the approximation problem and the embedding clause.
+      The original theorem concerns strictly short C² immersions of compact
+      polyhedral surfaces into ℝ³. The adaptation here concerns the statement.
+      No formal proof of the original theorem or its proposed extension is claimed.
+
+  - title: "Дискретные трансверсали выпуклых множеств [Discrete Transversals of Convex Sets]"
+    authors: ["Arseniy V. Akopyan"]
+    type: "dissertation"
+    id: "https://search.rsl.ru/ru/record/01004895074"
+    location: >-
+      Candidate of Sciences dissertation, Moscow, 2010, defended at
+      P. G. Demidov Yaroslavl State University. Chapter 3, A PL analogue of
+      the Nash–Kuiper theorem, Theorem 3.7. Sections 3.1–3.2 cover the Euclidean case.
+    relationship: "background"
+    note: >-
+      Every short map from a finite d-dimensional Euclidean polyhedron into
+      Euclidean N-space with N ≥ d admits piecewise isometric approximations. This permits
+      failure of local injectivity. Thesis reader https://dlib.rsl.ru/viewer/01004895074
+      and dissertation abstract https://search.rsl.ru/ru/record/01004615038
+
+  - title: "Покрытия и дискретные трансверсали в выпуклой геометрии [Coverings and Discrete Transversals in Convex Geometry]"
+    authors: ["Arseniy Akopyan"]
+    type: "research proposal"
+    id: "https://old.mccme.ru/dfc/2011/Program2/Akopyan_Summary.pdf"
+    location: "2011, final paragraph"
+    relationship: "background"
+    note: >-
+      Identifies the additional injectivity conclusion of Burago and Zalgaller
+      and proposes extending their result to higher-dimensional polyhedra.
+
+  - title: "Isometric embeddings of polyhedra into Euclidean space"
+    authors: ["Barry Minemyer"]
+    type: "article"
+    id: "https://doi.org/10.1142/S179352531550020X"
+    location: >-
+      Journal of Topology and Analysis 7 (2015), no. 4, 677–692.
+      Theorem 1.2 in https://arxiv.org/pdf/1211.0586#page=2
+    relationship: "background"
+    note: >-
+      For arbitrary short input maps of n-dimensional Euclidean polyhedra,
+      Minemyer obtains PL intrinsic isometric embeddings for N ≥ 3n and
+      continuous intrinsic isometric embeddings for N ≥ 2n + 1. The present
+      question assumes a PL immersion or embedding from the outset.
+
+  - title: "C¹ isometric imbeddings"
+    authors: ["John Nash"]
+    type: "article"
+    id: "https://doi.org/10.2307/1969840"
+    location: "Annals of Mathematics (2) 60 (1954), no. 3, 383–396"
+    relationship: "background"
+    note: "The smooth approximation theorem in codimension at least two."
+
+  - title: "On C¹-isometric imbeddings. I"
+    authors: ["Nicolaas H. Kuiper"]
+    type: "article"
+    id: "https://doi.org/10.1016/S1385-7258(55)50075-8"
+    location: "Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, Series A 58 (1955), 545–556"
+    relationship: "background"
+    note: "First part of Kuiper's extension of the C¹ theory to codimension one."
+
+  - title: "On C¹-isometric imbeddings. II"
+    authors: ["Nicolaas H. Kuiper"]
+    type: "article"
+    id: "https://doi.org/10.1016/S1385-7258(55)50093-X"
+    location: "Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, Series A 58 (1955), 683–689"
+    relationship: "background"
+    note: "Second part of Kuiper's codimension-one result."
+
+  - title: "Partial Differential Relations"
+    authors: ["Mikhael Gromov"]
+    type: "book"
+    id: "https://doi.org/10.1007/978-3-662-02267-2"
+    location: "Ergebnisse der Mathematik und ihrer Grenzgebiete (3), vol. 9, Springer, 1986, §2.4.11"
+    relationship: "background"
+    note: >-
+      Gromov's rumpling theorem includes length-preserving approximation in
+      equal dimensions, where local injectivity is not required.
+
+  - title: "On intrinsic isometries to Euclidean space"
+    authors: ["Anton Petrunin"]
+    type: "article"
+    id: "https://doi.org/10.1090/S1061-0022-2011-01169-0"
+    location: >-
+      St. Petersburg Mathematical Journal 22 (2011), no. 5, 803–812.
+      Theorems 1.3 and 1.5 in https://arxiv.org/abs/1003.5621
+    relationship: "background"
+    note: >-
+      Discusses the polyhedral approximation theorem and characterizes compact
+      spaces admitting intrinsic isometries to Euclidean space via inverse limits.
+
+  - title: "Piecewise distance preserving maps"
+    authors: ["Anton Petrunin", "Allan Yashinski"]
+    type: "article"
+    id: "https://doi.org/10.1090/spmj/1381"
+    location: >-
+      St. Petersburg Mathematical Journal 27 (2016), no. 1, 155–175.
+      Expanded lectures at https://arxiv.org/abs/1405.6606
+    relationship: "background"
+    note: >-
+      Lecture 3 explains Akopyan's approximation theorem in dimension two.
+      Lecture 4 and Theorem 5.4 discuss Gromov's rumpling theorem.
+
+  - title: "Isometric embeddings of pro-Euclidean spaces"
+    authors: ["Barry Minemyer"]
+    type: "article"
+    id: "https://doi.org/10.1515/agms-2015-0019"
+    location: >-
+      Analysis and Geometry in Metric Spaces 3 (2015), 317–324.
+      Theorem 1.3 in https://arxiv.org/abs/1312.0145
+    relationship: "background"
+    note: >-
+      Extends the existence direction of Petrunin's characterization to
+      intrinsic isometric embeddings in dimension 2n + 1 for compact
+      pro-Euclidean spaces of rank at most n.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Partial formalization only, not ready for submission. Challenge.lean
+    states the unchanged general target with one deliberate placeholder.
+    Partial.lean independently defines the polyhedron, proves compactness,
+    and proves thirteen supporting theorems without placeholders.
+    Correction.lean adds nineteen theorems for finite-mark correction and
+    finite metric-isometric covers, using the reviewed mathematical manuscript.
+    Polyhedrality and compatible triangulation of these covers remain open in Lean.
+    This includes the zero-dimensional case and a conditional reduction to
+    strict shortness. The general geometric construction and preservation of
+    injectivity are not proved. There is no valid Comparator solution or verdict.
+    Folding.lean adds 17 theorems for the explicit recursive wave (8), and
+    Injectivity.lean adds 9 theorems for the conditional estimates (49), (59),
+    (60) finite-chain separation, and a compactness reduction for global injectivity. The uniform inverse bound (6), gluing,
+    and the derivation of (59) for the constructed maps remain unproved.
+    Contact.lean adds 22 theorems for coercive and normalized inverse
+    estimates, limits of resolvents, and the derivative equations (23)–(24).
+    Slope.lean adds 17 theorems for simultaneous determinant nonvanishing
+    in (11)–(12) for split resolvents and compact polynomial families.
+    WaveSlope.lean adds 7 theorems relating the recursive fold to its
+    triangular slope matrix. The coordinate-change assembly, geometric
+    gluing, and derivation of (59) for the constructed maps remain open.
+    Counts of machine-checked theorems refer to the original seven proof modules;
+    the challenge placeholder is excluded. The listed axioms are confirmed
+    only for all 104 previously checked supporting theorems.
+    JoinGeometry.lean adds 11 draft theorems for supported marked joins,
+    exterior and weight uniqueness, boundary identification and a short
+    map on the represented domain. JoinCompact.lean adds 5 for compactness
+    of the join parameters and projection. Globalization.lean adds 5 for
+    inverse graph projection and the common-cover embedding criterion.
+    Solution.lean adds one final conditional assembly theorem, with an
+    explicit construction hypothesis; PL.isometric_approximation is not
+    proved. Snapshot 6 adds 12 more draft theorems: Preparation.lean (3) treats
+    the projected metric correction (35); MixedGeometry.lean (6) treats
+    (42)–(44) and contact complementarity; SecantGeometry.lean (3) proves
+    the exact normalized secant estimate with coefficient 161/480 under
+    its explicit hypotheses. None of the 34 new theorems has been checked
+    in Lean. The asymptotic error estimates and geometric construction
+    needed to discharge those hypotheses remain unfinished.
+    Remaining work includes the actual compatible triangulation, local
+    existence and coverage of joins, uniform geometric estimates of
+    sections 7–12, and the finite skeleton induction.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Lean 4 and Mathlib for checking the statement, with AI assistance
+        for the mathematical draft, Lean definitions, and documentation.
+      prompting_notes: >-
+        Arseniy Akopyan posed the higher-dimensional approximation problem,
+        specified both injectivity conditions, and requested a readable
+        Mathlib-only statement for Comparator.
+  spend_usd: "not tracked"
+  notes: >-
+    The informal argument remains a research draft. The Lean check covers
+    elaboration of the target, definitions, instances, and 104 supporting
+    proofs. The main theorem remains unverified.
+
+fidelity:
+  divergences: >-
+    Burago and Zalgaller assume a strictly short C² immersion of a polyhedral
+    surface in ℝ³. The challenge assumes a locally injective PL map of a finite
+    piecewise Euclidean simplicial complex, allows Lipschitz constant one,
+    and requires only N > n, where n bounds the dimension. The hypotheses on
+    the initial map differ even for surfaces. The Lean isometry condition is
+    imposed separately on the simplices of a finite subdivision. It permits
+    ambient distances between points on different simplices to decrease.
+
+review:
+  status: "agent-reviewed"
+  reviewers: []
+  notes: >-
+    The target, Partial.lean, Correction.lean, Folding.lean, Injectivity.lean, Contact.lean, Slope.lean and WaveSlope.lean were checked with Lean and Mathlib v4.37.0.
+    The axiom audit for all 104 supporting theorems is in AXIOMS.txt.
+    The seven new modules have not been elaborated, compiled, or audited.
+    No independent review of the proposed mathematical proof or machine
+    verification of the general result is claimed.
+
+alignment:
+  namespace: "PL"
+  statements:
+    - source: "README.md, The statement, adapting Burago–Zalgaller Theorem 1.4"
+      lean: "PL.isometric_approximation"
+      module: "Challenge"
+      status: "statement only"
+      note: >-
+        The uniform norm controls approximation. PiecewiseAffine applies
+        LipschitzWith 1 to the input and Isometry to the output. Local
+        injectivity is required throughout the complex. The final implication
+        requires the same approximant to be an embedding whenever the input is.
+
+acknowledgements: >-
+  The project uses Lean and Mathlib. Its central question comes from the
+  approximation theorem of Yuri Burago and Victor Zalgaller.
