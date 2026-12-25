@@ -1,6 +1,10 @@
-import TubeFan
-import StripJoin
-import JoinCommit
+module
+
+public import TubeFan
+public import StripJoin
+public import JoinCommit
+
+@[expose] public section
 
 /-! The new exterior maps around a prepared face. Inside the tube they are given by the
 finished strip map, outside of it they are the old maps. -/

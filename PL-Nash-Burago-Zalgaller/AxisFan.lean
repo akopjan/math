@@ -1,7 +1,11 @@
-import AxisTube
-import NormalProjection
-import IncidentFan
-import UniformFan
+module
+
+public import AxisTube
+public import NormalProjection
+public import IncidentFan
+public import UniformFan
+
+@[expose] public section
 
 /-! The linear model at a point of `τ`: the transverse derivatives of the
 cofaces are turned into the orthogonal complement of the longitudinal

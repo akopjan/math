@@ -1,6 +1,10 @@
-import StripCoord
-import ConicalAxis
-import JoinSlope
+module
+
+public import StripCoord
+public import ConicalAxis
+public import JoinSlope
+
+@[expose] public section
 
 /-! Points of the tube around a face `τ` in the chart of a coface `σ`, and their strip
 points `(foot, distance)`. A half-plane over the plane of `τ` in the direction `u` is an

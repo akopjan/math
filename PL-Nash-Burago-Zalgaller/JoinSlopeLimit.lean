@@ -1,5 +1,10 @@
-import FlatSlopeTransfer
-import Mathlib.Topology.Instances.Matrix
+module
+
+public import FlatSlopeTransfer
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Topology.Instances.Matrix
+
+@[expose] public section
 
 noncomputable section
 open Matrix Filter Topology

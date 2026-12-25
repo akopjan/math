@@ -1,5 +1,9 @@
-import MathlibImports
-import SkeletonState
+module
+
+public import MathlibImports
+public import SkeletonState
+
+@[expose] public section
 
 open Set Metric Topology
 open scoped BigOperators

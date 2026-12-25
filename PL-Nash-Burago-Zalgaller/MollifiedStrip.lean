@@ -1,6 +1,10 @@
-import MathlibImports
-import Lemma3Global
-import StripTransition
+module
+
+public import MathlibImports
+public import Lemma3Global
+public import StripTransition
+
+@[expose] public section
 
 /-!
 # Mollified Strip Blending & Measure-Theoretic Bounds (Module E, §§9–10)

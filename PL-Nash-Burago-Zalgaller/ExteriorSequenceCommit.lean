@@ -1,4 +1,8 @@
-import ExteriorSequence
+module
+
+public import ExteriorSequence
+
+@[expose] public section
 
 /-! A convergent sequence of smooth exterior maps gives new states, once
 joins over one common limiting exterior point do not collide and the

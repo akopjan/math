@@ -1,4 +1,8 @@
-import TubeExt
+module
+
+public import TubeExt
+
+@[expose] public section
 
 /-! Values on the prepared face, the contact structure of the new exterior maps, and the
 coverage of all remaining faces by joins. -/

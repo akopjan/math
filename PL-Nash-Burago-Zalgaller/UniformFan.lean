@@ -1,5 +1,9 @@
-import TransverseFan
-import ConeCancellation
+module
+
+public import TransverseFan
+public import ConeCancellation
+
+@[expose] public section
 
 open Set Metric Topology Geometry
 open scoped BigOperators RealInnerProductSpace

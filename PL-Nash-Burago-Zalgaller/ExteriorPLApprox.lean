@@ -1,5 +1,9 @@
-import BrehmExtension
-import SimultaneousJoin
+module
+
+public import BrehmExtension
+public import SimultaneousJoin
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

@@ -1,5 +1,9 @@
-import SmoothJoinLocal
-import PLJoinCoercive
+module
+
+public import SmoothJoinLocal
+public import PLJoinCoercive
+
+@[expose] public section
 
 open Set Metric Topology
 open scoped RealInnerProductSpace

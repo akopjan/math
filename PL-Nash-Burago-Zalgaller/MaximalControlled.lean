@@ -1,6 +1,10 @@
-import FlatContactSequence
-import ExteriorReserveInside
-import FaceStepBase
+module
+
+public import FlatContactSequence
+public import ExteriorReserveInside
+public import FaceStepBase
+
+@[expose] public section
 
 /-! Transport of the flat approximations from intrinsic coordinates of a
 maximal face to its chart. -/

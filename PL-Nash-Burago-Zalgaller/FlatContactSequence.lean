@@ -1,6 +1,10 @@
-import FlatContactSetup
-import ActiveListExtraction
-import ReserveShortControl
+module
+
+public import FlatContactSetup
+public import ActiveListExtraction
+public import ReserveShortControl
+
+@[expose] public section
 
 /-! Flat approximations with uniformly controlled joined extensions at
 every limiting exact contact (the slope part of §13). -/

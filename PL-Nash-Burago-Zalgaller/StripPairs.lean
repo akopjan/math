@@ -1,4 +1,8 @@
-import StripParams
+module
+
+public import StripParams
+
+@[expose] public section
 
 /-! Strict shortness of the blended strip map on pairs of points (§9). At both points
 the jump between the two parts of the map is small, as is the case at admissible

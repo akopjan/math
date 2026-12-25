@@ -1,4 +1,9 @@
-import NormalTransport
+module
+
+public import NormalTransport
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+
+@[expose] public section
 
 /-! Continuous wave directions: the vector representing the phase covector on
 the image of an immersion, and a unit normal on a compact convex set. -/

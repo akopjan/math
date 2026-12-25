@@ -1,6 +1,10 @@
-import TubeAng
-import StripFinal
-import StripOf
+module
+
+public import TubeAng
+public import StripFinal
+public import StripOf
+
+@[expose] public section
 
 /-! The new exterior map of one coface near the prepared face: its derivative splits
 into a strip part and a link part, it is strictly short and an immersion. -/

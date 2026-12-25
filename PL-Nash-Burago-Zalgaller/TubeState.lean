@@ -1,4 +1,8 @@
-import TubeSystem
+module
+
+public import TubeSystem
+
+@[expose] public section
 
 /-! The system of the new exterior maps satisfies all conditions of a skeleton state. -/
 

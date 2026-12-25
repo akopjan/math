@@ -1,5 +1,9 @@
-import StripPieces
-import JoinSecantTransfer
+module
+
+public import StripPieces
+public import JoinSecantTransfer
+
+@[expose] public section
 
 /-! The joined map near `t₀` is piecewise affine isometric with full-dimensional
 convex pieces. The classes of joins which span a proper affine subspace are

@@ -1,7 +1,11 @@
-import SimplifiedStep
-import SimplifiedAffineJoin
-import SimplifiedStrip
-import RankMarks
+module
+
+public import SimplifiedStep
+public import SimplifiedAffineJoin
+public import SimplifiedStrip
+public import RankMarks
+
+@[expose] public section
 
 #print axioms PL.harmonicX
 #print axioms PL.harmonicY

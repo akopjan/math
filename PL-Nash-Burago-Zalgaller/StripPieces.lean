@@ -1,5 +1,9 @@
-import StripRel
-import JoinedFaceCommit
+module
+
+public import StripRel
+public import JoinedFaceCommit
+
+@[expose] public section
 
 /-! The affine pieces of the joined map near `t₀` (§10, "bad pieces"). On a
 piece either an old active mark is exact, or it is missed by a fixed amount

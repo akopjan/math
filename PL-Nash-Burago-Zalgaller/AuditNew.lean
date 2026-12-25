@@ -1,10 +1,14 @@
-import PolyhedralSubdivision
-import SimplicialRefinement
-import SimultaneousJoin
-import FlatLemma
-import FacePreparation
-import StripMixing
-import SkeletonInduction
+module
+
+public import PolyhedralSubdivision
+public import SimplicialRefinement
+public import SimultaneousJoin
+public import FlatLemma
+public import FacePreparation
+public import StripMixing
+public import SkeletonInduction
+
+@[expose] public section
 
 #print axioms PL.common_open_cover_of_locallyInjective
 #print axioms PL.linearIsometry_extend

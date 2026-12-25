@@ -1,4 +1,8 @@
-import OrthogonalRest
+module
+
+public import OrthogonalRest
+
+@[expose] public section
 
 /-! The orthogonalized state. -/
 

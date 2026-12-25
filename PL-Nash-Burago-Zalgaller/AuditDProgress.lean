@@ -1,13 +1,17 @@
-import PolarContactBridge
-import ReserveShortControl
-import JoinSlopeLimit
-import DFlatApprox
-import ExteriorReserveInside
-import StableActiveLists
-import ContactDomainOverlap
-import MatrixJoinAffine
-import NormalizedContactColumns
-import PreparedDContact
+module
+
+public import PolarContactBridge
+public import ReserveShortControl
+public import JoinSlopeLimit
+public import DFlatApprox
+public import ExteriorReserveInside
+public import StableActiveLists
+public import ContactDomainOverlap
+public import MatrixJoinAffine
+public import NormalizedContactColumns
+public import PreparedDContact
+
+@[expose] public section
 
 #print axioms PL.polar_defect_comparison
 #print axioms PL.polar_longitudinal_difference

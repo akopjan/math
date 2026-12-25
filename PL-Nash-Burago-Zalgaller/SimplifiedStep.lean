@@ -1,6 +1,10 @@
-import JoinNormalization
-import PieceSecant
-import MathlibImports
+module
+
+public import JoinNormalization
+public import PieceSecant
+public import MathlibImports
+
+@[expose] public section
 
 noncomputable section
 open scoped RealInnerProductSpace BigOperators

@@ -1,5 +1,9 @@
-import AxisOrth
-import MaximalPreparation
+module
+
+public import AxisOrth
+public import MaximalPreparation
+
+@[expose] public section
 
 /-! The map of `τ` is made smooth near its admissible set. -/
 

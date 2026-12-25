@@ -1,6 +1,10 @@
-import FaceGluing
-import OldFaceCoverage
-import ActiveGeometry
+module
+
+public import FaceGluing
+public import OldFaceCoverage
+public import ActiveGeometry
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology Geometry

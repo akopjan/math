@@ -1,9 +1,13 @@
-import FacePreparationCommit
-import JoinedFaceCommit
-import OldFaceCoverage
-import MaximalExterior
-import FaceCorrugationExact
-import StripChangeOfVariables
+module
+
+public import FacePreparationCommit
+public import JoinedFaceCommit
+public import OldFaceCoverage
+public import MaximalExterior
+public import FaceCorrugationExact
+public import StripChangeOfVariables
+
+@[expose] public section
 
 #print axioms PL.SkeletonState.withAxis
 #print axioms PL.prepare_of_longitudinal_bound

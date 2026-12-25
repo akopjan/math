@@ -1,6 +1,10 @@
-import PairGeometry
-import ConicalState
-import OpenFaceCoverage
+module
+
+public import PairGeometry
+public import ConicalState
+public import OpenFaceCoverage
+
+@[expose] public section
 
 /-! Tube coordinates around a face `τ` in the charts of its cofaces: the foot
 in the chart of `τ` and the transverse component. They agree, up to a linear

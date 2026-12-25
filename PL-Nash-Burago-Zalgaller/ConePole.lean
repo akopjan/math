@@ -1,8 +1,12 @@
-import ConeTube
-import OrthogonalRest
-import NormalFrames
-import ExteriorRetraction
-import UniformFan
+module
+
+public import ConeTube
+public import OrthogonalRest
+public import NormalFrames
+public import ExteriorRetraction
+public import UniformFan
+
+@[expose] public section
 
 /-! The pole of the conical form around an unprocessed face `τ` with cofaces:
 a smooth unit normal field `e` near the admissible set of `τ`, whose opposite

@@ -1,6 +1,10 @@
-import Correction
-import Injectivity
-import WaveSlope
+module
+
+public import Correction
+public import Injectivity
+public import WaveSlope
+
+@[expose] public section
 
 #print axioms PL.cross_energy
 #print axioms PL.join_secant_identity

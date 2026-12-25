@@ -1,4 +1,8 @@
-import FanProjection
+module
+
+public import FanProjection
+
+@[expose] public section
 
 open Set
 open scoped RealInnerProductSpace

@@ -1,4 +1,8 @@
-import OrthogonalPair
+module
+
+public import OrthogonalPair
+
+@[expose] public section
 
 /-! The state with orthogonal transverse maps. -/
 

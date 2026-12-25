@@ -1,4 +1,8 @@
-import SolutionAssembly
+module
+
+public import SolutionAssembly
+
+@[expose] public section
 
 #print axioms PL.approximation_of_common_cover
 #print axioms PL.skeleton_induction_complete

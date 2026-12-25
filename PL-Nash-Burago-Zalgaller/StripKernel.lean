@@ -1,5 +1,9 @@
-import MathlibImports
-import Partial
+module
+
+public import MathlibImports
+public import Partial
+
+@[expose] public section
 
 /-! Mollification with a kernel which is the square of a smooth bump (§9).
 The averages are smooth in the centre and the radius, and the derivative of the
@@ -358,7 +362,8 @@ theorem parts_dilation : ∫ z, fderiv ℝ g z z*k.φ z =
   have hz (z : PL.𝔼 n) : z = ∑ i, z i • e i := by
     ext j; simp [e,Pi.single_apply]
   let w (i : Fin n) (z : PL.𝔼 n) : ℝ := z i*k.φ z
-  have hcoord (i : Fin n) : ContDiff ℝ ∞ (fun z : PL.𝔼 n => z i) := by fun_prop
+  have hcoord (i : Fin n) : ContDiff ℝ ∞ (fun z : PL.𝔼 n => z i) :=
+    (EuclideanSpace.proj i : PL.𝔼 n →L[ℝ] ℝ).contDiff
   have hw (i) : ContDiff ℝ ∞ (w i) := (hcoord i).mul k.smooth
   have hwc (i) : HasCompactSupport (w i) := k.compact.mul_left
   have hderiv (i) (z : PL.𝔼 n) : fderiv ℝ (w i) z (e i) = k.φ z+z i*fderiv ℝ k.φ z (e i) := by

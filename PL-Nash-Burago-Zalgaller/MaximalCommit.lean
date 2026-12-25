@@ -1,5 +1,9 @@
-import TangentGeometry
-import FaceStepBase
+module
+
+public import TangentGeometry
+public import FaceStepBase
+
+@[expose] public section
 
 open Set Metric Topology
 namespace PL

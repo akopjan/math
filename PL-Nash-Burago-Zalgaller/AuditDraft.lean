@@ -1,4 +1,8 @@
-import Solution
+module
+
+public import Solution
+
+@[expose] public section
 
 #print axioms PL.supported_join_identity
 #print axioms PL.supported_join_defect

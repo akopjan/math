@@ -1,5 +1,9 @@
-import FlatListFrame
-import ContactDomainOverlap
+module
+
+public import FlatListFrame
+public import ContactDomainOverlap
+
+@[expose] public section
 
 /-! The complete constraint data of the flat lemma, built from exact
 contacts on a compact set. Constraints are indexed by lists of marks

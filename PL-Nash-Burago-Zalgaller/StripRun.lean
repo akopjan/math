@@ -1,5 +1,9 @@
-import FlatContactSequence
-import ShortExtension
+module
+
+public import FlatContactSequence
+public import ShortExtension
+
+@[expose] public section
 
 /-! The piecewise isometric approximation of the strip map (§8). Its slopes
 stay away from every contact isometry on the span of the active marks, with

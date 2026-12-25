@@ -1,6 +1,10 @@
-import TangentGeometry
-import PolarContactBridge
-import FaceStepBase
+module
+
+public import TangentGeometry
+public import PolarContactBridge
+public import FaceStepBase
+
+@[expose] public section
 
 noncomputable section
 open Matrix Set

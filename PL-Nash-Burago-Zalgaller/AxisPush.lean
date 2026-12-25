@@ -1,4 +1,8 @@
-import TubePerturbation
+module
+
+public import TubePerturbation
+
+@[expose] public section
 
 /-! Pushing a perturbation of the map of `τ` to all cofaces by a cutoff in the
 distance from `τ`. -/

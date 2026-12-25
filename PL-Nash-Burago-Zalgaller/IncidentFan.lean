@@ -1,5 +1,9 @@
-import TangentGeometry
-import SectorBounds
+module
+
+public import TangentGeometry
+public import SectorBounds
+
+@[expose] public section
 
 open Set
 open scoped RealInnerProductSpace

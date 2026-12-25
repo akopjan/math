@@ -1,5 +1,9 @@
-import PlaneWave
-import LongConditions
+module
+
+public import PlaneWave
+public import LongConditions
+
+@[expose] public section
 
 /-! Waves along `τ` keep the secant conditions on all cofaces when the
 exterior maps have orthogonal transverse parts along `τ`. -/

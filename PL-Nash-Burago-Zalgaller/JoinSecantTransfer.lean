@@ -1,6 +1,10 @@
-import JoinedSlope
-import JoinedFaceCommit
-import PieceSecant
+module
+
+public import JoinedSlope
+public import JoinedFaceCommit
+public import PieceSecant
+
+@[expose] public section
 
 noncomputable section
 open Set

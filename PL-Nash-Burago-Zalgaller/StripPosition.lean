@@ -1,5 +1,9 @@
-import StripMix
-import StripFold
+module
+
+public import StripMix
+public import StripFold
+
+@[expose] public section
 
 /-! Position of an admissible point of the blended map relative to the cut
 and the share of bad pieces there (§§9–10, (41)–(47)). -/

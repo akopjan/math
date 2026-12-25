@@ -1,5 +1,9 @@
-import SecantModel
-import ContactFrames
+module
+
+public import SecantModel
+public import ContactFrames
+
+@[expose] public section
 
 /-! Noncollision of the joins of a compatible family of new exterior maps on
 all unprocessed faces. -/

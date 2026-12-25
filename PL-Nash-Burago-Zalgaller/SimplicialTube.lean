@@ -1,5 +1,9 @@
-import MathlibImports
-import PolyhedralBridge
+module
+
+public import MathlibImports
+public import PolyhedralBridge
+
+@[expose] public section
 
 /-!
 # Simplicial Tubular Coordinates on Cofaces (Module B)

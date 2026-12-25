@@ -1,5 +1,9 @@
-import StripSoft
-import JoinGeometry
+module
+
+public import StripSoft
+public import JoinGeometry
+
+@[expose] public section
 
 /-! First-order change of the value of a join when its point and the angular
 parameter of the exterior map change (§12). The contact weights move so that the

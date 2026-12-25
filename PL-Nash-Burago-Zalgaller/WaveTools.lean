@@ -1,5 +1,9 @@
-import WaveNoCollision
-import WaveAlgebra
+module
+
+public import WaveNoCollision
+public import WaveAlgebra
+
+@[expose] public section
 
 /-! General tools for one wave step: gluing short maps, perturbation of a
 metric, the compact convex set of averaged wave derivatives. -/

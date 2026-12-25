@@ -1,6 +1,10 @@
-import ConeFrame
-import ConeTubePert
-import TubeCoherence
+module
+
+public import ConeFrame
+public import ConeTubePert
+public import TubeCoherence
+
+@[expose] public section
 
 /-! The conical form (34) around a face `τ` of positive dimension with
 cofaces, from a state whose exterior maps have orthogonal tube form. -/

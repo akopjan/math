@@ -1,6 +1,10 @@
-import StripSoft
-import JoinSlope
-import SkeletonState
+module
+
+public import StripSoft
+public import JoinSlope
+public import SkeletonState
+
+@[expose] public section
 
 /-! Consequences of the contact conditions of a strip point for the differential
 conditions (27) and (28) of a skeleton state. -/

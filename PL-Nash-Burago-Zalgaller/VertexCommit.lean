@@ -1,4 +1,8 @@
-import VertexMove
+module
+
+public import VertexMove
+
+@[expose] public section
 
 /-! The skeleton state after the modification near an unprocessed vertex. The
 vertex is the temporary axis of the new state. -/

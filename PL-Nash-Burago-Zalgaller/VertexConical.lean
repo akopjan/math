@@ -1,5 +1,9 @@
-import VertexCommit
-import ConicalOpen
+module
+
+public import VertexCommit
+public import ConicalOpen
+
+@[expose] public section
 
 /-! Lemma A (§7) for a vertex with cofaces: after the modification the exterior
 maps are exact cones `A + λ r (e + τ k)` near the vertex, which is the conical

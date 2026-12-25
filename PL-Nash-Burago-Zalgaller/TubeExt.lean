@@ -1,4 +1,8 @@
-import TubeData
+module
+
+public import TubeData
+
+@[expose] public section
 
 /-! The new exterior maps are strictly short immersions near the new admissible sets, they
 are compatible on common faces, and their contacts satisfy the state conditions. -/

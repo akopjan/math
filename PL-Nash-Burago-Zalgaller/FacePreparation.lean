@@ -1,6 +1,10 @@
-import MathlibImports
-import Preparation
-import SecantGeometry
+module
+
+public import MathlibImports
+public import Preparation
+public import SecantGeometry
+
+@[expose] public section
 
 noncomputable section
 

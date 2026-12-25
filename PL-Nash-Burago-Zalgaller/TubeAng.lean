@@ -1,6 +1,10 @@
-import TubeCone
-import ConicalOpen
-import LipCompact
+module
+
+public import TubeCone
+public import ConicalOpen
+public import LipCompact
+
+@[expose] public section
 
 /-! The angular map of a coface in tube coordinates: bounds, compatibility on common
 faces and the Lipschitz estimate of the term `r v(s,u)`. -/

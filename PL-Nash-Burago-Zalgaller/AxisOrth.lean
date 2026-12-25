@@ -1,4 +1,8 @@
-import AxisTransfer
+module
+
+public import AxisTransfer
+
+@[expose] public section
 
 /-! The orthogonal step together with the conditions along `τ`. -/
 

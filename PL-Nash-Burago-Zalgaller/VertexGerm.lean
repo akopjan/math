@@ -1,4 +1,8 @@
-import VertexFan
+module
+
+public import VertexFan
+
+@[expose] public section
 
 /-! Existence of the deformation at a vertex, for an abstract finite fan.
 The constants are chosen first; the two stages are then estimated separately

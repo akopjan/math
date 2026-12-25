@@ -1,5 +1,9 @@
-import SimplifiedStep
-import JoinNormalization
+module
+
+public import SimplifiedStep
+public import JoinNormalization
+
+@[expose] public section
 
 open Set
 open scoped BigOperators

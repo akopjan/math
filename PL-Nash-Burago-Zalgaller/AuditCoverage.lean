@@ -1,5 +1,9 @@
-import MaximalExteriorCore
-import JoinSegmentLocalization
+module
+
+public import MaximalExteriorCore
+public import JoinSegmentLocalization
+
+@[expose] public section
 
 #print axioms PL.markedJoin_limit_of_approximate_coverage
 #print axioms PL.smooth_lipschitz_approximation

@@ -1,4 +1,8 @@
-import SecantAlgebra
+module
+
+public import SecantAlgebra
+
+@[expose] public section
 
 /-! The secant criterion (30)-(32) for two joined points whose exterior
 arguments lie in two different charts.

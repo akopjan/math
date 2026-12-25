@@ -1,6 +1,10 @@
-import MathlibImports
-import CorrugationGlobal
-import SimultaneousJoin
+module
+
+public import MathlibImports
+public import CorrugationGlobal
+public import SimultaneousJoin
+
+@[expose] public section
 
 /-!
 # Global Lemma 3 Stability and Quantitative Uniform Comparison (Module D, §5)

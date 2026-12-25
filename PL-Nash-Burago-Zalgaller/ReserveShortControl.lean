@@ -1,5 +1,9 @@
-import ControlledExterior
-import CompactShort
+module
+
+public import ControlledExterior
+public import CompactShort
+
+@[expose] public section
 
 noncomputable section
 open Set Metric

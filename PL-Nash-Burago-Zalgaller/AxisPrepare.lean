@@ -1,5 +1,9 @@
-import AxisRun
-import LocalPlan
+module
+
+public import AxisRun
+public import LocalPlan
+
+@[expose] public section
 
 /-! The metric defect along a face with cofaces becomes small on the whole
 admissible exterior set of the face. -/

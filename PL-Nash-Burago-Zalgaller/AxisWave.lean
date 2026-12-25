@@ -1,4 +1,8 @@
-import AxisTransfer
+module
+
+public import AxisTransfer
+
+@[expose] public section
 
 /-! One wave along `τ` in the presence of cofaces, committed as a new state. -/
 

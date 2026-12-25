@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! Projective phases: a function with prescribed differential at one point
 which is constant along all the lines through given points. -/

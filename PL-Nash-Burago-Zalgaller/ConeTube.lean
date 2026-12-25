@@ -1,5 +1,9 @@
-import ConeFreeze
-import OrthogonalPair
+module
+
+public import ConeFreeze
+public import OrthogonalPair
+
+@[expose] public section
 
 /-! Conical perturbations around an unprocessed face `τ`. The transverse part
 `T(s) ζ` of the exterior maps is moved to `T(s) ζ + ‖ζ‖ Ψ((u,s,‖ζ‖),ζ/‖ζ‖)`, where

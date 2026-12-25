@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 open Set Topology Metric
 namespace PL

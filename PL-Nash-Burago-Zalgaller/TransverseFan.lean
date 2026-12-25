@@ -1,6 +1,10 @@
-import IncidentFan
-import TubeCoherence
-import Mathlib.Analysis.Convex.Intrinsic
+module
+
+public import IncidentFan
+public import TubeCoherence
+public import Mathlib.Analysis.Convex.Intrinsic
+
+@[expose] public section
 
 open Set Metric Topology Geometry
 open scoped BigOperators RealInnerProductSpace

@@ -1,5 +1,9 @@
-import AxisFan
-import Perturbation
+module
+
+public import AxisFan
+public import Perturbation
+
+@[expose] public section
 
 /-! Perturbations supported in shrinking tubes around an unprocessed face `τ`:
 all hypotheses of the replacement theorem reduce to statements at points of

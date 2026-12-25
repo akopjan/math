@@ -1,5 +1,9 @@
-import JoinSlopeLimit
-import JoinSecantTransfer
+module
+
+public import JoinSlopeLimit
+public import JoinSecantTransfer
+
+@[expose] public section
 
 noncomputable section
 open Matrix Set

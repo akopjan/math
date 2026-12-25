@@ -1,8 +1,12 @@
-import MathlibImports
-import SkeletonState
-import FacePreparation
-import CorrugationDensity
-import Preparation
+module
+
+public import MathlibImports
+public import SkeletonState
+public import FacePreparation
+public import CorrugationDensity
+public import Preparation
+
+@[expose] public section
 
 /-!
 # Full Face Preparation (§7)

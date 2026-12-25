@@ -1,10 +1,14 @@
-import MathlibImports
-import SimultaneousJoin
-import SecantGeometry
-import FacePreparation
-import PolyhedralSubdivision
-import SimplicialRefinement
-import Globalization
+module
+
+public import MathlibImports
+public import SimultaneousJoin
+public import SecantGeometry
+public import FacePreparation
+public import PolyhedralSubdivision
+public import SimplicialRefinement
+public import Globalization
+
+@[expose] public section
 
 /-!
 # Skeleton State and Secant Injectivity Criterion (§§5–6)

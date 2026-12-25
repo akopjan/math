@@ -1,5 +1,9 @@
-import FaceNoCollision
-import FaceGluing
+module
+
+public import FaceNoCollision
+public import FaceGluing
+
+@[expose] public section
 
 /-! The joined global map of a compatible family of new exterior maps on all
 unprocessed faces. -/

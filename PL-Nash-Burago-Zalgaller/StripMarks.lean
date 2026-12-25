@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! New marks on a processed face (§8): the vertices of the exact cells of a
 piecewise isometric map in the slice of the face. A vertex is determined by

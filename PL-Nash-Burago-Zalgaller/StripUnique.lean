@@ -1,5 +1,9 @@
-import StripPath
-import StripJoin
+module
+
+public import StripPath
+public import StripJoin
+
+@[expose] public section
 
 /-! Joins of the strip map near one point of the axis (§12). A point which is written by
 marks and by one point near `t₀` has only joins with exterior points near `t₀`. Hence two

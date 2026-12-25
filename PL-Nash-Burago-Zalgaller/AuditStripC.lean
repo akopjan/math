@@ -1,4 +1,8 @@
-import FaceStep
+module
+
+public import FaceStep
+
+@[expose] public section
 
 /-! Axioms of Lemma C (§§9–12) and of its main steps. -/
 

@@ -1,4 +1,8 @@
-import FaceTube
+module
+
+public import FaceTube
+
+@[expose] public section
 
 /-! Restriction of the open domains of the exterior maps. -/
 

@@ -1,31 +1,35 @@
-import MathlibImports
-import FaceStepBase
-import FaceFold
-import TubeCoherence
-import TransverseFan
-import UniformFan
-import FanProjection
-import JoinNormalization
-import ExteriorRetraction
-import FacePrepFull
-import PolyhedralBridge
-import SimplicialTube
-import CorrugationGlobal
-import Lemma3Global
-import Lemma2Local
-import ActiveGeometry
-import PLTangentFan
-import IncidentFan
-import NormalTransport
-import CompactShort
-import PieceSecant
-import MaximalCommit
-import SimplifiedStep
-import SimplifiedAffineJoin
-import SimplifiedStrip
-import RankMarks
-import JoinedFaceCommit
-import FacePreparationCommit
+module
+
+public import MathlibImports
+public import FaceStepBase
+public import FaceFold
+public import TubeCoherence
+public import TransverseFan
+public import UniformFan
+public import FanProjection
+public import JoinNormalization
+public import ExteriorRetraction
+public import FacePrepFull
+public import PolyhedralBridge
+public import SimplicialTube
+public import CorrugationGlobal
+public import Lemma3Global
+public import Lemma2Local
+public import ActiveGeometry
+public import PLTangentFan
+public import IncidentFan
+public import NormalTransport
+public import CompactShort
+public import PieceSecant
+public import MaximalCommit
+public import SimplifiedStep
+public import SimplifiedAffineJoin
+public import SimplifiedStrip
+public import RankMarks
+public import JoinedFaceCommit
+public import FacePreparationCommit
+
+@[expose] public section
 
 /-!
 # Concrete Single-Face Skeleton Transition (`FaceStep.lean`)

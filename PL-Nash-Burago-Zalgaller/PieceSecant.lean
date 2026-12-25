@@ -1,4 +1,8 @@
-import CompactShort
+module
+
+public import CompactShort
+
+@[expose] public section
 
 open Set
 namespace PL

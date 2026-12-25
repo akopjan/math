@@ -1,5 +1,9 @@
-import Lemma2Local
-import SkeletonState
+module
+
+public import Lemma2Local
+public import SkeletonState
+
+@[expose] public section
 
 open Set Metric Filter Topology
 open scoped RealInnerProductSpace

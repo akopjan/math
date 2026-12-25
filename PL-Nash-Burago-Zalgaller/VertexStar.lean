@@ -1,8 +1,12 @@
-import VertexGerm
-import IncidentFan
-import ConeCancellation
-import OldFaceCoverage
-import TubeCoherence
+module
+
+public import VertexGerm
+public import IncidentFan
+public import ConeCancellation
+public import OldFaceCoverage
+public import TubeCoherence
+
+@[expose] public section
 
 /-! The star of an unprocessed vertex in a skeleton state, and the abstract fan
 of the derivatives of its exterior maps (§7, `k = 0`). -/

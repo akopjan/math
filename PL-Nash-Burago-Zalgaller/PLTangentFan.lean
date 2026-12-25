@@ -1,5 +1,9 @@
-import PLJoinLocal
-import JoinCoverage
+module
+
+public import PLJoinLocal
+public import JoinCoverage
+
+@[expose] public section
 
 open Set Metric Topology
 namespace PL

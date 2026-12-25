@@ -1,4 +1,8 @@
-import StripHigh
+module
+
+public import StripHigh
+
+@[expose] public section
 
 /-! The parameters of one strip map as functions of the accuracy `ε` and of the
 height `R` of the cut: `β = ε²`, `b = ε⁶`, `ω₀ = R³`; the short map is used below

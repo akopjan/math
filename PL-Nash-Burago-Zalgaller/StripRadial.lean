@@ -1,4 +1,8 @@
-import StripKernel
+module
+
+public import StripKernel
+
+@[expose] public section
 
 /-! Share of the pieces on which a mark is not exact (§10). The radial
 derivative of the squared contact defect is integrated by parts against the

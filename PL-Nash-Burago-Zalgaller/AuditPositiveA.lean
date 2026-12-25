@@ -1,4 +1,8 @@
-import PositivePreparation
+module
+
+public import PositivePreparation
+
+@[expose] public section
 
 /-! Axioms of Lemma A (§7) for faces of positive dimension with cofaces. -/
 

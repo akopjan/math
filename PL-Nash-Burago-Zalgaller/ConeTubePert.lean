@@ -1,5 +1,9 @@
-import ConeTube
-import TubePerturbation
+module
+
+public import ConeTube
+public import TubePerturbation
+
+@[expose] public section
 
 /-! A family of conical profiles gives a tube perturbation. -/
 

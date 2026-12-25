@@ -1,5 +1,9 @@
-import FaceNoCollision
-import FaceGluing
+module
+
+public import FaceNoCollision
+public import FaceGluing
+
+@[expose] public section
 
 /-! Glueing joins over all unprocessed faces, for an arbitrary finite list of marks and
 arbitrary short values on the processed faces. In contrast to `LateFamily` no skeleton

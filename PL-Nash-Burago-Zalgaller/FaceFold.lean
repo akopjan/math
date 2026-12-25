@@ -1,5 +1,9 @@
-import FaceBoundary
-import BrehmExtension
+module
+
+public import FaceBoundary
+public import BrehmExtension
+
+@[expose] public section
 
 open Set Metric Topology Geometry
 open scoped BigOperators RealInnerProductSpace

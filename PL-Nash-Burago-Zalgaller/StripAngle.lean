@@ -1,8 +1,12 @@
-import StripSeq
-import StripSoft
-import StripCoord
-import NormalProjection
-import NormalFrames
+module
+
+public import StripSeq
+public import StripSoft
+public import StripCoord
+public import NormalProjection
+public import NormalFrames
+
+@[expose] public section
 
 /-! The strip map with a small transverse angular term (§11). At points which are
 admissible for all marks it satisfies the same contact conditions as the strip map,

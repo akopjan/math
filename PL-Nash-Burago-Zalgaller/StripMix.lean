@@ -1,5 +1,9 @@
-import StripRadial
-import StripProb
+module
+
+public import StripRadial
+public import StripProb
+
+@[expose] public section
 
 /-! The random choice between the joined map and the short map (§§9–10): one
 probability space for both branches, the derivative of the blend and the

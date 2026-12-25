@@ -1,5 +1,9 @@
-import WaveFields
-import WaveAnalysis
+module
+
+public import WaveFields
+public import WaveAnalysis
+
+@[expose] public section
 
 /-! The projection orthogonal to the image of an injective operator, and its
 smooth dependence on the operator. -/

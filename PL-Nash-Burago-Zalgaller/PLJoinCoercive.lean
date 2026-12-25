@@ -1,5 +1,9 @@
-import CompactShort
-import Lemma2Local
+module
+
+public import CompactShort
+public import Lemma2Local
+
+@[expose] public section
 
 open Set
 open scoped RealInnerProductSpace

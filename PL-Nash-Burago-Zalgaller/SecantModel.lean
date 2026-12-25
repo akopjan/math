@@ -1,5 +1,9 @@
-import SecantCore
-import PairGeometry
+module
+
+public import SecantCore
+public import PairGeometry
+
+@[expose] public section
 
 /-! A local model of the secants of new exterior maps near a limiting
 admissible point, for two points in two arbitrary faces, and the resulting

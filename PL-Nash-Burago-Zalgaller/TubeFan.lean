@@ -1,7 +1,11 @@
-import TubeDeriv
-import StripFan
-import FaceNoCollision
-import VertexStar
+module
+
+public import TubeDeriv
+public import StripFan
+public import FaceNoCollision
+public import VertexStar
+
+@[expose] public section
 
 /-! Two cofaces at a common point of the tube: the strip data agree, and the
 differential fan of the new exterior maps is injective. -/

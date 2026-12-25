@@ -1,6 +1,5 @@
 name = "PLIsometricApproximation"
 version = "0.1.0"
-allowNonModules = true
 defaultTargets = ["Solution", "ExteriorRetraction"]
 
 [[require]]
@@ -568,6 +567,9 @@ name = "PositivePreparation"
 
 [[lean_lib]]
 name = "Lemma1Head"
+
+[[lean_lib]]
+name = "Lemma1Head2"
 
 [[lean_lib]]
 name = "Lemma1Export"

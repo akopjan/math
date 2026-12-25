@@ -1,8 +1,12 @@
-import FaceStepBase
-import OldFaceCoverage
-import TransverseFan
-import JoinedFaceCommit
-import MaximalControlled
+module
+
+public import FaceStepBase
+public import OldFaceCoverage
+public import TransverseFan
+public import JoinedFaceCommit
+public import MaximalControlled
+
+@[expose] public section
 
 /-! Replacing the exterior map of one maximal unprocessed face. This is the
 state-update part of §7 for a maximal face: all conditions on the new

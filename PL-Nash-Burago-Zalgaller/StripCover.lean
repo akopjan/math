@@ -1,4 +1,8 @@
-import StripLocal
+module
+
+public import StripLocal
+
+@[expose] public section
 
 /-! Coverage of a fixed ball around an admissible point by joins of every
 short map close to the background, and the position of the joined value (§9,

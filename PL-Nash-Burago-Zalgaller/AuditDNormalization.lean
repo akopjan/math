@@ -1,5 +1,9 @@
-import ActiveListExtraction
-import CommonActiveInverse
+module
+
+public import ActiveListExtraction
+public import CommonActiveInverse
+
+@[expose] public section
 
 #print axioms PL.OldActiveConfig.image_point
 #print axioms PL.OldActiveConfig.positive_outside

@@ -1,7 +1,11 @@
-import MathlibImports
-import StripTransition
-import Injectivity
-import SkeletonInduction
+module
+
+public import MathlibImports
+public import StripTransition
+public import Injectivity
+public import SkeletonInduction
+
+@[expose] public section
 
 /-!
 # Point Separation After Adding a Face (§12)

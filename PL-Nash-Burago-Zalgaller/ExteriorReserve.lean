@@ -1,5 +1,9 @@
-import UniformFan
-import OldFaceCoverage
+module
+
+public import UniformFan
+public import OldFaceCoverage
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology Geometry

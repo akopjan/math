@@ -1,4 +1,8 @@
-import Lemma1Head
+module
+
+public import Lemma1Head2
+
+@[expose] public section
 
 noncomputable section
 open Set Matrix BigOperators Topology Metric

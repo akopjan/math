@@ -1,6 +1,10 @@
-import SmoothJoinLocal
-import JoinCoverage
-import ActiveFrame
+module
+
+public import SmoothJoinLocal
+public import JoinCoverage
+public import ActiveFrame
+
+@[expose] public section
 
 open Set
 open scoped RealInnerProductSpace

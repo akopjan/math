@@ -1,5 +1,9 @@
-import ConePole
-import VertexConical
+module
+
+public import ConePole
+public import VertexConical
+
+@[expose] public section
 
 /-! The profile of the conical form. The transverse linear map is moved first
 to a small cone with a definite height over the pole, then to the cone

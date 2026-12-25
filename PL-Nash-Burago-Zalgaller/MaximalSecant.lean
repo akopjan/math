@@ -1,7 +1,11 @@
-import MaximalControlled
-import JoinSegmentLocalization
-import JoinSecantTransfer
-import ActiveGeometry
+module
+
+public import MaximalControlled
+public import JoinSegmentLocalization
+public import JoinSecantTransfer
+public import ActiveGeometry
+
+@[expose] public section
 
 /-! The secant argument at a maximal face: joined collisions with a
 common limiting exterior point are impossible. -/

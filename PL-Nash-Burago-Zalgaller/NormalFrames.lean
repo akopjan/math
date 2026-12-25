@@ -1,5 +1,9 @@
-import WaveFields
-import NormalProjection
+module
+
+public import WaveFields
+public import NormalProjection
+
+@[expose] public section
 
 /-! Orthonormal normal frames along a compact set: a continuous frame of the
 complement to a family of injective maps, and its smooth version on a

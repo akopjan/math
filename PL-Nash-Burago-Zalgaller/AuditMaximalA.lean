@@ -1,4 +1,8 @@
-import MaximalPreparation
+module
+
+public import MaximalPreparation
+
+@[expose] public section
 
 /-! Axiom audit of Lemma A (§7) on a maximal face and of its main steps. -/
 

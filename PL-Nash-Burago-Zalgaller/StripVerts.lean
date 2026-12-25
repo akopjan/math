@@ -1,6 +1,10 @@
-import StripRun
-import StripMarks
-import StripFull
+module
+
+public import StripRun
+public import StripMarks
+public import StripFull
+
+@[expose] public section
 
 /-! The new marks of the strip run (§8) and their number near one point (§13, Step 1).
 The marks are the vertices of the exact cells in the face plane. All marks which are

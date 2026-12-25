@@ -1,6 +1,10 @@
-import MultiCommit
-import ContactPersistence
-import TangentGeometry
+module
+
+public import MultiCommit
+public import ContactPersistence
+public import TangentGeometry
+
+@[expose] public section
 
 /-! The differential conditions (27), (28) and the injectivity of the fans for
 late members of a sequence of new exterior maps with a secant model. -/

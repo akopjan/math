@@ -1,6 +1,10 @@
-import JoinedFaceCommit
-import OldFaceCoverage
-import Lemma3Global
+module
+
+public import JoinedFaceCommit
+public import OldFaceCoverage
+public import Lemma3Global
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

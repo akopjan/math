@@ -1,7 +1,11 @@
-import ExteriorSequence
-import ExteriorReplacement
-import FaceCoverageNoInverse
-import FaceNormalization
+module
+
+public import ExteriorSequence
+public import ExteriorReplacement
+public import FaceCoverageNoInverse
+public import FaceNormalization
+
+@[expose] public section
 
 /-! Coverage of an unprocessed face by joins of a nearby exterior map, when
 the face may have unprocessed boundary faces. The admissible set then touches

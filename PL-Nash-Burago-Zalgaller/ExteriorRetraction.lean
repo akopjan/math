@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Convex.Contractible
-import Mathlib.Topology.Maps.Proper.Basic
-import JoinCompact
+module
+
+public import Mathlib.Analysis.Convex.Contractible
+public import Mathlib.Topology.Maps.Proper.Basic
+public import JoinCompact
+
+@[expose] public section
 
 /-! The retraction onto the admissible exterior used in §7. Coverage and
 positive exterior weights are explicit geometric hypotheses from §5. -/

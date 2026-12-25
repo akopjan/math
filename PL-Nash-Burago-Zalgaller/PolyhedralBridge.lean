@@ -1,6 +1,10 @@
-import MathlibImports
-import SimplicialRefinement
-import SkeletonState
+module
+
+public import MathlibImports
+public import SimplicialRefinement
+public import SkeletonState
+
+@[expose] public section
 
 /-!
 # Polyhedral-to-Hyperplane Bridge (Module A)

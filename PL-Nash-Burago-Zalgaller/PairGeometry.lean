@@ -1,8 +1,12 @@
-import FaceSequence
-import ContactPersistence
-import TubeCoherence
-import FanProjection
-import TangentGeometry
+module
+
+public import FaceSequence
+public import ContactPersistence
+public import TubeCoherence
+public import FanProjection
+public import TangentGeometry
+
+@[expose] public section
 
 /-! Two simplices of a polyhedron with a common point: transition of the
 charts, comparison of points through the common face, carriers, and contact

@@ -1,4 +1,8 @@
-import SkeletonState
+module
+
+public import SkeletonState
+
+@[expose] public section
 
 open Set Filter Topology Metric
 open scoped BigOperators RealInnerProductSpace

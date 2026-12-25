@@ -1,4 +1,8 @@
-import StripNew
+module
+
+public import StripNew
+
+@[expose] public section
 
 /-! The strip map near one contact centre with old and new marks (§9). For every
 fixed accuracy and all sufficiently small cuts `R`, the points which are admissible

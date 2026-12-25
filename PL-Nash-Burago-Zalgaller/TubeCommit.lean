@@ -1,6 +1,10 @@
-import TubeExists
-import TubeNoCollision
-import Globalization
+module
+
+public import TubeExists
+public import TubeNoCollision
+public import Globalization
+
+@[expose] public section
 
 /-! **Lemma C (§§9–12).** Late maps of a sequence of steps in the tube of a prepared face are
 injective on a common cover; one of them is the map of the new state. -/

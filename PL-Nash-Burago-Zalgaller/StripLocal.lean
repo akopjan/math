@@ -1,6 +1,10 @@
-import OpenFaceCoverage
-import MixedGeometry
-import ShortExtension
+module
+
+public import OpenFaceCoverage
+public import MixedGeometry
+public import ShortExtension
+
+@[expose] public section
 
 /-! Joins of a short map with the old marks near one admissible point `t₀`
 (§§8–9): the exterior mass, localization of the exterior point, coverage of a

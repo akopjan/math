@@ -1,5 +1,9 @@
-import AxisSmooth
-import AxisWave
+module
+
+public import AxisSmooth
+public import AxisWave
+
+@[expose] public section
 
 /-! A finite plan of waves along a face with cofaces. -/
 

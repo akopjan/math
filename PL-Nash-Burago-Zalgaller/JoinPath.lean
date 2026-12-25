@@ -1,5 +1,9 @@
-import JoinSlope
-import SmoothJoinLocal
+module
+
+public import JoinSlope
+public import SmoothJoinLocal
+
+@[expose] public section
 
 /-! Injectivity along a path of joins (§12). The points of the joins move along a
 segment and the angular parameter moves along another segment. Testing the value

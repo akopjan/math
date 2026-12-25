@@ -1,5 +1,9 @@
-import JoinPath
-import StripFinal
+module
+
+public import JoinPath
+public import StripFinal
+
+@[expose] public section
 
 /-! A lower bound for the strip map along a segment (§12). The joins over the points of
 the segment have exterior points near one point of the axis; the angular parameter is

@@ -1,4 +1,8 @@
-import StripBlend
+module
+
+public import StripBlend
+
+@[expose] public section
 
 /-! Condition (27) for the blended map where the smooth strip has a definite
 weight (§10): the slopes are compared with the tangent map at the centre. -/

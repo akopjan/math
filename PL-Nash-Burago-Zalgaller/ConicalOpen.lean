@@ -1,4 +1,8 @@
-import FaceTube
+module
+
+public import FaceTube
+
+@[expose] public section
 
 /-! The conical form (34) on a full neighbourhood. `ConicalFaceState` records
 (34) at the points of the cofaces. The derivatives of the new exterior maps are

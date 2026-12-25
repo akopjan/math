@@ -1,8 +1,12 @@
-import MathlibImports
-import Contact
-import Slope
-import WaveSlope
-import Folding
+module
+
+public import MathlibImports
+public import Contact
+public import Slope
+public import WaveSlope
+public import Folding
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,8 @@
-import ContactFrameFixed
+module
+
+public import ContactFrameFixed
+
+@[expose] public section
 
 noncomputable section
 open Set

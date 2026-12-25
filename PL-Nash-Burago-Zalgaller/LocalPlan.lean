@@ -1,6 +1,10 @@
-import ContactPersistence
-import MetricSplit
-import ProjectivePhase
+module
+
+public import ContactPersistence
+public import MetricSplit
+public import ProjectivePhase
+
+@[expose] public section
 
 /-! The phases of a wave plan near one admissible exterior point. -/
 

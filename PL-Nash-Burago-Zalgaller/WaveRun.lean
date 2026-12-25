@@ -1,4 +1,8 @@
-import WaveStep
+module
+
+public import WaveStep
+
+@[expose] public section
 
 /-! A finite plan of waves on a maximal face. Each wave is committed as a new
 state; the errors add up, the prescribed rank-one metric terms add up. -/

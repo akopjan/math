@@ -1,5 +1,9 @@
-import TangentGeometry
-import FaceStepBase
+module
+
+public import TangentGeometry
+public import FaceStepBase
+
+@[expose] public section
 
 noncomputable section
 open Set

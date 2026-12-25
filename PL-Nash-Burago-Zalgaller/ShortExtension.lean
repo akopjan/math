@@ -1,4 +1,8 @@
-import ExteriorPLApprox
+module
+
+public import ExteriorPLApprox
+
+@[expose] public section
 
 noncomputable section
 open Set Metric

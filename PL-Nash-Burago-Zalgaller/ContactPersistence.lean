@@ -1,4 +1,8 @@
-import WaveNoCollision
+module
+
+public import WaveNoCollision
+
+@[expose] public section
 
 /-! Persistence of the differential conditions (27) and (28), with an
 arbitrarily small loss, for exterior maps whose derivatives cluster only at

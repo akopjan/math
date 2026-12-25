@@ -1,5 +1,9 @@
-import MathlibImports
-import SimultaneousJoin
+module
+
+public import MathlibImports
+public import SimultaneousJoin
+
+@[expose] public section
 
 /-!
 # Local Lemma 2 (Smooth & PL Cases) and Global Lemma 3 Existence (§§4–5)

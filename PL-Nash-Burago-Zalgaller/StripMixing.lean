@@ -1,5 +1,9 @@
-import MathlibImports
-import MixedGeometry
+module
+
+public import MathlibImports
+public import MixedGeometry
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,8 @@
-import JoinSystem
+module
+
+public import JoinSystem
+
+@[expose] public section
 
 /-! A system of joins with the differential conditions of a skeleton state is a skeleton
 state. The set of processed faces and the list of marks are those of the system. -/

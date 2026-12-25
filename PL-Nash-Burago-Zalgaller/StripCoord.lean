@@ -1,5 +1,9 @@
-import MaximalControlled
-import StripLocal
+module
+
+public import MaximalControlled
+public import StripLocal
+
+@[expose] public section
 
 /-! Coordinates of the strip (§8): the plane of a face together with a height, and
 the compactness lemma which turns strict shortness on a compact set into a

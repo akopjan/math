@@ -1,7 +1,11 @@
-import SkeletonState
-import TangentGeometry
-import SimplicialTube
-import SmoothGlobal
+module
+
+public import SkeletonState
+public import TangentGeometry
+public import SimplicialTube
+public import SmoothGlobal
+
+@[expose] public section
 
 open Set
 open scoped BigOperators RealInnerProductSpace

@@ -1,7 +1,11 @@
-import Slope
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
+module
+
+public import Slope
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
+
+@[expose] public section
 
 /-!
 # Invertibility of the normalized slope matrix (Eqs. (11)–(12))

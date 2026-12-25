@@ -1,4 +1,8 @@
-import FanProjection
+module
+
+public import FanProjection
+
+@[expose] public section
 
 open Filter Set Topology
 open scoped BigOperators RealInnerProductSpace

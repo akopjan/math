@@ -1,5 +1,9 @@
-import StripParams
-import StripContact
+module
+
+public import StripParams
+public import StripContact
+
+@[expose] public section
 
 /-! Strictness of the derivative of the blended map in the layer, and its
 distance to a fixed isometry. -/

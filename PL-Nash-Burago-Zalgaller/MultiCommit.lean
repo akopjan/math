@@ -1,4 +1,8 @@
-import MultiMap
+module
+
+public import MultiMap
+
+@[expose] public section
 
 /-! New states from a compatible family of new exterior maps on all
 unprocessed faces, possibly with a temporary axis. -/

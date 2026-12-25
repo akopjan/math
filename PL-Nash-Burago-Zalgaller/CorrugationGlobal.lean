@@ -1,7 +1,11 @@
-import MathlibImports
-import SimplicialTube
-import FacePrepFull
-import CorrugationDensity
+module
+
+public import MathlibImports
+public import SimplicialTube
+public import FacePrepFull
+public import CorrugationDensity
+
+@[expose] public section
 
 /-!
 # Global §7 Preparation: Periodic Wave Extension, Normal Frame Transport, and Finite Wave Composition (Module C)

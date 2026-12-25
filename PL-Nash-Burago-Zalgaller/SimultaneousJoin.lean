@@ -1,6 +1,10 @@
-import MathlibImports
-import JoinGeometry
-import JoinCompact
+module
+
+public import MathlibImports
+public import JoinGeometry
+public import JoinCompact
+
+@[expose] public section
 
 noncomputable section
 

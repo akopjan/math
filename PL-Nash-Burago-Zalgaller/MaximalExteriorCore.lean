@@ -1,7 +1,11 @@
-import MaximalExterior
-import FaceCoverageNoInverse
-import ExteriorReserve
-import ExteriorPLApprox
+module
+
+public import MaximalExterior
+public import FaceCoverageNoInverse
+public import ExteriorReserve
+public import ExteriorPLApprox
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

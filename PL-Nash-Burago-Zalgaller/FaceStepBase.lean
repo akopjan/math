@@ -1,5 +1,9 @@
-import MathlibImports
-import SkeletonState
+module
+
+public import MathlibImports
+public import SkeletonState
+
+@[expose] public section
 
 /-! Local face-step data and the isolated-vertex transition. -/
 

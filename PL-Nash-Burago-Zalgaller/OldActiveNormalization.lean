@@ -1,4 +1,8 @@
-import OldActiveConfig
+module
+
+public import OldActiveConfig
+
+@[expose] public section
 open Filter Set Topology
 open scoped BigOperators RealInnerProductSpace
 namespace PL

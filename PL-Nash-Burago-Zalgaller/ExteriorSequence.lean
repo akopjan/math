@@ -1,5 +1,9 @@
-import ExteriorReplacement
-import ExteriorNoncollision
+module
+
+public import ExteriorReplacement
+public import ExteriorNoncollision
+
+@[expose] public section
 
 /-! Sequences of smooth exterior maps converging to the old one: limits of
 admissible points, coverage, values on processed faces. -/

@@ -1,4 +1,8 @@
-import FaceStepBase
+module
+
+public import FaceStepBase
+
+@[expose] public section
 
 /-! The interface between the preparation (§7) and the strip transition
 (§§8–12) of a face which has cofaces. Besides the longitudinal bound (33) it

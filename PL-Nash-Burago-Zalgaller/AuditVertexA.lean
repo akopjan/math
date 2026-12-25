@@ -1,4 +1,8 @@
-import VertexConical
+module
+
+public import VertexConical
+
+@[expose] public section
 
 /-! Axiom audit of Lemma A (§7) for a vertex with cofaces and of its main steps. -/
 

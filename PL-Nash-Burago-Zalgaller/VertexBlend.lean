@@ -1,4 +1,8 @@
-import VertexCone
+module
+
+public import VertexCone
+
+@[expose] public section
 
 /-! Blending of two maps by a cutoff with small logarithmic derivative (§7).
 Both the Lipschitz constant and a uniform lower bound survive the blending. -/

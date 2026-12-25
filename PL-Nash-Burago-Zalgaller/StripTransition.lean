@@ -1,7 +1,11 @@
-import MathlibImports
-import FacePrepFull
-import StripMixing
-import Lemma1
+module
+
+public import MathlibImports
+public import FacePrepFull
+public import StripMixing
+public import Lemma1
+
+@[expose] public section
 
 /-!
 # Strip Transition, Mollified Blending, and Link Restoration (§§8–11)

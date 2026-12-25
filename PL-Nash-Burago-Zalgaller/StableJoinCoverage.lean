@@ -1,6 +1,10 @@
-import SmoothGlobal
-import JoinLimit
-import SmoothShortApprox
+module
+
+public import SmoothGlobal
+public import JoinLimit
+public import SmoothShortApprox
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology Filter MeasureTheory

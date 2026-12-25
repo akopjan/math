@@ -1,6 +1,10 @@
-import CommonActiveInverse
-import ActiveListExtraction
-import FaceBoundary
+module
+
+public import CommonActiveInverse
+public import ActiveListExtraction
+public import FaceBoundary
+
+@[expose] public section
 
 /-! Limits of joined representations of a sequence of points in one
 unprocessed face, and comparison of two such limits. -/

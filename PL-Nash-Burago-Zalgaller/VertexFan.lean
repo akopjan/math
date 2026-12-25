@@ -1,4 +1,8 @@
-import VertexBlend
+module
+
+public import VertexBlend
+
+@[expose] public section
 
 /-! The deformation at a vertex (§7, `k = 0`), for an abstract finite fan.
 

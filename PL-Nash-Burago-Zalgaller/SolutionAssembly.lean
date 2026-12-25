@@ -1,4 +1,8 @@
-import FaceStepBase
+module
+
+public import FaceStepBase
+
+@[expose] public section
 
 open Set Topology
 

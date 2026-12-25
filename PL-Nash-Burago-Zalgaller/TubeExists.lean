@@ -1,4 +1,8 @@
-import TubeSmall
+module
+
+public import TubeSmall
+
+@[expose] public section
 
 /-! Existence of the tube around a prepared face and of arbitrarily fine steps in it. -/
 

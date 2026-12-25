@@ -1,5 +1,9 @@
-import LateConditions
-import TransverseFrames
+module
+
+public import LateConditions
+public import TransverseFrames
+
+@[expose] public section
 
 /-! Persistence of the conditions (27) and (28) on one face with a constant
 which may be smaller than the constant of the state. Only the derivatives in

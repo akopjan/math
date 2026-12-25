@@ -1,6 +1,10 @@
-import OldActiveNormalization
-import MaximalExteriorCore
-import Mathlib.Data.Nat.Nth
+module
+
+public import OldActiveNormalization
+public import MaximalExteriorCore
+public import Mathlib.Data.Nat.Nth
+
+@[expose] public section
 
 noncomputable section
 open Filter Set Topology

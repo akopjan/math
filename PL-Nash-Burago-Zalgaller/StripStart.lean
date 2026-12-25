@@ -1,6 +1,10 @@
-import StripPosition
-import PieceSecant
-import ShortExtension
+module
+
+public import StripPosition
+public import PieceSecant
+public import ShortExtension
+
+@[expose] public section
 
 /-! The local data of §9 at one contact centre, obtained from a piecewise
 isometric approximation of the strip map. -/

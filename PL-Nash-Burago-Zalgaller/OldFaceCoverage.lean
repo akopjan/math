@@ -1,6 +1,10 @@
-import JoinCoverage
-import JoinNormalization
-import SmoothJoinLocal
+module
+
+public import JoinCoverage
+public import JoinNormalization
+public import SmoothJoinLocal
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

@@ -1,4 +1,8 @@
-import WaveNoCollision
+module
+
+public import WaveNoCollision
+
+@[expose] public section
 
 /-! Linear algebra of one harmonic wave (36). At a point the derivative of the
 wave is `A + α ⊗ (c P + d Q)` with `P = (b²/2) g` and `Q = √2 b e`, where `g`

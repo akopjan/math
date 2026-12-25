@@ -1,4 +1,8 @@
-import FaceCorrugationBase
+module
+
+public import FaceCorrugationBase
+
+@[expose] public section
 
 noncomputable section
 open scoped BigOperators RealInnerProductSpace

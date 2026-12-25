@@ -1,6 +1,10 @@
-import WaveRun
-import LocalPlan
-import FacePreparationCommit
+module
+
+public import WaveRun
+public import LocalPlan
+public import FacePreparationCommit
+
+@[expose] public section
 
 /-! Preparation of a maximal face: the metric defect in the face directions
 becomes small on the whole admissible exterior set. -/

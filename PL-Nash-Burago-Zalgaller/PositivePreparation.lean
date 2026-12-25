@@ -1,5 +1,9 @@
-import ConicalAxis
-import AxisPrepare
+module
+
+public import ConicalAxis
+public import AxisPrepare
+
+@[expose] public section
 
 /-! **Lemma A (§7) for faces of positive dimension with cofaces.** -/
 

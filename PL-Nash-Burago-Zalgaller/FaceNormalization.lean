@@ -1,4 +1,8 @@
-import ExteriorNoncollision
+module
+
+public import ExteriorNoncollision
+
+@[expose] public section
 
 /-! Normalization (29) of two limiting joins in two arbitrary unprocessed
 faces. In contrast to `MaximalLimitSide` no face has to be maximal: both joins

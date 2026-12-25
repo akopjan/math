@@ -1,8 +1,12 @@
-import PolyhedralBridge
-import BrehmExtension
-import MaximalCommit
-import JoinCoverage
-import Globalization
+module
+
+public import PolyhedralBridge
+public import BrehmExtension
+public import MaximalCommit
+public import JoinCoverage
+public import Globalization
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

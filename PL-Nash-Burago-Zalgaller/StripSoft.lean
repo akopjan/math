@@ -1,4 +1,8 @@
-import SkeletonState
+module
+
+public import SkeletonState
+
+@[expose] public section
 
 /-! Contact conditions at one point of a strip, with a transverse frame, and their
 stability under small changes of the point, of the value and of the derivative

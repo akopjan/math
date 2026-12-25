@@ -1,4 +1,8 @@
-import TubeRep
+module
+
+public import TubeRep
+
+@[expose] public section
 
 /-! Two points of the tube with the same new value near one point of the prepared face are
 equal (§12), for one fixed step. -/

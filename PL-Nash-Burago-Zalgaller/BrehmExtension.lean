@@ -1,6 +1,10 @@
-import FaceStepBase
-import Correction
-import ActiveFrame
+module
+
+public import FaceStepBase
+public import Correction
+public import ActiveFrame
+
+@[expose] public section
 
 open Set Metric Topology
 open scoped BigOperators RealInnerProductSpace

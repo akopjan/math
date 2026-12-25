@@ -1,5 +1,9 @@
-import StripChart
-import StripAngle
+module
+
+public import StripChart
+public import StripAngle
+
+@[expose] public section
 
 /-! The strip data of a prepared face: `StripSetup` and its transverse frame,
 from the conical form (34). -/

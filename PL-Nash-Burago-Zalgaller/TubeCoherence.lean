@@ -1,6 +1,10 @@
-import SimplicialTube
-import BrehmExtension
-import ActiveGeometry
+module
+
+public import SimplicialTube
+public import BrehmExtension
+public import ActiveGeometry
+
+@[expose] public section
 
 open Set Metric Topology Geometry
 open scoped BigOperators RealInnerProductSpace

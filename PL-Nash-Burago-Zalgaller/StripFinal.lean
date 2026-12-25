@@ -1,4 +1,8 @@
-import StripShort
+module
+
+public import StripShort
+
+@[expose] public section
 
 /-! The finished strip map: the stage, the height of the cut and the amplitude are
 fixed, and everything known at admissible points is collected in one structure. -/

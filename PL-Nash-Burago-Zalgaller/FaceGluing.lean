@@ -1,4 +1,8 @@
-import JoinNormalization
+module
+
+public import JoinNormalization
+
+@[expose] public section
 
 noncomputable section
 open Set Geometry

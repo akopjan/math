@@ -1,7 +1,11 @@
-import AxisPush
-import WaveTools
-import WaveAnalysis
-import WaveFields
+module
+
+public import AxisPush
+public import WaveTools
+public import WaveAnalysis
+public import WaveFields
+
+@[expose] public section
 
 /-! One harmonic wave (36) on a compact convex part of an affine subspace: a
 sequence of smooth functions whose derivatives are controlled along the

@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! A `C¹` map is Lipschitz on compact sets, convex or not. -/
 

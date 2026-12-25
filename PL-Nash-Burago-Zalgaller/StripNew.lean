@@ -1,4 +1,8 @@
-import StripAt
+module
+
+public import StripAt
+
+@[expose] public section
 
 /-! New marks for the strip map (§9). A new mark `a` lies on the processed face
 and has the value `U a`. Just below the cut `R` some new mark is violated, well

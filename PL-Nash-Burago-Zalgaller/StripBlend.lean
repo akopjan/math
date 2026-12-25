@@ -1,4 +1,8 @@
-import StripFar
+module
+
+public import StripFar
+
+@[expose] public section
 
 /-! The blended strip map (§9): below the transition layer it is the average
 of the joined and the short map around a contracted centre, above the layer it

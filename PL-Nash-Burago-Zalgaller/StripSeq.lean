@@ -1,4 +1,8 @@
-import StripVerts
+module
+
+public import StripVerts
+
+@[expose] public section
 
 /-! The strip map near the whole admissible axis (§§8–10). The local statement of
 `StripFull` is applied at finitely many admissible points with one piecewise

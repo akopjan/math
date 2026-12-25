@@ -1,4 +1,8 @@
-import LateConditions
+module
+
+public import LateConditions
+
+@[expose] public section
 
 /-! Late members of a sequence of new exterior maps with a secant model satisfy
 the differential conditions of a state. -/

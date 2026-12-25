@@ -1,6 +1,10 @@
-import LocalPlan
-import Perturbation
-import StateShrink
+module
+
+public import LocalPlan
+public import Perturbation
+public import StateShrink
+
+@[expose] public section
 
 /-! The exterior maps along an unprocessed face `τ` whose proper faces are
 processed: thin tubes, common derivatives, and smooth cutoffs. -/

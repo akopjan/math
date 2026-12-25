@@ -1,5 +1,9 @@
-import SimultaneousJoin
-import PieceSecant
+module
+
+public import SimultaneousJoin
+public import PieceSecant
+
+@[expose] public section
 
 noncomputable section
 open scoped RealInnerProductSpace BigOperators

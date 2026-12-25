@@ -1,6 +1,10 @@
-import WaveLim
-import Orthogonalize
-import WaveTools
+module
+
+public import WaveLim
+public import Orthogonalize
+public import WaveTools
+
+@[expose] public section
 
 /-! One wave along `τ` in the presence of cofaces, committed as a new state
 together with the conditions on the map of `τ` itself. -/

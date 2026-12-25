@@ -1,5 +1,9 @@
-import TubeUnique
-import ExteriorReserveInside
+module
+
+public import TubeUnique
+public import ExteriorReserveInside
+
+@[expose] public section
 
 /-! Compactness facts which fix the sizes of the tube around a prepared face. -/
 

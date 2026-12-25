@@ -1,7 +1,11 @@
-import StripFinal
-import ExteriorSequence
-import JoinCoverage
-import SmoothGlobal
+module
+
+public import StripFinal
+public import ExteriorSequence
+public import JoinCoverage
+public import SmoothGlobal
+
+@[expose] public section
 
 /-! Coverage of the strip by joins of the new strip map. The angular term is a
 function `v` of the point; the points `x` which are covered lie in a wedge over the

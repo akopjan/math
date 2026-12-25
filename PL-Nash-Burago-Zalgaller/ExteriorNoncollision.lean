@@ -1,7 +1,11 @@
-import JoinedFaceCommit
-import MaximalLimitSide
-import SeparationSequence
-import MaximalSecant
+module
+
+public import JoinedFaceCommit
+public import MaximalLimitSide
+public import SeparationSequence
+public import MaximalSecant
+
+@[expose] public section
 
 /-! Noncollision of joined replacements at a maximal face, for an arbitrary
 sequence of short exterior approximations. -/

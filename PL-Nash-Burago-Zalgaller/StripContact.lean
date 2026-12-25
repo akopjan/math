@@ -1,4 +1,8 @@
-import StripBlend
+module
+
+public import StripBlend
+
+@[expose] public section
 
 /-! Condition (27) for the blended map (§10): below the transition layer and in
 the part of the layer where the smooth strip has a small weight. -/

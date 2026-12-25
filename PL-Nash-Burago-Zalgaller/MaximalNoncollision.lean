@@ -1,4 +1,8 @@
-import ExteriorNoncollision
+module
+
+public import ExteriorNoncollision
+
+@[expose] public section
 
 /-! Noncollision of the joined replacement at a maximal face. -/
 

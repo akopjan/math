@@ -1,4 +1,8 @@
-import StripCover
+module
+
+public import StripCover
+
+@[expose] public section
 
 /-! The value of a join relative to the short map itself (§9, (41)–(42)). The
 slopes of the map near `t₀` stay away from the contact isometry on the span of

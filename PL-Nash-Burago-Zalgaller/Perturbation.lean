@@ -1,5 +1,9 @@
-import LateFan
-import FaceTube
+module
+
+public import LateFan
+public import FaceTube
+
+@[expose] public section
 
 /-! Small perturbations of all exterior maps near compact sets. Local
 Lipschitz bounds and limits of the derivatives give the global hypotheses of

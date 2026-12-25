@@ -1,4 +1,8 @@
-import AxisPush
+module
+
+public import AxisPush
+
+@[expose] public section
 
 /-! Smooth transverse frames: smooth families of linear maps, orthogonal to
 the longitudinal derivative, which approximate the turned transverse

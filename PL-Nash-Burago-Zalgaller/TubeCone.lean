@@ -1,4 +1,8 @@
-import TubeStrip
+module
+
+public import TubeStrip
+
+@[expose] public section
 
 /-! The transverse directions of a coface `σ` of `τ` form a closed pointed convex cone,
 the same at all interior points of `τ`. -/

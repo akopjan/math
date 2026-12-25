@@ -1,6 +1,10 @@
-import ContactFrames
-import SecantLimit
-import SecantCluster
+module
+
+public import ContactFrames
+public import SecantLimit
+public import SecantCluster
+
+@[expose] public section
 
 /-! The noncollision property for exterior maps whose derivatives have only
 cluster values which are, on the contact directions, equal to the old

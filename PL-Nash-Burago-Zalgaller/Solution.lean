@@ -1,5 +1,9 @@
-import SolutionAssembly
-import FaceStep
+module
+
+public import SolutionAssembly
+public import FaceStep
+
+@[expose] public section
 
 open Set Topology
 

@@ -1,6 +1,10 @@
-import PolarContactBridge
-import ReserveShortControl
-import ExteriorReserveInside
+module
+
+public import PolarContactBridge
+public import ReserveShortControl
+public import ExteriorReserveInside
+
+@[expose] public section
 
 noncomputable section
 open Matrix Set Metric

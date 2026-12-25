@@ -1,4 +1,8 @@
-import ConeProfile
+module
+
+public import ConeProfile
+
+@[expose] public section
 
 /-! The normal frame along the strip `A(s)+λ r e(s)`, the corresponding
 rotations of the normal space, and uniform bounds of the angular map. -/

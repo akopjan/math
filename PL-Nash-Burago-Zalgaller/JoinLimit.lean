@@ -1,4 +1,8 @@
-import JoinCoverage
+module
+
+public import JoinCoverage
+
+@[expose] public section
 
 open Set Metric Topology
 open scoped BigOperators

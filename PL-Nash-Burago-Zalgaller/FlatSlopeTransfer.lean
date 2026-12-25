@@ -1,5 +1,9 @@
-import Lemma1
-import JoinedSlope
+module
+
+public import Lemma1
+public import JoinedSlope
+
+@[expose] public section
 
 noncomputable section
 open Matrix

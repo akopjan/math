@@ -1,14 +1,18 @@
-import JoinedSlope
-import ShortExtension
-import JoinSecantTransfer
-import ContactMetricCorrection
-import ControlledExterior
-import ProjectiveCorrugationChart
-import FaceGluing
-import ContactFrameFixed
-import BoundedCorrection
-import FlatSlopeTransfer
-import SeparationSequence
+module
+
+public import JoinedSlope
+public import ShortExtension
+public import JoinSecantTransfer
+public import ContactMetricCorrection
+public import ControlledExterior
+public import ProjectiveCorrugationChart
+public import FaceGluing
+public import ContactFrameFixed
+public import BoundedCorrection
+public import FlatSlopeTransfer
+public import SeparationSequence
+
+@[expose] public section
 
 #print axioms PL.joinedSlope_normalized
 #print axioms PL.joinedSlope_from_eq6

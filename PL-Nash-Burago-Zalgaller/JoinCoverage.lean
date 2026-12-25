@@ -1,4 +1,8 @@
-import SimultaneousJoin
+module
+
+public import SimultaneousJoin
+
+@[expose] public section
 
 open Set Topology
 open scoped BigOperators

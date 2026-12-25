@@ -1,4 +1,8 @@
-import JoinGeometry
+module
+
+public import JoinGeometry
+
+@[expose] public section
 
 /-! The secant criterion (30)-(32) in the limit.
 

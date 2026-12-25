@@ -1,4 +1,8 @@
-import FanProjection
+module
+
+public import FanProjection
+
+@[expose] public section
 #print axioms PL.deficit_cross
 #print axioms PL.height_lower
 #print axioms PL.restored_fan_bound

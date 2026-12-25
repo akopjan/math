@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! Ambient algebra for the preparation at a vertex (§7, `k = 0`).
 

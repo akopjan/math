@@ -1,5 +1,9 @@
-import FlatSlopeTransfer
-import SkeletonState
+module
+
+public import FlatSlopeTransfer
+public import SkeletonState
+
+@[expose] public section
 
 noncomputable section
 open Matrix

@@ -1,5 +1,9 @@
-import OldActiveNormalization
-import ActiveFrame
+module
+
+public import OldActiveNormalization
+public import ActiveFrame
+
+@[expose] public section
 
 noncomputable section
 open Set Filter Topology

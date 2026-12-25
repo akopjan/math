@@ -1,12 +1,16 @@
-import Lemma1Export
-import SlopeInvertibility
-import Folding
-import WaveSlope
-import Correction
-import Globalization
-import PolyhedralSubdivision
-import SimplicialRefinement
-import SimultaneousJoin
+module
+
+public import Lemma1Export
+public import SlopeInvertibility
+public import Folding
+public import WaveSlope
+public import Correction
+public import Globalization
+public import PolyhedralSubdivision
+public import SimplicialRefinement
+public import SimultaneousJoin
+
+@[expose] public section
 
 noncomputable section
 open Set Matrix BigOperators Topology Metric

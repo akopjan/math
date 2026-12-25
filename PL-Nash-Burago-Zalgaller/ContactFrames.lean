@@ -1,5 +1,9 @@
-import ExteriorSequenceCommit
-import ActiveFrame
+module
+
+public import ExteriorSequenceCommit
+public import ActiveFrame
+
+@[expose] public section
 
 /-! Contact spans at an admissible point of a maximal face, their frames, and
 the differential conditions of the old state read in the chart. -/

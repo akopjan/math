@@ -1,5 +1,9 @@
-import MaximalExteriorCore
-import ShortExtension
+module
+
+public import MaximalExteriorCore
+public import ShortExtension
+
+@[expose] public section
 
 noncomputable section
 open Set Metric

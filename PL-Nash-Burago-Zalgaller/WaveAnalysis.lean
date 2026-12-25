@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! Smooth high-frequency waves with prescribed continuous directions. The
 directions are mollified first; the frequency is chosen afterwards. -/

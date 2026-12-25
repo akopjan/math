@@ -1,6 +1,10 @@
-import PolarContactBridge
-import NormalizedContactColumns
-import MatrixJoinAffine
+module
+
+public import PolarContactBridge
+public import NormalizedContactColumns
+public import MatrixJoinAffine
+
+@[expose] public section
 
 /-! Matrix form of the normalized contact frames, and the default data
 which the flat lemma requires away from its constraint domains. -/

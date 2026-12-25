@@ -1,7 +1,11 @@
-import TubeState
-import StripUnique
-import ExteriorNoncollision
-import FaceNormalization
+module
+
+public import TubeState
+public import StripUnique
+public import ExteriorNoncollision
+public import FaceNormalization
+
+@[expose] public section
 
 /-! Points of the new joins near the prepared face, written in strip coordinates, and
 their limits when the strip parameters tend to zero (§12). -/

@@ -1,6 +1,10 @@
-import VertexStar
-import ExteriorReplacement
-import WaveTools
+module
+
+public import VertexStar
+public import ExteriorReplacement
+public import WaveTools
+
+@[expose] public section
 
 /-! The modification of a skeleton state in the star of an unprocessed vertex
 (§7, `k = 0`): choice of the radii, the new global map and the new exterior maps. -/

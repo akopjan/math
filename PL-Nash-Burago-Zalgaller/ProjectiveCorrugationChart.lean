@@ -1,4 +1,8 @@
-import SimplifiedStep
+module
+
+public import SimplifiedStep
+
+@[expose] public section
 
 noncomputable section
 open Set

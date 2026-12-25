@@ -1,6 +1,10 @@
-import StableJoinCoverage
-import OldFaceCoverage
-import ActiveGeometry
+module
+
+public import StableJoinCoverage
+public import OldFaceCoverage
+public import ActiveGeometry
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology MeasureTheory Geometry

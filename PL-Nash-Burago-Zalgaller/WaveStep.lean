@@ -1,7 +1,11 @@
-import ContactPersistence
-import WaveTools
-import WaveAnalysis
-import WaveFields
+module
+
+public import ContactPersistence
+public import WaveTools
+public import WaveAnalysis
+public import WaveFields
+
+@[expose] public section
 
 /-! One harmonic wave (36) applied to the exterior map of a face. -/
 

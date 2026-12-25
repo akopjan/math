@@ -1,7 +1,11 @@
-import StripCoord
-import ConicalAxis
-import ConicalState
-import StripFar
+module
+
+public import StripCoord
+public import ConicalAxis
+public import ConicalState
+public import StripFar
+
+@[expose] public section
 
 /-! The short strip `G(s,r) = A(s)+λ r e(s)` of a prepared face in strip coordinates,
 its admissible axis and its contact data (§8). -/

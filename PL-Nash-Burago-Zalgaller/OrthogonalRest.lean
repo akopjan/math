@@ -1,5 +1,9 @@
-import TransverseFrames
-import VertexBlend
+module
+
+public import TransverseFrames
+public import VertexBlend
+
+@[expose] public section
 
 /-! Orthogonalization: near a compact part of `τ` the maps of all cofaces are
 replaced by the map of `τ` plus a smooth transverse part orthogonal to its

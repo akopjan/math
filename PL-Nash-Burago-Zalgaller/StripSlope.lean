@@ -1,4 +1,8 @@
-import StripPosition
+module
+
+public import StripPosition
+
+@[expose] public section
 
 /-! Condition (27) for the blended map where most random pieces are exact
 (§10). The blended map is `(1-χ) 𝓑+χ G`; the weight `χ` is small here. -/

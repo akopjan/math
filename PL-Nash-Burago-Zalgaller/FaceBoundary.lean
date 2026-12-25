@@ -1,7 +1,11 @@
-import FaceStepBase
-import Correction
-import PolyhedralBridge
-import Mathlib.Topology.TietzeExtension
+module
+
+public import FaceStepBase
+public import Correction
+public import PolyhedralBridge
+public import Mathlib.Topology.TietzeExtension
+
+@[expose] public section
 
 open Set Metric Topology Geometry
 open scoped BigOperators RealInnerProductSpace

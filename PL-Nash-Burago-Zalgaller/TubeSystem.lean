@@ -1,5 +1,9 @@
-import TubeCover
-import PolyhedralBridge
+module
+
+public import TubeCover
+public import PolyhedralBridge
+
+@[expose] public section
 
 /-! The new exterior maps, the old and the new marks and the fold of the prepared face form
 a system of joins, and this system is a skeleton state as soon as its map is locally

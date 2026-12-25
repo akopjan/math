@@ -1,6 +1,10 @@
-import VertexBlend
-import NormalProjection
-import AxisTube
+module
+
+public import VertexBlend
+public import NormalProjection
+public import AxisTube
+
+@[expose] public section
 
 /-! Homogeneous maps `ζ ↦ ‖ζ‖ Ψ(p,ζ/‖ζ‖)` with a smooth compactly supported
 profile `Ψ`: two-point comparison with the map with frozen parameters, and the

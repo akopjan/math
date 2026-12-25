@@ -1,4 +1,8 @@
-import StripSlope
+module
+
+public import StripSlope
+
+@[expose] public section
 
 /-! Slopes of the joined map over finite steps (§10). Near `t₀` the increments
 of the joined map satisfy the contact condition of the short map up to a small

@@ -1,4 +1,9 @@
-import WaveFields
+module
+
+public import WaveFields
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+
+@[expose] public section
 
 /-! Pointwise metric split: up to a small error on the face directions, the
 defect of the exterior derivative is a finite sum of squares of covectors

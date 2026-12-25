@@ -1,5 +1,9 @@
-import OpenFaceCoverage
-import ExteriorSequence
+module
+
+public import OpenFaceCoverage
+public import ExteriorSequence
+
+@[expose] public section
 
 /-! Sequences of exterior maps on one unprocessed face which need not be
 maximal and whose maps need not be smooth: limits of admissible points and

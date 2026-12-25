@@ -1,5 +1,9 @@
-import TubeKinds
-import SeparationSequence
+module
+
+public import TubeKinds
+public import SeparationSequence
+
+@[expose] public section
 
 /-! For a sequence of steps with vanishing strip parameters the new maps do not identify
 points which converge to one point, and they converge uniformly to the old map (§12). -/

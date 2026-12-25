@@ -1,4 +1,8 @@
-import SimplifiedAffineJoin
+module
+
+public import SimplifiedAffineJoin
+
+@[expose] public section
 
 noncomputable section
 open scoped RealInnerProductSpace

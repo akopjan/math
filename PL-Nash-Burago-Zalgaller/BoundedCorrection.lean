@@ -1,4 +1,8 @@
-import Correction
+module
+
+public import Correction
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

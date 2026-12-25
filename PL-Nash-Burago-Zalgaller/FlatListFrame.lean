@@ -1,5 +1,9 @@
-import FlatContactFrames
-import ActiveFrame
+module
+
+public import FlatContactFrames
+public import ActiveFrame
+
+@[expose] public section
 
 /-! Frames prescribed for one list of marks, and the passage of the
 joined slope estimate to the limit of the exterior arguments. -/

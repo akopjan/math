@@ -1,4 +1,8 @@
-import TubeUnique
+module
+
+public import TubeUnique
+
+@[expose] public section
 
 /-! Every point of the polyhedron has, for the new map, either a join of the old state, or a
 join near the prepared face (§12). -/

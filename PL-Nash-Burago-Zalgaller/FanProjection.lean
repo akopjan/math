@@ -1,5 +1,9 @@
-import SkeletonState
-import FanSecant
+module
+
+public import SkeletonState
+public import FanSecant
+
+@[expose] public section
 
 open scoped RealInnerProductSpace
 open Metric

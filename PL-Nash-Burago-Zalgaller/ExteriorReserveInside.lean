@@ -1,4 +1,8 @@
-import MaximalExteriorCore
+module
+
+public import MaximalExteriorCore
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology

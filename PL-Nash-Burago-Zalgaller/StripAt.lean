@@ -1,5 +1,9 @@
-import StripNear
-import StripStart
+module
+
+public import StripNear
+public import StripStart
+
+@[expose] public section
 
 /-! One strip map near one contact centre: at every admissible point its
 derivative is strictly short, satisfies condition (27) with a prescribed constant

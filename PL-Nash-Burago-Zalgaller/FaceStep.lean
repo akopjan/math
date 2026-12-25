@@ -1,12 +1,16 @@
-import FaceCorrugationExact
-import MaximalExteriorCore
-import SeparationSequence
-import MaximalNoncollision
-import MaximalPreparation
-import ConicalState
-import VertexConical
-import PositivePreparation
-import TubeCommit
+module
+
+public import FaceCorrugationExact
+public import MaximalExteriorCore
+public import SeparationSequence
+public import MaximalNoncollision
+public import MaximalPreparation
+public import ConicalState
+public import VertexConical
+public import PositivePreparation
+public import TubeCommit
+
+@[expose] public section
 
 noncomputable section
 open scoped BigOperators RealInnerProductSpace

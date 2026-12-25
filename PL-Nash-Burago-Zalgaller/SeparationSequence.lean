@@ -1,5 +1,9 @@
-import MaximalExteriorCore
-import MathlibImports
+module
+
+public import MaximalExteriorCore
+public import MathlibImports
+
+@[expose] public section
 
 noncomputable section
 open Set Filter Metric Topology

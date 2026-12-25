@@ -1,5 +1,10 @@
-import MathlibImports
-import FacePreparation
+module
+
+public import MathlibImports
+public import FacePreparation
+public import Mathlib.Analysis.Matrix.Spectrum
+
+@[expose] public section
 
 /-!
 # §7 Smooth Corrugation Density Inversion and Normal-Bundle Framing

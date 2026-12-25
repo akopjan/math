@@ -1,5 +1,9 @@
-import ActiveFrame
-import MathlibImports
+module
+
+public import ActiveFrame
+public import MathlibImports
+
+@[expose] public section
 
 noncomputable section
 open Set

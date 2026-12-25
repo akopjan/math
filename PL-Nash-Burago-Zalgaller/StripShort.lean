@@ -1,6 +1,10 @@
-import StripAngle
-import StripPairs
-import LipCompact
+module
+
+public import StripAngle
+public import StripPairs
+public import LipCompact
+
+@[expose] public section
 
 /-! Strict shortness of the strip map with an angular term on pairs of points
 which are admissible for all marks (§11). The angular terms of the two points are

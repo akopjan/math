@@ -1,4 +1,8 @@
-import StableActiveLists
+module
+
+public import StableActiveLists
+
+@[expose] public section
 
 noncomputable section
 open Set Metric Topology Filter

@@ -1,21 +1,25 @@
-import TangentGeometry
-import SectorBounds
-import NormalTransport
-import JoinCoverage
-import SmoothJoinLocal
-import IncidentFan
-import CompactShort
-import ActiveFrame
-import SmoothGlobal
-import PLJoinCoercive
-import PLJoinLocal
-import ActiveGeometry
-import PLTangentFan
-import FaceStepBase
-import JoinNormalization
-import SolutionAssembly
-import PieceSecant
-import MaximalCommit
+module
+
+public import TangentGeometry
+public import SectorBounds
+public import NormalTransport
+public import JoinCoverage
+public import SmoothJoinLocal
+public import IncidentFan
+public import CompactShort
+public import ActiveFrame
+public import SmoothGlobal
+public import PLJoinCoercive
+public import PLJoinLocal
+public import ActiveGeometry
+public import PLTangentFan
+public import FaceStepBase
+public import JoinNormalization
+public import SolutionAssembly
+public import PieceSecant
+public import MaximalCommit
+
+@[expose] public section
 
 #print axioms PL.tangentSector_eq_cone
 #print axioms PL.regularExterior_isOpen

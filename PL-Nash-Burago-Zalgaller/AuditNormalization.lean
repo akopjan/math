@@ -1,4 +1,8 @@
-import JoinNormalization
+module
+
+public import JoinNormalization
+
+@[expose] public section
 #print axioms PL.limit_cone_normalization
 #print axioms PL.normalization_cone_of_eq
 #print axioms PL.normalization_cone_limit

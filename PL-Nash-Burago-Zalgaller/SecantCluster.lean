@@ -1,4 +1,8 @@
-import MathlibImports
+module
+
+public import MathlibImports
+
+@[expose] public section
 
 /-! Limiting secants of a sequence of maps lie in every compact convex set
 containing the cluster values of their derivatives. -/

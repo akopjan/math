@@ -1,4 +1,8 @@
-import StripMixing
+module
+
+public import StripMixing
+
+@[expose] public section
 
 /-! Averages of random linear isometries (§10, (48)–(50)). -/
 

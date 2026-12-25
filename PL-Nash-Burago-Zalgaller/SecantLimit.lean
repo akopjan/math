@@ -1,4 +1,8 @@
-import SecantAlgebra
+module
+
+public import SecantAlgebra
+
+@[expose] public section
 
 /-! Extraction of limiting secants for two sequences of joined points. -/
 

@@ -1,7 +1,11 @@
-import FaceFold
-import TubeCoherence
-import TransverseFan
-import UniformFan
+module
+
+public import FaceFold
+public import TubeCoherence
+public import TransverseFan
+public import UniformFan
+
+@[expose] public section
 
 #print axioms PL.latticeFold_short
 #print axioms PL.boundedFold_short
