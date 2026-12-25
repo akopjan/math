@@ -128,8 +128,8 @@ The proof modules import [MathlibImports.lean](MathlibImports.lean) so that each
 Lean process uses about 3 GB of RAM; on machines with limited memory, set
 `LEAN_NUM_THREADS=1`.
 
-- [Mathematical manuscript (PDF)](PL-joint-reviewed.pdf)
-- [Proof status and module overview](PROOF_STATUS.md)
+See [Proof status and module overview](PROOF_STATUS.md) for the structure of the
+proof modules.
 
 ## References
 
