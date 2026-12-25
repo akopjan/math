@@ -174,7 +174,15 @@ sources:
       intrinsic isometric embeddings in dimension 2n + 1 for compact
       pro-Euclidean spaces of rank at most n.
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000055&version=1"
+    relationship: "independent"
+    note: >-
+      Lean 4 formalization of Akopyan's PL Nash–Kuiper–Gromov theorem
+      (PALOMAR-2026-11-26-000055, v1; PLGeometry.akopyan_pl_nash_kuiper),
+      which establishes PL isometric approximation of arbitrary short maps in
+      constant-curvature spaces without local or global injectivity. No code
+      from that development is used here.
 
 status:
   scope: >-

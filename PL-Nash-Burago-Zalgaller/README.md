@@ -60,11 +60,12 @@ when the complex has singularities that prevent it from being a manifold.
 
 Two other approximation results help locate the difficulty:
 
-- [**Akopyan, Theorem 3.7**][thesis] (building on piecewise isometric extensions
-  of finite short maps due to [Brehm][brehm] and [Akopyan and Tarasov][at])
-  treats arbitrary short maps of finite Euclidean polyhedra into $\mathbb R^N$
-  for $N\ge n$. The approximants are isometric on the pieces, but may fold one
-  piece onto another. See also the [2011 research proposal][proposal].
+- [**Akopyan, Theorem 3.7**][thesis] ([Lean 4 formalization][palomar-pl];
+  building on piecewise isometric extensions of finite short maps due to
+  [Brehm][brehm] and [Akopyan and Tarasov][at]) treats arbitrary short maps of
+  finite Euclidean polyhedra into $\mathbb R^N$ for $N\ge n$. The approximants
+  are isometric on the pieces, but may fold one piece onto another. See also
+  the [2011 research proposal][proposal].
 - [**Minemyer, Theorem 1.2**][min-preprint] also starts with an arbitrary
   short map. He obtains PL intrinsic isometric embeddings for $N\ge 3n$
   and continuous intrinsic isometric embeddings for $N\ge 2n+1$.
@@ -144,19 +145,21 @@ Lean process uses about 3 GB of RAM; on machines with limited memory, set
 4. A. V. Akopyan, [*Discrete Transversals of Convex Sets*][thesis].
    Candidate of Sciences dissertation, Moscow, 2010, in Russian, Chapter 3, Theorem 3.7.
    [Thesis reader][reader] · [Dissertation abstract][abstract] · [2011 research proposal][proposal].
-5. B. Minemyer, [*Isometric embeddings of polyhedra into Euclidean space*][min].
+5. A. Akopyan, [*Akopyan's PL Nash–Kuiper–Gromov theorem*][palomar-pl]
+   (Lean 4 formalization), Palomar Registry, `PALOMAR-2026-11-26-000055` (v1), 2026.
+6. B. Minemyer, [*Isometric embeddings of polyhedra into Euclidean space*][min].
    J. Topol. Anal. **7** (2015), no. 4, 677–692 ([preprint][min-preprint]).
-6. J. Nash, [*$C^1$ isometric imbeddings*][nash].
+7. J. Nash, [*$C^1$ isometric imbeddings*][nash].
    Ann. of Math. (2) **60** (1954), no. 3, 383–396.
-7. N. H. Kuiper, *On $C^1$-isometric imbeddings*, [I][kuiper1] and [II][kuiper2].
+8. N. H. Kuiper, *On $C^1$-isometric imbeddings*, [I][kuiper1] and [II][kuiper2].
    Proc. K. Ned. Akad. Wet. Ser. A **58** (1955), 545–556 and 683–689.
-8. M. Gromov, [*Partial Differential Relations*][gromov].
+9. M. Gromov, [*Partial Differential Relations*][gromov].
    Ergebnisse der Mathematik und ihrer Grenzgebiete (3), vol. 9, Springer, 1986, §2.4.11.
-9. A. Petrunin, [*On intrinsic isometries to Euclidean space*][petrunin].
-   St. Petersburg Math. J. **22** (2011), no. 5, 803–812 ([preprint][petrunin-preprint]).
-10. A. Petrunin and A. Yashinski, [*Piecewise distance preserving maps*][py].
+10. A. Petrunin, [*On intrinsic isometries to Euclidean space*][petrunin].
+    St. Petersburg Math. J. **22** (2011), no. 5, 803–812 ([preprint][petrunin-preprint]).
+11. A. Petrunin and A. Yashinski, [*Piecewise distance preserving maps*][py].
     St. Petersburg Math. J. **27** (2016), no. 1, 155–175 ([lecture notes][lectures]).
-11. B. Minemyer, [*Isometric embeddings of pro-Euclidean spaces*][pro].
+12. B. Minemyer, [*Isometric embeddings of pro-Euclidean spaces*][pro].
     Anal. Geom. Metr. Spaces **3** (2015), 317–324 ([preprint][pro-preprint]).
 
 License: [Apache-2.0](LICENSE).
@@ -169,6 +172,7 @@ License: [Apache-2.0](LICENSE).
 [reader]: https://dlib.rsl.ru/viewer/01004895074
 [abstract]: https://search.rsl.ru/ru/record/01004615038
 [proposal]: https://old.mccme.ru/dfc/2011/Program2/Akopyan_Summary.pdf
+[palomar-pl]: https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000055&version=1
 [min]: https://doi.org/10.1142/S179352531550020X
 [min-preprint]: https://arxiv.org/pdf/1211.0586#page=2
 [nash]: https://doi.org/10.2307/1969840
