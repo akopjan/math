@@ -1,6 +1,6 @@
 # Isometric PL approximation in positive codimension
 
-**Arseniy Akopyan** · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Project metadata](formalization.yaml) · [Proof status](PROOF_STATUS.md)
+**Arseniy Akopyan** · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Project metadata](formalization.yaml)
 
 Can the surface of a unit cube fit into an arbitrarily thin neighborhood of
 the surface of a cube of side $1/2$, without stretching, shrinking, or
@@ -127,9 +127,6 @@ build runs in [comparator.yml](.github/workflows/comparator.yml).
 The proof modules import [MathlibImports.lean](MathlibImports.lean) so that each
 Lean process uses about 3 GB of RAM; on machines with limited memory, set
 `LEAN_NUM_THREADS=1`.
-
-See [Proof status and module overview](PROOF_STATUS.md) for the structure of the
-proof modules.
 
 ## References
 
