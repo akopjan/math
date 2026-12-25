@@ -162,7 +162,7 @@ Lean process uses about 3 GB of RAM; on machines with limited memory, set
 12. B. Minemyer, [*Isometric embeddings of pro-Euclidean spaces*][pro].
     Anal. Geom. Metr. Spaces **3** (2015), 317–324 ([preprint][pro-preprint]).
 
-License: [Apache-2.0](LICENSE).
+License: [MIT](LICENSE).
 
 [bz]: https://www.mathnet.ru/eng/aa555
 [brehm]: https://doi.org/10.1007/BF01917587
