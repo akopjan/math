@@ -1,4 +1,4 @@
-import Mathlib
+import MathlibImports
 import JoinGeometry
 import JoinCompact
 
@@ -83,12 +83,11 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
         exact hbij.injOn h2 hmV h1
       let W' := W ∩ g ⁻¹' (V ∩ U)
       have hW'o : IsOpen W' := by
-        have hcont_res : Continuous (W.restrict g) := continuousOn_iff_continuous_restrict.mp hinv
-        have hpre : IsOpen ((W.restrict g) ⁻¹' (V ∩ U)) := (hVo.inter hUo).preimage hcont_res
+        have hcont_res : Continuous (W.domRestrict g) := continuousOn_iff_continuous_domRestrict.mp hinv
+        have hpre : IsOpen ((W.domRestrict g) ⁻¹' (V ∩ U)) := (hVo.inter hUo).preimage hcont_res
         have himg := hWo.isOpenEmbedding_subtypeVal.isOpen_iff_image_isOpen.mp hpre
         convert himg using 1
-        ext y; simp only [Set.mem_inter_iff, Set.mem_preimage, Set.mem_image, Subtype.exists,
-          Set.restrict_apply, exists_and_right, exists_eq_right]
+        ext y; simp only [Set.mem_inter_iff, Set.mem_preimage, Set.mem_image, Subtype.exists, exists_and_right, exists_eq_right]
         exact ⟨fun ⟨hyW, hyVU⟩ ↦ ⟨hyW, hyVU⟩, fun ⟨hyW, hyVU⟩ ↦ ⟨hyW, hyVU⟩⟩
       have hmW' : π m ∈ W' := ⟨hmW, by simp only [Set.mem_preimage, hgm]; exact ⟨hmV, hmU⟩⟩
       let V' := (V ∩ U) ∩ π ⁻¹' W'
@@ -140,9 +139,9 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
         choose U₁ U₂ hU₁o hU₂o hmU₁ hmU₂ hUdisj using hsep_pt
         let Um : Set M := ⋂ m' ∈ F', if hm' : m' ∈ F' then U₁ m' hm' else Set.univ
         have hUmo : IsOpen Um := isOpen_biInter_finset fun m' hm' ↦ by
-          simp only [dif_pos hm']; exact hU₁o m' hm'
+          simp only [dite_eq_left hm']; exact hU₁o m' hm'
         have hmUm : m ∈ Um := Set.mem_iInter₂.mpr fun m' hm' ↦ by
-          simp only [dif_pos hm']; exact hmU₁ m' hm'
+          simp only [dite_eq_left hm']; exact hmU₁ m' hm'
         obtain ⟨Vm, Wm, hVmo, hWmo, hmVm, hmWm, hVm_sub, hbij_m, hinv_m⟩ :=
           hshrink m Vm₀ Um Wm₀ hVo hUmo hWo hmV hmUm (hmb ▸ hmW) hbij hinv
         have hshrink_other : ∀ m' : M, ∀ hm' : m' ∈ F', ∃ V'' W'', IsOpen V'' ∧ IsOpen W'' ∧ m' ∈ V'' ∧ b ∈ W'' ∧
@@ -161,7 +160,7 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
           rcases Finset.mem_insert.mp hz with rfl | hz'
           · simp only [↓reduceIte]; exact ⟨hVmo, hWmo, hmVm, hmb ▸ hmWm, hbij_m, hinv_m⟩
           · have hne : z ≠ m := fun heq ↦ hm_not (heq ▸ hz')
-            simp only [hne, ↓reduceIte, dif_pos hz']
+            simp only [hne, ↓reduceIte, dite_eq_left hz']
             have h := hV''prop z hz'
             exact ⟨h.1, h.2.1, h.2.2.1, h.2.2.2.1, h.2.2.2.2.2.1, h.2.2.2.2.2.2⟩
         · intro m₁ hm₁ m₂ hm₂ hne12
@@ -169,7 +168,7 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
             rcases Finset.mem_insert.mp hm₂ with rfl | hm₂'
           · exact (hne12 rfl).elim
           · have hne2 : m₂ ≠ m₁ := fun heq ↦ hm_not (heq ▸ hm₂')
-            simp only [↓reduceIte, hne2, dif_pos hm₂']
+            simp only [↓reduceIte, hne2, dite_eq_left hm₂']
             have h1 : Vm ⊆ U₁ m₂ hm₂' := by
               refine hVm_sub.trans (Set.inter_subset_right.trans ?_)
               intro x hx
@@ -178,7 +177,7 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
             have h2 : V'' m₂ hm₂' ⊆ U₂ m₂ hm₂' := (hV''prop m₂ hm₂').2.2.2.2.1.trans Set.inter_subset_right
             exact (hUdisj m₂ hm₂').mono h1 h2
           · have hne1 : m₁ ≠ m₂ := fun heq ↦ hm_not (heq ▸ hm₁')
-            simp only [hne1, ↓reduceIte, dif_pos hm₁']
+            simp only [hne1, ↓reduceIte, dite_eq_left hm₁']
             have h1 : V'' m₁ hm₁' ⊆ U₂ m₁ hm₁' := (hV''prop m₁ hm₁').2.2.2.2.1.trans Set.inter_subset_right
             have h2 : Vm ⊆ U₁ m₁ hm₁' := by
               refine hVm_sub.trans (Set.inter_subset_right.trans ?_)
@@ -188,7 +187,7 @@ theorem proper_localHomeo_bijective_of_singleton_fiber
             exact (hUdisj m₁ hm₁').symm.mono h1 h2
           · have hne1 : m₁ ≠ m := fun heq ↦ hm_not (heq ▸ hm₁')
             have hne2 : m₂ ≠ m := fun heq ↦ hm_not (heq ▸ hm₂')
-            simp only [hne1, hne2, ↓reduceIte, dif_pos hm₁', dif_pos hm₂']
+            simp only [hne1, hne2, ↓reduceIte, dite_eq_left hm₁', dite_eq_left hm₂']
             have h1 : V'' m₁ hm₁' ⊆ V' m₁ := (hV''prop m₁ hm₁').2.2.2.2.1.trans Set.inter_subset_left
             have h2 : V'' m₂ hm₂' ⊆ V' m₂ := (hV''prop m₂ hm₂').2.2.2.2.1.trans Set.inter_subset_left
             exact (hdisj' m₁ hm₁' m₂ hm₂' hne12).mono h1 h2
@@ -525,10 +524,12 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H] [FiniteDim
 def polyhedralCone {ι : Type*} [Fintype ι] (p : ι → H) : Set H :=
   {a : H | ∃ lam : ι → ℝ, (∀ i, 0 ≤ lam i) ∧ ∑ i, lam i • p i = a}
 
+omit [FiniteDimensional ℝ H] in
 lemma zero_mem_polyhedralCone {ι : Type*} [Fintype ι] (p : ι → H) :
     (0 : H) ∈ polyhedralCone p :=
   ⟨fun _ ↦ 0, fun _ ↦ le_rfl, by simp⟩
 
+omit [FiniteDimensional ℝ H] in
 lemma convex_polyhedralCone {ι : Type*} [Fintype ι] (p : ι → H) :
     Convex ℝ (polyhedralCone p) := by
   rintro x ⟨lam₁, h₁, rfl⟩ y ⟨lam₂, h₂, rfl⟩ s t hs ht _
@@ -619,7 +620,7 @@ theorem vi_unique_solution_of_stronglyMonotone
         hC_conv hpC huC (sub_nonneg.mpr ht.2.le) ht.1.le (by ring)
       exact pow_le_pow_left₀ (norm_nonneg _) (hp_min _ hmem) 2
     by_contra hpos
-    push_neg at hpos
+    push Not at hpos
     let t := min (1 / 2 : ℝ) (inner ℝ (x - p) (u - p) / (‖u - p‖ ^ 2 + 1))
     have ht_pos : 0 < t := lt_min (by norm_num) (div_pos hpos (by positivity))
     have ht_lt1 : t < 1 := lt_of_le_of_lt (min_le_left _ _) (by norm_num)
@@ -704,8 +705,8 @@ theorem vi_unique_solution_of_stronglyMonotone
         Real.le_sqrt_of_sq_le hsq
       rwa [Real.sqrt_mul hq_nonneg, Real.sqrt_sq (norm_nonneg _)] at this
     exact h1.trans (by rw [hdiff]; exact hnorm)
-  haveI : CompleteSpace C := hC_closed.completeSpace_coe
-  haveI : Nonempty C := ⟨⟨hC_ne.some, hC_ne.some_mem⟩⟩
+  have : CompleteSpace C := hC_closed.completeSpace_coe
+  have : Nonempty C := ⟨⟨hC_ne.some, hC_ne.some_mem⟩⟩
   let a₀ : C := hT_contr.fixedPoint T
   have ha₀_fix : T a₀ = a₀ := hT_contr.fixedPoint_isFixedPt
   refine ⟨a₀.1, ⟨a₀.2, fun u huC ↦ ?_⟩, ?_⟩
@@ -737,6 +738,7 @@ theorem vi_unique_solution_of_stronglyMonotone
     have hpos : 0 < μ * ‖a₀.1 - b‖ ^ 2 := mul_pos hμ (sq_pos_of_pos (norm_pos_iff.mpr (sub_ne_zero.mpr (Ne.symm hne))))
     linarith
 
+omit [FiniteDimensional ℝ H] in
 /-- Local variational inequality on `C ∩ closedBall 0 r` (for Eq. (18) in the smooth case):
 if `0 ∈ C`, `F` is `μ`-strongly monotone and `L_F`-Lipschitz on `C ∩ closedBall 0 r`,
 and `(μ / L_F^2) * ‖F 0‖ ≤ (1 - √(1 - μ^2 / L_F^2)) * r`, then there is a unique
@@ -744,7 +746,7 @@ and `(μ / L_F^2) * ‖F 0‖ ≤ (1 - √(1 - μ^2 / L_F^2)) * r`, then there i
 if the inequality is strict, or simply `a ∈ C ∩ closedBall 0 r`).
 Moreover, any two solutions `a₁, a₂ ∈ C` for `F₁, F₂` satisfy `μ * ‖a₁ - a₂‖ ≤ ‖F₁ a₂ - F₂ a₂‖`. -/
 theorem vi_lipschitz_stability
-    (C : Set H) (F₁ F₂ : H → H) (μ : ℝ) (hμ : 0 < μ)
+    (C : Set H) (F₁ F₂ : H → H) (μ : ℝ) (_hμ : 0 < μ)
     (hmono : ∀ a ∈ C, ∀ b ∈ C, μ * ‖a - b‖ ^ 2 ≤ inner ℝ (F₁ a - F₁ b) (a - b))
     {a₁ a₂ : H} (ha₁ : a₁ ∈ C) (ha₂ : a₂ ∈ C)
     (hvi₁ : ∀ u ∈ C, 0 ≤ inner ℝ (F₁ a₁) (u - a₁))
@@ -779,6 +781,7 @@ variable {E F : Type*}
   [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
   [NormedAddCommGroup F] [InnerProductSpace ℝ F] [FiniteDimensional ℝ F]
 
+omit [FiniteDimensional ℝ E] [FiniteDimensional ℝ F] in
 /-- Global extension of a `1`-Lipschitz map from `MarkedJoin` representations
 over a domain `D_int` (e.g. `σ°`) to its closure `σ`, yielding `1`-Lipschitzness
 and strict shortness (25) on `E_dom` when `U` is strictly short. -/
@@ -812,6 +815,7 @@ theorem lemma3_extension {ι : Type*} [Fintype ι]
     have h := MarkedJoin.joinedMap_eq hmarks hU_lip J
     exact (congrArg (MarkedJoin.joinedMap hmarks hU_lip) (Subtype.ext hJx.symm)).trans h
 
+omit [FiniteDimensional ℝ E] [FiniteDimensional ℝ F] in
 /-- Strict shortness (25) on `E_0` for a strictly short `U`: if `J, K` have
 `J.y ≠ K.y`, `0 < J.weight none`, `0 < K.weight none`, and `U` is `c`-Lipschitz
 with `c < 1`, then `‖J.image - K.image‖ < ‖J.point - K.point‖`. -/

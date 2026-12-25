@@ -68,12 +68,12 @@ theorem linearIsometry_extend {n N : ℕ} (hle : n ≤ N)
         simp_rw [hite]
         rw [← Finset.sum_subset (Finset.filter (fun i : Fin (Module.finrank ℝ (LinearMap.range L.toLinearMap)ᗮ) ↦ i.1 < Module.finrank ℝ Sᗮ) Finset.univ).subset_univ]
         · rw [Finset.sum_bij (fun i _ ↦ Fin.castLE hle_perp i)]
-          · intro i _; simp [Fin.isLt]
+          · intro i _; simp
           · intro i j _ _ h; exact Fin.ext (Fin.mk.inj h)
           · intro i hi
             simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hi
             exact ⟨⟨i.1, hi⟩, Finset.mem_univ _, Fin.ext rfl⟩
-          · intro i _; simp [Fin.isLt]
+          · intro i _; simp
         · intro i _ hi
           simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hi
           simp [hi] }
@@ -161,7 +161,7 @@ theorem exists_unit_orthogonal_of_lt {n N : ℕ} (hcodim : n < N)
   have hpos : 0 < Module.finrank ℝ Rᗮ := by omega
   have hne : ∃ v ∈ Rᗮ, v ≠ 0 := by
     by_contra h
-    push_neg at h
+    push Not at h
     have hbot : Rᗮ = ⊥ := by
       ext v
       simp only [Submodule.mem_bot]

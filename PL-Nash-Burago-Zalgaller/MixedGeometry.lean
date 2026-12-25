@@ -13,6 +13,7 @@ variable {E F : Type*}
   [NormedAddCommGroup E] [InnerProductSpace ℝ E]
   [NormedAddCommGroup F] [InnerProductSpace ℝ F]
 
+omit [InnerProductSpace ℝ F] in
 /-- The quadratic contact defect estimate (42). The two metric assumptions
 are precisely the triangle inequalities at the contact endpoint and mark:
 the joined map is short there and takes the exterior endpoint to distance d
@@ -85,7 +86,7 @@ theorem contact_defect_of_short
 
 /-- Positive quadratic inequality used when bounding the distance to the
 cut in (43). -/
-theorem quadratic_cut_bound (u A B : ℝ) (hu : 0 ≤ u) (hA : 0 ≤ A)
+theorem quadratic_cut_bound (u A B : ℝ) (_hu : 0 ≤ u) (hA : 0 ≤ A)
     (hB : 0 ≤ B) (h : u^2 ≤ A^2+B*u) : u ≤ A+B := by
   by_contra! hn
   have h₁ : 0 < u-A-B := by linarith
@@ -97,7 +98,7 @@ theorem quadratic_cut_bound (u A B : ℝ) (hu : 0 ≤ u) (hA : 0 ≤ A)
 /-- Solving the mixed estimate in (43), with constants kept explicit. -/
 theorem cut_distance_bound (u μ β C r : ℝ)
     (hu : 0 < u) (hμ : 0 ≤ μ) (hβ : 0 < β)
-    (hC : 0 ≤ C) (hr : 0 ≤ r)
+    (hC : 0 ≤ C) (_hr : 0 ≤ r)
     (h : β*u ≤ C*(μ^2/u+β*μ+r^2)) :
     u ≤ Real.sqrt (C/β)*μ+C*μ+C*r^2/β := by
   have hs : 0 ≤ C/β := div_nonneg hC hβ.le
@@ -108,14 +109,14 @@ theorem cut_distance_bound (u μ β C r : ℝ)
       β*u^2 = β*u*u := by ring
       _ ≤ C*(μ^2/u+β*μ+r^2)*u := hmul
       _ = C*μ^2+(C*β*μ+C*r^2)*u := by
-        field_simp [hu.ne'] <;> ring
+        field_simp [hu.ne'] ; ring
   have hq' : u^2 ≤ (Real.sqrt (C/β)*μ)^2+(C*μ+C*r^2/β)*u := by
     apply le_of_mul_le_mul_left _ hβ
     rw [mul_pow, Real.sq_sqrt hs]
     calc
       β*u^2 ≤ C*μ^2+(C*β*μ+C*r^2)*u := hq
       _ = β*(C/β*μ^2+(C*μ+C*r^2/β)*u) := by
-        field_simp [hβ.ne'] <;> ring
+        field_simp [hβ.ne']
   have hb := quadratic_cut_bound u (Real.sqrt (C/β)*μ) (C*μ+C*r^2/β)
     hu.le (by positivity) (by positivity) hq'
   linarith

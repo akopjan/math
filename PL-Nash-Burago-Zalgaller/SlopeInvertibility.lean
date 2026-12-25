@@ -55,9 +55,9 @@ private lemma coeff_aeval_mask {n j : ℕ} (e : Fin j ↪o Fin n)
           (if i ∈ range e then (MvPolynomial.X i : MvPolynomial (Fin n) ℝ) else 0) ^ k) =
           m.prod fun i k ↦ (MvPolynomial.X i : MvPolynomial (Fin n) ℝ) ^ k :=
         Finsupp.prod_congr fun i hi ↦ by
-          rw [if_pos (hm i (Finsupp.mem_support_iff.mp hi))]
+          rw [ite_eq_left (hm i (Finsupp.mem_support_iff.mp hi))]
       rw [hprod, ← MvPolynomial.monomial_eq, MvPolynomial.coeff_monomial]
-    · push_neg at hm
+    · push Not at hm
       obtain ⟨i₀, hi₀_ne, hi₀_not⟩ := hm
       have hne : m ≠ d := by
         intro hEq
@@ -68,7 +68,7 @@ private lemma coeff_aeval_mask {n j : ℕ} (e : Fin j ↪o Fin n)
         rw [Finsupp.prod]
         refine Finset.prod_eq_zero (Finsupp.mem_support_iff.mpr hi₀_ne) ?_
         simp [hi₀_not, zero_pow hi₀_ne]
-      rw [hprod0, mul_zero, MvPolynomial.coeff_zero, if_neg hne.symm]; rfl
+      rw [hprod0, mul_zero, MvPolynomial.coeff_zero, ite_eq_right hne.symm]; rfl
   | add p q hp hq =>
     change (MvPolynomial.lcoeff ℝ d) ((MvPolynomial.aeval _) (p + q)) =
       (MvPolynomial.lcoeff ℝ d) (p + q)
@@ -101,8 +101,8 @@ private lemma totalDegree_quad_entry_le_two {n j : ℕ} (e : Fin j ↪o Fin n)
         MvPolynomial.C (Y k a * T k l * Y l b) * (MvPolynomial.X (e k) * MvPolynomial.X (e l)) := by
     simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.map_apply,
       Matrix.diagonal_apply, Re, c]
-    simp only [mul_ite, ite_mul, zero_mul, mul_zero, Finset.sum_ite_eq, Finset.sum_ite_eq',
-      Finset.mem_univ, ↓reduceIte, Finset.mul_sum, Finset.sum_mul]
+    simp only [mul_ite, mul_zero, Finset.sum_ite_eq',
+      Finset.mem_univ, ↓reduceIte, Finset.sum_mul]
     rw [Finset.sum_comm]
     refine Finset.sum_congr rfl fun k _ ↦ Finset.sum_congr rfl fun l _ ↦ ?_
     simp only [map_mul]
@@ -165,7 +165,7 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
     rw [hd_apply]
     refine Finset.sum_eq_zero fun k _ ↦ ?_
     simp only [Finsupp.single_apply]
-    rw [if_neg]
+    rw [ite_eq_right]
     intro hEq
     exact hnot ⟨k, hEq.symm⟩
   have hd_sum : d.sum (fun _ k ↦ k) = 2 * j := by
@@ -195,7 +195,7 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
     refine congrArg₂ (· + ·) (by rw [MvPolynomial.aeval_C, MvPolynomial.algebraMap_eq]) ?_
     simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.map_apply,
       Matrix.diagonal_apply, Re, Y, T, submatrix_apply, id_eq]
-    simp only [mul_ite, ite_mul, zero_mul, mul_zero, Finset.sum_ite_eq, Finset.sum_ite_eq',
+    simp only [mul_ite, mul_zero, Finset.sum_ite_eq',
       Finset.mem_univ, ↓reduceIte, map_sum, map_mul, MvPolynomial.aeval_C,
       MvPolynomial.algebraMap_eq, MvPolynomial.aeval_X]
     simp_rw [Finset.sum_mul]
@@ -212,11 +212,11 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
           split_ifs with hx
           · refine Finset.sum_congr rfl fun x₁ _ ↦ ?_
             dsimp [mask]
-            rw [if_pos hx]
+            rw [ite_eq_left hx]
             split_ifs <;> simp
           · refine Finset.sum_eq_zero fun x₁ _ ↦ ?_
             dsimp [mask]
-            rw [if_neg hx]
+            rw [ite_eq_right hx]
             simp
       _ = ∑ k : Fin j, ∑ l : Fin j,
             MvPolynomial.C (X (e l) a) * MvPolynomial.X (e l) * MvPolynomial.C (B (e l) (e k)) *
@@ -279,13 +279,13 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
   have hMdet : M.det =
       MvPolynomial.C ((∏ k : Fin j, B (e k) (e k)) * Y.det ^ 2) * MvPolynomial.monomial d 1 := by
     have htri : T.IsLowerTriangular := fun a b hab ↦ hB (e.strictMono hab)
-    have hTdet : T.det = ∏ k : Fin j, B (e k) (e k) := Matrix.det_of_lowerTriangular T htri
+    have hTdet : T.det = ∏ k : Fin j, B (e k) (e k) := Matrix.det_of_isLowerTriangular T htri
     have hRe_sq : Re.det * Re.det = MvPolynomial.monomial d 1 := by
       rw [Matrix.det_diagonal, ← Finset.prod_mul_distrib]
       have hsq : (∏ k : Fin j, (MvPolynomial.X (e k) : MvPolynomial (Fin n) ℝ) *
           MvPolynomial.X (e k)) = ∏ k : Fin j, MvPolynomial.monomial (Finsupp.single (e k) 2) 1 := by
         refine Finset.prod_congr rfl fun k _ ↦ ?_
-        rw [MvPolynomial.X, MvPolynomial.monomial_mul, one_mul, ← Finsupp.single_add]
+        rw [MvPolynomial.X, MvPolynomial.monomial_mul_monomial, one_mul, ← Finsupp.single_add]
       rw [hsq]
       have hprod_mon : ∀ (s : Finset (Fin j)),
           (∏ k ∈ s, (MvPolynomial.monomial (Finsupp.single (e k) 2) (1 : ℝ))) =
@@ -294,7 +294,7 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
         induction s using Finset.induction_on with
         | empty => simp [MvPolynomial.monomial_zero']
         | @insert a s ha ih =>
-          rw [Finset.prod_insert ha, Finset.sum_insert ha, ih, MvPolynomial.monomial_mul, one_mul]
+          rw [Finset.prod_insert ha, Finset.sum_insert ha, ih, MvPolynomial.monomial_mul_monomial, one_mul]
       exact hprod_mon Finset.univ
     have hM1 : M.det = (Y.map c)ᵀ.det * Re.det * (T.map c).det * Re.det * (Y.map c).det := by
       simp only [M, Matrix.det_mul]
@@ -306,7 +306,7 @@ theorem eq12_cauchy_binet_coeff {n j : ℕ}
           simp only [c, map_mul, map_pow]; ring
       _ = MvPolynomial.C ((∏ k : Fin j, B (e k) (e k)) * Y.det ^ 2) * MvPolynomial.monomial d 1 := by
           rw [hRe_sq]
-  rw [hMdet, MvPolynomial.C_mul_monomial, mul_one, MvPolynomial.coeff_monomial, if_pos rfl]
+  rw [hMdet, MvPolynomial.C_mul_monomial, mul_one, MvPolynomial.coeff_monomial, ite_eq_left rfl]
 
 /-- Specialization of `eq12_cauchy_binet_coeff` to the exact normalization of §2
 (`B₀ i i = 1/2`): the coefficient of `∏ k, r (e k) ^ 2` is
@@ -387,14 +387,14 @@ theorem skew_resolvent_cayley {j : ℕ} (E : Matrix (Fin j) (Fin j) ℝ) (hE : E
     have hsum : (1 + E) + (1 + E)ᵀ = (2 : ℝ) • (1 : Matrix (Fin j) (Fin j) ℝ) := by
       rw [Matrix.transpose_add, Matrix.transpose_one, hE]
       ext a b
-      simp [two_smul]
+      simp
       ring
     calc Cᵀ + C
         = Cᵀ * ((1 + E) * C) + (Cᵀ * (1 + E)ᵀ) * C := by rw [hmul, hmulT, Matrix.mul_one, Matrix.one_mul]
       _ = Cᵀ * ((1 + E) + (1 + E)ᵀ) * C := by
           simp only [Matrix.mul_add, Matrix.add_mul, Matrix.mul_assoc]
       _ = Cᵀ * ((2 : ℝ) • (1 : Matrix (Fin j) (Fin j) ℝ)) * C := by rw [hsum]
-      _ = (2 : ℝ) • (Cᵀ * C) := by simp [Matrix.mul_smul, Matrix.smul_mul]
+      _ = (2 : ℝ) • (Cᵀ * C) := by simp
   · intro v
     set w := C.mulVec v
     have hv : (1 + E).mulVec w = v := by
@@ -413,9 +413,9 @@ transform `U = 1 - 2 • C`. -/
 theorem mem_resolventClosure_iff_cayley_orth {j : ℕ} (C : Matrix (Fin j) (Fin j) ℝ) :
     C ∈ resolventClosure j ↔ (1 - (2 : ℝ) • C)ᵀ * (1 - (2 : ℝ) • C) = 1 := by
   unfold resolventClosure
-  simp only [mem_setOf_eq, Matrix.transpose_sub, Matrix.transpose_one, Matrix.transpose_smul,
+  simp only [mem_ofPred_eq, Matrix.transpose_sub, Matrix.transpose_one, Matrix.transpose_smul,
     Matrix.sub_mul, Matrix.mul_sub, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul,
-    Matrix.mul_smul, smul_smul]
+    Matrix.mul_smul]
   constructor
   · intro h
     have h2 : (2 : ℝ) • (Cᵀ + C) = (4 : ℝ) • (Cᵀ * C) := by
@@ -478,9 +478,9 @@ theorem resolventClosure_isCompact (j : ℕ) : IsCompact (resolventClosure j) :=
     have hUdef : U a b = (if a = b then (1 : ℝ) else 0) - 2 * C a b := by
       simp [U, Matrix.one_apply]
     by_cases hab : a = b
-    · rw [if_pos hab] at hUdef
+    · rw [ite_eq_left hab] at hUdef
       exact ⟨by linarith, by linarith⟩
-    · rw [if_neg hab] at hUdef
+    · rw [ite_eq_right hab] at hUdef
       exact ⟨by linarith, by linarith⟩
   exact (isCompact_univ_pi fun _ ↦ isCompact_univ_pi fun _ ↦ isCompact_Icc).of_isClosed_subset
     hclosed hsub
@@ -521,12 +521,12 @@ theorem resolventClosure_orthogonal_block {j : ℕ} (C : Matrix (Fin j) (Fin j) 
         (Submodule.mem_orthogonal K (bW a).1).mp (bW a).2 (bK b).1 (bK b).2
       rw [show col (Sum.inl a) = (bW a : EuclideanSpace ℝ (Fin j)) from rfl,
           show col (Sum.inr b) = (bK b : EuclideanSpace ℝ (Fin j)) from rfl,
-          real_inner_comm, h0, if_neg (by simp)]
+          real_inner_comm, h0, ite_eq_right (by simp)]
     · have h0 : inner ℝ (bK a : EuclideanSpace ℝ (Fin j)) (bW b : EuclideanSpace ℝ (Fin j)) = 0 :=
         (Submodule.mem_orthogonal K (bW b).1).mp (bW b).2 (bK a).1 (bK a).2
       rw [show col (Sum.inr a) = (bK a : EuclideanSpace ℝ (Fin j)) from rfl,
           show col (Sum.inl b) = (bW b : EuclideanSpace ℝ (Fin j)) from rfl,
-          h0, if_neg (by simp)]
+          h0, ite_eq_right (by simp)]
     · change inner ℝ (bK a : EuclideanSpace ℝ (Fin j)) (bK b : EuclideanSpace ℝ (Fin j)) = _
       simpa using (orthonormal_iff_ite.mp bK.orthonormal a b)
   have hQTQ : Qᵀ * Q = 1 := by
@@ -603,8 +603,7 @@ theorem resolventClosure_orthogonal_block {j : ℕ} (C : Matrix (Fin j) (Fin j) 
   have hM_entry : ∀ a b : Fin j₀ ⊕ Fin k₀, M a b = inner ℝ (col a) (T (col b)) := by
     intro a b
     rw [EuclideanSpace.inner_eq_star_dotProduct]
-    simp only [M, Matrix.mul_apply, Matrix.transpose_apply, star_trivial, hlin_apply,
-      Matrix.mulVec, dotProduct, Q]
+    simp only [M, star_trivial, dotProduct, Q]
     calc ∑ x : Fin j, (∑ x_1 : Fin j, col a x_1 * C x_1 x) * col b x
         = ∑ x_1 : Fin j, ∑ x : Fin j, col a x_1 * C x_1 x * col b x := by
           simp_rw [Finset.sum_mul]; rw [Finset.sum_comm]

@@ -26,6 +26,7 @@ def joinParameters (p : ι → E) (q : ι → F) (U : E → F) (K : Set E) :
     (∀ i, z.2 (some i)*(‖U z.1-q i‖-‖z.1-p i‖) = 0) ∧
     (∀ i j, z.2 (some i)*z.2 (some j)*(‖p i-p j‖-‖q i-q j‖) = 0)}
 
+omit [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in
 theorem joinParameters_compact (p : ι → E) (q : ι → F) (U : E → F)
     (K : Set E) (hK : IsCompact K) (hU : Continuous U) :
     IsCompact (joinParameters p q U K) := by
@@ -75,6 +76,7 @@ def joinOfParameters (p : ι → E) (q : ι → F) (U : E → F)
   rigid i j hi hj := sub_eq_zero.mp
     ((mul_eq_zero.mp (hz.2.2.2.2.2 i j)).resolve_left (mul_pos hi hj).ne')
 
+omit [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in
 theorem MarkedJoin.mem_joinParameters {p : ι → E} {q : ι → F} {U : E → F}
     (J : MarkedJoin p q U) (K : Set E) (hy : J.y ∈ K) :
     (J.y,J.weight) ∈ joinParameters p q U K := by
@@ -106,6 +108,7 @@ theorem joinProjection_continuous (p : ι → E) : Continuous (joinProjection p)
   unfold joinProjection
   fun_prop
 
+omit [InnerProductSpace ℝ F] in
 theorem MarkedJoin.projection_eq {p : ι → E} {q : ι → F} {U : E → F}
     (J : MarkedJoin p q U) : joinProjection p (J.y,J.weight) = J.point := by
   classical

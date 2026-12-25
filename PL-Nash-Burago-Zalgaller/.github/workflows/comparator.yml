@@ -1,0 +1,64 @@
+name: Comparator
+
+# Runs Lean's built-in Comparator (`lake comparator`) in its sandbox and from a
+# clean build of this project. It succeeds only if Solution proves the statement
+# in Challenge, uses only the axioms permitted in comparator.json, and is
+# accepted by Lean's kernel.
+
+on:
+  push:
+    paths-ignore:
+      - "**.md"
+      - "manuscript/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  comparator:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+
+      # Mathlib comes prebuilt from its own cache. Nothing of this project is
+      # built or restored here, so that the Comparator starts from a clean build.
+      - name: Install Lean and get the Mathlib cache
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+
+      # The Comparator builds without network access, so everything that the
+      # imported part of Mathlib needs has to be there before it starts.
+      - name: Complete the dependencies
+        run: |
+          mods=$(sed -nE 's/^(public )?import (Mathlib[^ ]*)$/\2/p' MathlibImports.lean Challenge.lean | sort -u)
+          lake build $mods
+
+      - name: Install the sandbox
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bubblewrap
+          # GitHub's runners block the user namespaces that bubblewrap needs.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          bwrap --ro-bind / / true
+
+      - name: Confirm that the project is not built yet
+        run: |
+          if [ -n "$(find .lake/build -name '*.olean' 2>/dev/null)" ]; then
+            echo "The project has already been built, so this is not a clean run."
+            exit 1
+          fi
+
+      - name: Run the Comparator
+        run: lake comparator
+
+      - name: Build the default targets and audit the axioms
+        run: bash verify.sh

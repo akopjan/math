@@ -10,7 +10,7 @@ project:
     theorem to complexes of dimension at most n in Euclidean N-space for every
     N > n. Each approximant must be exactly isometric on every simplex of a
     finite subdivision. If the prescribed map is an embedding, the approximant
-    must also be an embedding. The Lean statement and 104 auxiliary theorems are checked. The general proof is pending. Snapshots 5 and 6 add 34 untested draft supporting theorems.
+    must also be an embedding. The Lean proof is complete. See PROOF_STATUS.md.
   authors:
     - "Arseniy Akopyan"
   responsible_maintainers:
@@ -35,7 +35,8 @@ sources:
       The primary source for the approximation problem and the embedding clause.
       The original theorem concerns strictly short C² immersions of compact
       polyhedral surfaces into ℝ³. The adaptation here concerns the statement.
-      No formal proof of the original theorem or its proposed extension is claimed.
+      The original theorem for C² surfaces is not formalized. The PL statement in
+      Challenge.lean is proved in Solution.lean.
 
   - title: "Дискретные трансверсали выпуклых множеств [Discrete Transversals of Convex Sets]"
     authors: ["Arseniy V. Akopyan"]
@@ -61,6 +62,33 @@ sources:
     note: >-
       Identifies the additional injectivity conclusion of Burago and Zalgaller
       and proposes extending their result to higher-dimensional polyhedra.
+
+  - title: "Extensions of distance reducing mappings to piecewise congruent mappings on ℝᵐ"
+    authors: ["Ulrich Brehm"]
+    type: "article"
+    id: "https://doi.org/10.1007/BF01917587"
+    location: "Journal of Geometry 16 (1981), no. 1, 187–193"
+    relationship: "background"
+    note: >-
+      Extends any distance-nonincreasing map on a finite subset of Euclidean space
+      to a piecewise congruent map. Its one-point ray-contact correction and finite
+      short interpolation step underlie the metric correction modules
+      Correction.lean, FlatLemma.lean, and BrehmExtension.lean.
+
+  - title: "A Constructive Proof of Kirszbraun's Theorem"
+    authors: ["Arseniy V. Akopyan", "Aleksey S. Tarasov"]
+    type: "article"
+    id: "https://doi.org/10.1134/S000143460811014X"
+    location: >-
+      Matematicheskie Zametki 84 (2008), no. 5, 781–784
+      (https://doi.org/10.4213/mzm4438). English translation in
+      Mathematical Notes 84 (2008), no. 5, 725–728.
+    relationship: "background"
+    note: >-
+      Gives a constructive geometric extension of finite short maps in spaces of
+      constant curvature by piecewise isometric maps, rediscovering and extending
+      Brehm's Euclidean construction and providing the finite-mark extension
+      mechanism used in PL isometric approximation.
 
   - title: "Isometric embeddings of polyhedra into Euclidean space"
     authors: ["Barry Minemyer"]
@@ -151,50 +179,19 @@ related_formalizations: []
 
 status:
   scope: >-
-    Partial formalization only, not ready for submission. Challenge.lean
-    states the unchanged general target with one deliberate placeholder.
-    Partial.lean independently defines the polyhedron, proves compactness,
-    and proves thirteen supporting theorems without placeholders.
-    Correction.lean adds nineteen theorems for finite-mark correction and
-    finite metric-isometric covers, using the reviewed mathematical manuscript.
-    Polyhedrality and compatible triangulation of these covers remain open in Lean.
-    This includes the zero-dimensional case and a conditional reduction to
-    strict shortness. The general geometric construction and preservation of
-    injectivity are not proved. There is no valid Comparator solution or verdict.
-    Folding.lean adds 17 theorems for the explicit recursive wave (8), and
-    Injectivity.lean adds 9 theorems for the conditional estimates (49), (59),
-    (60) finite-chain separation, and a compactness reduction for global injectivity. The uniform inverse bound (6), gluing,
-    and the derivation of (59) for the constructed maps remain unproved.
-    Contact.lean adds 22 theorems for coercive and normalized inverse
-    estimates, limits of resolvents, and the derivative equations (23)–(24).
-    Slope.lean adds 17 theorems for simultaneous determinant nonvanishing
-    in (11)–(12) for split resolvents and compact polynomial families.
-    WaveSlope.lean adds 7 theorems relating the recursive fold to its
-    triangular slope matrix. The coordinate-change assembly, geometric
-    gluing, and derivation of (59) for the constructed maps remain open.
-    Counts of machine-checked theorems refer to the original seven proof modules;
-    the challenge placeholder is excluded. The listed axioms are confirmed
-    only for all 104 previously checked supporting theorems.
-    JoinGeometry.lean adds 11 draft theorems for supported marked joins,
-    exterior and weight uniqueness, boundary identification and a short
-    map on the represented domain. JoinCompact.lean adds 5 for compactness
-    of the join parameters and projection. Globalization.lean adds 5 for
-    inverse graph projection and the common-cover embedding criterion.
-    Solution.lean adds one final conditional assembly theorem, with an
-    explicit construction hypothesis; PL.isometric_approximation is not
-    proved. Snapshot 6 adds 12 more draft theorems: Preparation.lean (3) treats
-    the projected metric correction (35); MixedGeometry.lean (6) treats
-    (42)–(44) and contact complementarity; SecantGeometry.lean (3) proves
-    the exact normalized secant estimate with coefficient 161/480 under
-    its explicit hypotheses. None of the 34 new theorems has been checked
-    in Lean. The asymptotic error estimates and geometric construction
-    needed to discharge those hypotheses remain unfinished.
-    Remaining work includes the actual compatible triangulation, local
-    existence and coverage of joins, uniform geometric estimates of
-    sections 7–12, and the finite skeleton induction.
+    Complete. Challenge.lean retains the original statement; Solution.lean proves it.
+    The placeholder in Challenge.lean is intentional. Lean's built-in Comparator
+    accepted the solution in a run without its sandbox; the workflow
+    .github/workflows/comparator.yml does the sandboxed run. See PROOF_STATUS.md.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "PL.isometric_approximation"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
 
 automation:
   methods:
@@ -208,11 +205,18 @@ automation:
         Arseniy Akopyan posed the higher-dimensional approximation problem,
         specified both injectivity conditions, and requested a readable
         Mathlib-only statement for Comparator.
+    - method: "agent"
+      models: ["claude-opus-5-6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Lean 4 and Mathlib. Starting from the draft with three placeholders in
+        FaceStep.lean, the agent wrote the missing Lean proofs of Lemmas A, C and D
+        following the manuscript, and changed some internal statements.
+        The target statement was not changed.
   spend_usd: "not tracked"
   notes: >-
-    The informal argument remains a research draft. The Lean check covers
-    elaboration of the target, definitions, instances, and 104 supporting
-    proofs. The main theorem remains unverified.
+    CHECKED_TARGET.txt is the axiom audit of the final solution. The other
+    CHECKED files and AXIOMS.txt are earlier audits of supporting modules.
 
 fidelity:
   divergences: >-
@@ -230,9 +234,9 @@ review:
   notes: >-
     The target, Partial.lean, Correction.lean, Folding.lean, Injectivity.lean, Contact.lean, Slope.lean and WaveSlope.lean were checked with Lean and Mathlib v4.37.0.
     The axiom audit for all 104 supporting theorems is in AXIOMS.txt.
-    The seven new modules have not been elaborated, compiled, or audited.
-    No independent review of the proposed mathematical proof or machine
-    verification of the general result is claimed.
+    The complete solution was then checked with Lean's kernel through lake comparator
+    (without its sandbox) and with the external checker nanoda; see PROOF_STATUS.md.
+    No independent human review of the manuscript or of the Lean development is claimed.
 
 alignment:
   namespace: "PL"
@@ -240,7 +244,7 @@ alignment:
     - source: "README.md, The statement, adapting Burago–Zalgaller Theorem 1.4"
       lean: "PL.isometric_approximation"
       module: "Challenge"
-      status: "statement only"
+      status: "proved in Solution.lean"
       note: >-
         The uniform norm controls approximation. PiecewiseAffine applies
         LipschitzWith 1 to the input and Isometry to the output. Local

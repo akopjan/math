@@ -13,6 +13,7 @@ section GraphProjection
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 
+omit [NormedSpace ℝ E] in
 /-- A graph projection Id + v with a perturbation of Lipschitz constant
 strictly below one has a quantitative inverse estimate. -/
 theorem graph_projection_lower (v : E → E) (c : NNReal)
@@ -25,6 +26,7 @@ theorem graph_projection_lower (v : E → E) (c : NNReal)
   rw [← he] at ht
   nlinarith
 
+omit [NormedSpace ℝ E] in
 /-- Projection of a small Lipschitz graph is globally bijective. The existence
 part is Banach's contraction theorem, not an assumption about the graph.
 This is the inverse-projection operation needed for the flat construction. -/
@@ -75,6 +77,7 @@ theorem common_cover_radius {ι : Type*} (U : ι → Set X)
   obtain ⟨i,hi⟩ := hball x (mem_univ x)
   exact ⟨i,hi (mem_ball_self hδ),hi (by simpa [dist_comm] using hxy)⟩
 
+omit [CompactSpace X] in
 /-- Injection on the members of any open cover implies local injection. -/
 theorem local_injection_of_cover {ι : Type*} (U : ι → Set X)
     (hopen : ∀ i, IsOpen (U i)) (hcover : (univ : Set X) ⊆ ⋃ i, U i)

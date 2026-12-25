@@ -1,6 +1,7 @@
 name = "PLIsometricApproximation"
 version = "0.1.0"
-defaultTargets = ["Correction", "WaveSlope"]
+allowNonModules = true
+defaultTargets = ["Solution", "ExteriorRetraction"]
 
 [[require]]
 name = "mathlib"
@@ -78,3 +79,678 @@ name = "Lemma1"
 
 [[lean_lib]]
 name = "SlopeInvertibility"
+
+[[lean_lib]]
+name = "CorrugationDensity"
+
+[[lean_lib]]
+name = "SkeletonState"
+
+[[lean_lib]]
+name = "FacePrepFull"
+
+[[lean_lib]]
+name = "StripTransition"
+
+[[lean_lib]]
+name = "PointSeparation"
+
+[[lean_lib]]
+name = "PolyhedralBridge"
+
+[[lean_lib]]
+name = "SimplicialTube"
+
+[[lean_lib]]
+name = "CorrugationGlobal"
+
+[[lean_lib]]
+name = "Lemma3Global"
+
+[[lean_lib]]
+name = "Lemma2Local"
+
+[[lean_lib]]
+name = "MollifiedStrip"
+
+[[lean_lib]]
+name = "FaceStep"
+
+[[lean_lib]]
+name = "ExteriorRetraction"
+
+[[lean_lib]]
+name = "FaceStepBase"
+
+[[lean_lib]]
+name = "SolutionAssembly"
+
+[[lean_lib]]
+name = "FanSecant"
+
+[[lean_lib]]
+name = "FanProjection"
+
+[[lean_lib]]
+name = "JoinNormalization"
+
+[[lean_lib]]
+name = "TangentGeometry"
+
+[[lean_lib]]
+name = "SectorBounds"
+
+[[lean_lib]]
+name = "NormalTransport"
+
+[[lean_lib]]
+name = "JoinCoverage"
+
+[[lean_lib]]
+name = "SmoothJoinLocal"
+
+[[lean_lib]]
+name = "IncidentFan"
+
+[[lean_lib]]
+name = "CompactShort"
+
+[[lean_lib]]
+name = "ActiveFrame"
+
+[[lean_lib]]
+name = "SmoothGlobal"
+
+[[lean_lib]]
+name = "PLJoinCoercive"
+
+[[lean_lib]]
+name = "PLJoinLocal"
+
+[[lean_lib]]
+name = "ActiveGeometry"
+
+[[lean_lib]]
+name = "PLTangentFan"
+
+[[lean_lib]]
+name = "PieceSecant"
+
+[[lean_lib]]
+name = "MaximalCommit"
+
+[[lean_lib]]
+name = "BrehmExtension"
+
+[[lean_lib]]
+name = "FaceBoundary"
+
+[[lean_lib]]
+name = "FaceFold"
+
+[[lean_lib]]
+name = "TubeCoherence"
+
+[[lean_lib]]
+name = "TransverseFan"
+
+[[lean_lib]]
+name = "ConeCancellation"
+
+[[lean_lib]]
+name = "UniformFan"
+
+[[lean_lib]]
+name = "SimplifiedStep"
+
+[[lean_lib]]
+name = "SimplifiedAffineJoin"
+
+[[lean_lib]]
+name = "SimplifiedStrip"
+
+[[lean_lib]]
+name = "RankMarks"
+
+[[lean_lib]]
+name = "JoinedFaceCommit"
+
+[[lean_lib]]
+name = "FacePreparationCommit"
+
+[[lean_lib]]
+name = "OldFaceCoverage"
+
+[[lean_lib]]
+name = "FaceCorrugationBase"
+
+[[lean_lib]]
+name = "FaceCorrugationExact"
+
+[[lean_lib]]
+name = "MaximalExterior"
+
+[[lean_lib]]
+name = "StripChangeOfVariables"
+
+[[lean_lib]]
+name = "JoinLimit"
+
+[[lean_lib]]
+name = "SmoothShortApprox"
+
+[[lean_lib]]
+name = "StableJoinCoverage"
+
+[[lean_lib]]
+name = "FaceCoverageNoInverse"
+
+[[lean_lib]]
+name = "ExteriorReserve"
+
+[[lean_lib]]
+name = "ExteriorPLApprox"
+
+[[lean_lib]]
+name = "MaximalExteriorCore"
+
+[[lean_lib]]
+name = "JoinSegmentLocalization"
+
+[[lean_lib]]
+name = "JoinedSlope"
+
+[[lean_lib]]
+name = "ShortExtension"
+
+[[lean_lib]]
+name = "JoinSecantTransfer"
+
+[[lean_lib]]
+name = "ContactMetricCorrection"
+
+[[lean_lib]]
+name = "ControlledExterior"
+
+[[lean_lib]]
+name = "ProjectiveCorrugationChart"
+
+[[lean_lib]]
+name = "FaceGluing"
+
+[[lean_lib]]
+name = "ContactFrameFixed"
+
+[[lean_lib]]
+name = "BoundedCorrection"
+
+[[lean_lib]]
+name = "FlatSlopeTransfer"
+
+[[lean_lib]]
+name = "SeparationSequence"
+
+[[lean_lib]]
+name = "PolarContactBridge"
+
+[[lean_lib]]
+name = "ReserveShortControl"
+
+[[lean_lib]]
+name = "JoinSlopeLimit"
+
+[[lean_lib]]
+name = "DFlatApprox"
+
+[[lean_lib]]
+name = "ExteriorReserveInside"
+
+[[lean_lib]]
+name = "StableActiveLists"
+
+[[lean_lib]]
+name = "ContactDomainOverlap"
+
+[[lean_lib]]
+name = "MatrixJoinAffine"
+
+[[lean_lib]]
+name = "NormalizedContactColumns"
+
+[[lean_lib]]
+name = "PreparedDContact"
+
+[[lean_lib]]
+name = "OldActiveConfig"
+
+[[lean_lib]]
+name = "OldActiveNormalization"
+
+[[lean_lib]]
+name = "ActiveListExtraction"
+
+[[lean_lib]]
+name = "CommonActiveInverse"
+
+[[lean_lib]]
+name = "FlatContactFrames"
+
+[[lean_lib]]
+name = "FlatListFrame"
+
+[[lean_lib]]
+name = "FlatContactSetup"
+
+[[lean_lib]]
+name = "FlatContactSequence"
+
+[[lean_lib]]
+name = "MaximalControlled"
+
+[[lean_lib]]
+name = "MaximalSecant"
+
+[[lean_lib]]
+name = "MaximalLimitSide"
+
+[[lean_lib]]
+name = "MaximalNoncollision"
+
+[[lean_lib]]
+name = "SecantAlgebra"
+
+[[lean_lib]]
+name = "SecantLimit"
+
+[[lean_lib]]
+name = "ExteriorNoncollision"
+
+[[lean_lib]]
+name = "ExteriorReplacement"
+
+[[lean_lib]]
+name = "ExteriorSequence"
+
+[[lean_lib]]
+name = "ExteriorSequenceCommit"
+
+[[lean_lib]]
+name = "SecantCluster"
+
+[[lean_lib]]
+name = "ContactFrames"
+
+[[lean_lib]]
+name = "WaveNoCollision"
+
+[[lean_lib]]
+name = "ContactPersistence"
+
+[[lean_lib]]
+name = "WaveAlgebra"
+
+[[lean_lib]]
+name = "WaveAnalysis"
+
+[[lean_lib]]
+name = "WaveFields"
+
+[[lean_lib]]
+name = "WaveTools"
+
+[[lean_lib]]
+name = "WaveStep"
+
+[[lean_lib]]
+name = "MetricSplit"
+
+[[lean_lib]]
+name = "ProjectivePhase"
+
+[[lean_lib]]
+name = "WaveRun"
+
+[[lean_lib]]
+name = "LocalPlan"
+
+[[lean_lib]]
+name = "MaximalPreparation"
+
+[[lean_lib]]
+name = "ConicalState"
+
+[[lean_lib]]
+name = "VertexCone"
+
+[[lean_lib]]
+name = "VertexBlend"
+
+[[lean_lib]]
+name = "VertexFan"
+
+[[lean_lib]]
+name = "VertexGerm"
+
+[[lean_lib]]
+name = "VertexStar"
+
+[[lean_lib]]
+name = "VertexMove"
+
+[[lean_lib]]
+name = "VertexCommit"
+
+[[lean_lib]]
+name = "VertexConical"
+
+[[lean_lib]]
+name = "SecantCore"
+
+[[lean_lib]]
+name = "FaceNormalization"
+
+[[lean_lib]]
+name = "OpenFaceCoverage"
+
+[[lean_lib]]
+name = "FaceSequence"
+
+[[lean_lib]]
+name = "PairGeometry"
+
+[[lean_lib]]
+name = "SecantModel"
+
+[[lean_lib]]
+name = "FaceNoCollision"
+
+[[lean_lib]]
+name = "MultiMap"
+
+[[lean_lib]]
+name = "MultiCommit"
+
+[[lean_lib]]
+name = "LateConditions"
+
+[[lean_lib]]
+name = "LateFan"
+
+[[lean_lib]]
+name = "FaceTube"
+
+[[lean_lib]]
+name = "Perturbation"
+
+[[lean_lib]]
+name = "StateShrink"
+
+[[lean_lib]]
+name = "AxisTube"
+
+[[lean_lib]]
+name = "NormalProjection"
+
+[[lean_lib]]
+name = "AxisFan"
+
+[[lean_lib]]
+name = "TubePerturbation"
+
+[[lean_lib]]
+name = "AxisPush"
+
+[[lean_lib]]
+name = "TransverseFrames"
+
+[[lean_lib]]
+name = "OrthogonalRest"
+
+[[lean_lib]]
+name = "OrthogonalPair"
+
+[[lean_lib]]
+name = "Orthogonalize"
+
+[[lean_lib]]
+name = "PlaneWave"
+
+[[lean_lib]]
+name = "LongConditions"
+
+[[lean_lib]]
+name = "WaveLim"
+
+[[lean_lib]]
+name = "AxisTransfer"
+
+[[lean_lib]]
+name = "AxisOrth"
+
+[[lean_lib]]
+name = "AxisWave"
+
+[[lean_lib]]
+name = "AxisSmooth"
+
+[[lean_lib]]
+name = "AxisRun"
+
+[[lean_lib]]
+name = "AxisPrepare"
+
+[[lean_lib]]
+name = "ConeFreeze"
+
+[[lean_lib]]
+name = "ConeTube"
+
+[[lean_lib]]
+name = "ConeTubePert"
+
+[[lean_lib]]
+name = "NormalFrames"
+
+[[lean_lib]]
+name = "ConePole"
+
+[[lean_lib]]
+name = "ConeProfile"
+
+[[lean_lib]]
+name = "ConeFrame"
+
+[[lean_lib]]
+name = "ConicalAxis"
+
+[[lean_lib]]
+name = "PositivePreparation"
+
+[[lean_lib]]
+name = "Lemma1Head"
+
+[[lean_lib]]
+name = "Lemma1Export"
+
+[[lean_lib]]
+name = "StripMarks"
+
+[[lean_lib]]
+name = "StripLocal"
+
+[[lean_lib]]
+name = "StripCover"
+
+[[lean_lib]]
+name = "StripRel"
+
+[[lean_lib]]
+name = "StripPieces"
+
+[[lean_lib]]
+name = "StripFold"
+
+[[lean_lib]]
+name = "StripProb"
+
+[[lean_lib]]
+name = "StripKernel"
+
+[[lean_lib]]
+name = "StripRadial"
+
+[[lean_lib]]
+name = "StripMix"
+
+[[lean_lib]]
+name = "StripPosition"
+
+[[lean_lib]]
+name = "StripSlope"
+
+[[lean_lib]]
+name = "StripFar"
+
+[[lean_lib]]
+name = "StripBlend"
+
+[[lean_lib]]
+name = "StripContact"
+
+[[lean_lib]]
+name = "StripHigh"
+
+[[lean_lib]]
+name = "ConicalOpen"
+
+[[lean_lib]]
+name = "JoinCommit"
+
+[[lean_lib]]
+name = "JoinPath"
+
+[[lean_lib]]
+name = "JoinSlope"
+
+[[lean_lib]]
+name = "JoinSystem"
+
+[[lean_lib]]
+name = "LipCompact"
+
+[[lean_lib]]
+name = "MathlibImports"
+
+[[lean_lib]]
+name = "StripAngle"
+
+[[lean_lib]]
+name = "StripAt"
+
+[[lean_lib]]
+name = "StripChart"
+
+[[lean_lib]]
+name = "StripCoord"
+
+[[lean_lib]]
+name = "StripFan"
+
+[[lean_lib]]
+name = "StripFinal"
+
+[[lean_lib]]
+name = "StripFull"
+
+[[lean_lib]]
+name = "StripJoin"
+
+[[lean_lib]]
+name = "StripNear"
+
+[[lean_lib]]
+name = "StripNew"
+
+[[lean_lib]]
+name = "StripOf"
+
+[[lean_lib]]
+name = "StripPairs"
+
+[[lean_lib]]
+name = "StripParams"
+
+[[lean_lib]]
+name = "StripPath"
+
+[[lean_lib]]
+name = "StripRun"
+
+[[lean_lib]]
+name = "StripSeq"
+
+[[lean_lib]]
+name = "StripShort"
+
+[[lean_lib]]
+name = "StripSoft"
+
+[[lean_lib]]
+name = "StripStart"
+
+[[lean_lib]]
+name = "StripUnique"
+
+[[lean_lib]]
+name = "StripVerts"
+
+[[lean_lib]]
+name = "TubeAng"
+
+[[lean_lib]]
+name = "TubeCommit"
+
+[[lean_lib]]
+name = "TubeCone"
+
+[[lean_lib]]
+name = "TubeCover"
+
+[[lean_lib]]
+name = "TubeData"
+
+[[lean_lib]]
+name = "TubeDeriv"
+
+[[lean_lib]]
+name = "TubeExists"
+
+[[lean_lib]]
+name = "TubeExt"
+
+[[lean_lib]]
+name = "TubeFan"
+
+[[lean_lib]]
+name = "TubeKinds"
+
+[[lean_lib]]
+name = "TubeNoCollision"
+
+[[lean_lib]]
+name = "TubeRep"
+
+[[lean_lib]]
+name = "TubeSmall"
+
+[[lean_lib]]
+name = "TubeState"
+
+[[lean_lib]]
+name = "TubeStrip"
+
+[[lean_lib]]
+name = "TubeSystem"
+
+[[lean_lib]]
+name = "TubeUnique"

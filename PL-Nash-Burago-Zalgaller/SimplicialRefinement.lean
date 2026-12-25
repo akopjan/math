@@ -393,7 +393,7 @@ theorem northwest_corner_unique {α β : Type*} [LinearOrder α] [LinearOrder β
         -- First show p₁.1 = p₂.1
         have hp1_le : p₁.1 ≤ p₂.1 := by
           by_contra hgt
-          push_neg at hgt
+          push Not at hgt
           have hsum := ha p₂.1
           have hfil : ((p₁ :: C₁').filter (fun p ↦ p.1 == p₂.1)) = [] := by
             rw [List.filter_eq_nil_iff]
@@ -414,7 +414,7 @@ theorem northwest_corner_unique {α β : Type*} [LinearOrder α] [LinearOrder β
           linarith
         have hp2_le : p₂.1 ≤ p₁.1 := by
           by_contra hgt
-          push_neg at hgt
+          push Not at hgt
           have hsum := ha p₁.1
           have hfil : ((p₂ :: C₂').filter (fun p ↦ p.1 == p₁.1)) = [] := by
             rw [List.filter_eq_nil_iff]
@@ -832,7 +832,7 @@ theorem chain_affineIndependent {m : ℕ} (ord : LinearOrder (𝔼 m))
           have hmul : g (Sum.inr k) * α C[k.1].1 w = 0 := by linarith
           exact (mul_eq_zero.mp hmul).resolve_right hα_pos.ne'
         · -- No j < k has C[j.1].2 = some w! Look at w_sub = ⟨w, hw_info.1⟩
-          push_neg at hex
+          push Not at hex
           have hw_info := hk_mem.2.2 w (by simpa using h2)
           let w_sub : σ := ⟨w, hw_info.1⟩
           have hGw := hGzero w_sub
@@ -1053,7 +1053,7 @@ private lemma list_sum_partition {α β M : Type} [BEq α] [LawfulBEq α] [AddCo
           ((List.filter (fun q ↦ g q == k) ps).map f).sum := by
       apply Finset.sum_congr rfl; intro k hk
       have hne : g p ≠ k := (Finset.mem_erase.mp hk).1.symm
-      simp [List.filter_cons, hne]
+      simp [hne]
     conv_rhs =>
       rw [← Finset.add_sum_erase keys.toFinset _ hp_mem, h2]
       simp [List.filter_cons]
@@ -1165,7 +1165,7 @@ lemma negCut_cover {m : ℕ} (ord : LinearOrder (𝔼 m)) (h : 𝔼 m →ᵃ[ℝ
       ((S.sort ord.le).map f).sum = ∑ x ∈ S, f x := by
     have hnd : (S.sort ord.le).Nodup := S.sort_nodup ord.le
     rw [← List.sum_toFinset _ hnd]
-    congr 1; ext x; simp [Finset.mem_sort]
+    congr 1; ext x; simp
   have heq_sum : (l₁.map a).sum = (l₂.map b).sum := by
     have h1 : (l₁.map a).sum = A := hsum_sort σ_neg a
     have h2 : (l₂_pos.map b).sum = B := by
@@ -1299,7 +1299,7 @@ lemma negCut_cover {m : ℕ} (ord : LinearOrder (𝔼 m)) (h : 𝔼 m →ᵃ[ℝ
           apply Finset.sum_congr rfl
           intro z hz
           have hne : cutVertex h p ≠ z := (Finset.mem_erase.mp hz).1.symm
-          simp [List.filter_cons, hne]
+          simp [hne]
         conv_rhs => rw [← Finset.add_sum_erase s _ hp_mem, h2]
         rw [List.filter_cons, beq_self_eq_true]
         simp only [↓reduceIte, List.map_cons, List.sum_cons]
@@ -1419,7 +1419,7 @@ lemma negCut_cover {m : ℕ} (ord : LinearOrder (𝔼 m)) (h : 𝔼 m →ᵃ[ℝ
         have h0 : ∑ v ∈ σ.filter (fun v ↦ ¬0 < c v), (if 0 < c v then g v else 0) = 0 := by
           apply Finset.sum_eq_zero; intro v hv; simp [(Finset.mem_filter.mp hv).2]
         rw [h0, add_zero]
-        refine Finset.sum_congr rfl fun v hv ↦ if_pos (Finset.mem_filter.mp hv).2
+        refine Finset.sum_congr rfl fun v hv ↦ ite_eq_left (Finset.mem_filter.mp hv).2
       rw [hsum_eq, hsub, Finset.sum_union hd2, Finset.sum_union hd1]
     have hcoeff_sum : ∑ z ∈ s, coeff_s z = 1 := by
       have hsplit : ∑ z ∈ s, coeff_s z =
@@ -1461,10 +1461,10 @@ lemma negCut_cover {m : ℕ} (ord : LinearOrder (𝔼 m)) (h : 𝔼 m →ᵃ[ℝ
                 ((List.filter (fun q ↦ cutVertex h q == z) ps).map w_pt).sum • z := by
             apply Finset.sum_congr rfl; intro z hz
             have hne : cutVertex h p ≠ z := (Finset.mem_erase.mp hz).1.symm
-            simp [List.filter_cons, hne]
+            simp [hne]
           conv_rhs => rw [← Finset.add_sum_erase s _ hp_mem, h2]
           simp only [List.filter_cons, beq_self_eq_true, ↓reduceIte, List.map_cons, List.sum_cons,
-            add_smul, h2]
+            add_smul]
           rw [← Finset.add_sum_erase s _ hp_mem]
           ac_rfl
       rw [hsum_C_smul]
@@ -1543,7 +1543,7 @@ lemma negCut_cover {m : ℕ} (ord : LinearOrder (𝔼 m)) (h : 𝔼 m →ᵃ[ℝ
                 (match p.2 with | none => (0 : 𝔼 m) | some w'' => (w p / h w'') • w'') =
                 w p • ((h w')⁻¹ • w') := by
               intro p hp; have := (List.mem_filter.mp hp).2; simp at this
-              simp only [this, div_eq_mul_inv, smul_smul, mul_comm]
+              simp only [this, div_eq_mul_inv, smul_smul]
             rw [List.map_congr_left hL]
             have hsum_smul : ∀ (L : List (𝔼 m × Option (𝔼 m))) (z : 𝔼 m),
                 (L.map (fun p ↦ w p • z)).sum = (L.map w).sum • z := by
@@ -1609,11 +1609,11 @@ lemma cutMid_ne_mem {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)
   have hgsum : ∑ z : σ, g z = 0 := by
     simp only [g, Finset.sum_add_distrib]
     have su : ∑ z : σ, (if z.1 = u then h w / (h w - h u) else 0) = h w / (h w - h u) := by
-      rw [Finset.sum_eq_single ⟨u, hu⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨u, hu⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     have sw : ∑ z : σ, (if z.1 = w then -h u / (h w - h u) else 0) = -h u / (h w - h u) := by
-      rw [Finset.sum_eq_single ⟨w, hw⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨w, hw⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     have sv : ∑ z : σ, (if z.1 = v then (-1 : ℝ) else 0) = -1 := by
-      rw [Finset.sum_eq_single ⟨v, hv⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨v, hv⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     rw [su, sw, sv]
     linarith [(cutMid_mem_segment h hhu hhw).2.2.2]
   have hgvsum : ∑ z : σ, g z • (z : 𝔼 m) = 0 := by
@@ -1627,11 +1627,11 @@ lemma cutMid_ne_mem {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)
       · split_ifs with h1 <;> simp [h1]
     simp_rw [h1, Finset.sum_add_distrib]
     have su : ∑ z : σ, (if z.1 = u then (h w / (h w - h u)) • u else 0) = (h w / (h w - h u)) • u := by
-      rw [Finset.sum_eq_single ⟨u, hu⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨u, hu⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     have sw : ∑ z : σ, (if z.1 = w then (-h u / (h w - h u)) • w else 0) = (-h u / (h w - h u)) • w := by
-      rw [Finset.sum_eq_single ⟨w, hw⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨w, hw⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     have sv : ∑ z : σ, (if z.1 = v then (-1 : ℝ) • v else 0) = (-1 : ℝ) • v := by
-      rw [Finset.sum_eq_single ⟨v, hv⟩ (fun z _ hz ↦ if_neg (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
+      rw [Finset.sum_eq_single ⟨v, hv⟩ (fun z _ hz ↦ ite_eq_right (fun h' ↦ hz (Subtype.ext h'))) (by simp)]; simp
     rw [su, sw, sv]
     have hcm : (h w / (h w - h u)) • u + (-h u / (h w - h u)) • w = cutMid h u w := rfl
     rw [hcm, heq, neg_one_smul, add_neg_cancel]
@@ -1653,13 +1653,13 @@ lemma cutMid_inj {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)}
     (if z.1 = w₂ then -h u₂ / (h w₂ - h u₂) else 0)
   have hsum1 : ∑ z : σ, c₁ z = 1 := by
     simp only [c₁, Finset.sum_add_distrib]
-    rw [Finset.sum_eq_single ⟨u₁, hu₁⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
-    rw [Finset.sum_eq_single ⟨w₁, hw₁⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨u₁, hu₁⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨w₁, hw₁⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
     simp [(cutMid_mem_segment h hhu₁ hhw₁).2.2.2]
   have hsum2 : ∑ z : σ, c₂ z = 1 := by
     simp only [c₂, Finset.sum_add_distrib]
-    rw [Finset.sum_eq_single ⟨u₂, hu₂⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
-    rw [Finset.sum_eq_single ⟨w₂, hw₂⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨u₂, hu₂⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨w₂, hw₂⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
     simp [(cutMid_mem_segment h hhu₂ hhw₂).2.2.2]
   have hv1 : ∑ z : σ, c₁ z • (z : 𝔼 m) = cutMid h u₁ w₁ := by
     have h1 : ∀ z : σ, c₁ z • (z : 𝔼 m) = (if z.1 = u₁ then (h w₁ / (h w₁ - h u₁)) • u₁ else 0) +
@@ -1667,8 +1667,8 @@ lemma cutMid_inj {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)}
       intro z; simp only [c₁, add_smul, ite_smul, zero_smul]
       congr 1 <;> split_ifs with h1 <;> simp [h1]
     simp_rw [h1, Finset.sum_add_distrib]
-    rw [Finset.sum_eq_single ⟨u₁, hu₁⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
-    rw [Finset.sum_eq_single ⟨w₁, hw₁⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨u₁, hu₁⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨w₁, hw₁⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
     simp [cutMid]
   have hv2 : ∑ z : σ, c₂ z • (z : 𝔼 m) = cutMid h u₂ w₂ := by
     have h1 : ∀ z : σ, c₂ z • (z : 𝔼 m) = (if z.1 = u₂ then (h w₂ / (h w₂ - h u₂)) • u₂ else 0) +
@@ -1676,8 +1676,8 @@ lemma cutMid_inj {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)}
       intro z; simp only [c₂, add_smul, ite_smul, zero_smul]
       congr 1 <;> split_ifs with h1 <;> simp [h1]
     simp_rw [h1, Finset.sum_add_distrib]
-    rw [Finset.sum_eq_single ⟨u₂, hu₂⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
-    rw [Finset.sum_eq_single ⟨w₂, hw₂⟩ (fun z _ hz ↦ if_neg (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨u₂, hu₂⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
+    rw [Finset.sum_eq_single ⟨w₂, hw₂⟩ (fun z _ hz ↦ ite_eq_right (fun e ↦ hz (Subtype.ext e))) (by simp)]
     simp [cutMid]
   have hdiff_sum : ∑ z : σ, (c₁ z - c₂ z) = 0 := by
     simp only [Finset.sum_sub_distrib, hsum1, hsum2, sub_self]
@@ -1689,7 +1689,7 @@ lemma cutMid_inj {m : ℕ} (h : 𝔼 m →ᵃ[ℝ] ℝ) {σ : Finset (𝔼 m)}
     by_contra hne
     have hcu := hc_eq ⟨u₁, hu₁⟩
     have hne_w : u₁ ≠ w₂ := fun e ↦ by rw [e] at hhu₁; linarith
-    simp only [c₁, c₂, hne, hne_w, huw₁, ↓reduceIte, add_zero, zero_add] at hcu
+    simp only [c₁, c₂, hne, hne_w, huw₁, ↓reduceIte, add_zero] at hcu
     linarith [(cutMid_mem_segment h hhu₁ hhw₁).2.1]
   have hw_eq : w₁ = w₂ := by
     by_contra hne
@@ -1756,7 +1756,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
     (hσ : AffineIndependent ℝ ((↑) : σ → 𝔼 m))
     (hs : isNegCutFace ord h σ s)
     {x : 𝔼 m} (hx_s : x ∈ convexHull ℝ (s : Set (𝔼 m)))
-    (c : 𝔼 m → ℝ) (hc0 : ∀ v ∈ σ, 0 ≤ c v) (hcsum : ∑ v ∈ σ, c v = 1)
+    (c : 𝔼 m → ℝ) (_hc0 : ∀ v ∈ σ, 0 ≤ c v) (hcsum : ∑ v ∈ σ, c v = 1)
     (hcx : ∑ v ∈ σ, c v • v = x) :
     let σ' := σ.filter (fun v ↦ 0 < c v)
     let τ₀' := {v ∈ σ' | h v = 0}
@@ -1777,7 +1777,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
       (C'.map (cutVertex h)).toFinset ∪ τ₀' ⊆ s ∧
       x ∈ convexHull ℝ (((C'.map (cutVertex h)).toFinset ∪ τ₀' : Finset (𝔼 m)) : Set (𝔼 m)) := by
   classical
-  letI := ord
+  let := ord
   obtain ⟨τ₀, C, hτ₀_sub, hτ₀_zero, hC_pw, hC_mem, hs_eq⟩ := hs
   rw [Finset.convexHull_eq] at hx_s
   obtain ⟨w_s, hw0, hwsum, hwx⟩ := hx_s
@@ -1848,7 +1848,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
         · simp [hpos, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
         · have hz : w_s (cutVertex h p) = 0 :=
             le_antisymm (not_lt.mp hpos) (hw0 _ (hL p (by simp)))
-          simp [hpos, hz, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
+          simp [hz, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
     have hsum_C_to_σ : (C'.map (fun p ↦ w_s (cutVertex h p))).sum =
         (∑ v ∈ σ, ((C'.filter (fun p ↦ p.1 == v)).map (fun p ↦ w' p / (-h v))).sum) +
         (∑ v ∈ σ, ((C'.filter (fun p ↦ p.2 == some v)).map (fun p ↦ w' p / h v)).sum) := by
@@ -1860,7 +1860,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
         | none =>
           have hw'p : w' p = w_s p.1 * (-h p.1) := by simp [w', hp2]
           have hcvp : cutVertex h p = p.1 := by simp [cutVertex, hp2]
-          simp only [hp2]
+          simp only
           rw [hw'p, hcvp, add_zero]
           have hne : -h p.1 ≠ 0 := by linarith [hm.2.1]
           exact (mul_div_cancel_right₀ (w_s p.1) hne).symm
@@ -1873,7 +1873,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
           have hw'p : w' p = w_s (cutMid h p.1 w) * ((-h p.1) * h w) / (h w - h p.1) := by
             simp only [w', hp2]; rw [hsum_inv, div_div_eq_mul_div]
           have hcvp : cutVertex h p = cutMid h p.1 w := by simp [cutVertex, hp2]
-          simp only [hp2]
+          simp only
           rw [hw'p, hcvp]
           have h_alg (s x y : ℝ) (hx : -x ≠ 0) (hy : y ≠ 0) (hd : y - x ≠ 0) :
               s = (s * ((-x) * y) / (y - x)) / (-x) + (s * ((-x) * y) / (y - x)) / y := by
@@ -1950,7 +1950,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
           | none =>
             have hw'p : w' p = w_s p.1 * (-h p.1) := by simp [w', hp2]
             have hcvp : cutVertex h p = p.1 := by simp [cutVertex, hp2]
-            simp only [hp2]
+            simp only
             rw [hw'p, hcvp, add_zero]
             have hne : -h p.1 ≠ 0 := by linarith [hm.2.1]
             congr 1; exact (mul_div_cancel_right₀ (w_s p.1) hne).symm
@@ -1976,7 +1976,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
                 field_simp [hy, hd]
               exact h_a2 _ _ _ hne2 hdiff
             have hcvp : cutVertex h p = cutMid h p.1 w := by simp [cutVertex, hp2]
-            simp only [hp2]; rw [hcvp]
+            simp only; rw [hcvp]
             change w_s (cutMid h p.1 w) • ((h w / (h w - h p.1)) • p.1 + (-h p.1 / (h w - h p.1)) • w) =
               (w' p / -h p.1) • p.1 + (w' p / h w) • w
             rw [smul_add, smul_smul, smul_smul, ha1, ha2]
@@ -2061,7 +2061,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
           · simp [hpos, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
           · have hz : w_s (cutVertex h p) = 0 :=
               le_antisymm (not_lt.mp hpos) (hw0 _ (hL p (by simp)))
-            simp [hpos, hz, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
+            simp [hz, List.map_cons, List.sum_cons, ih (fun q hq ↦ hL q (by simp [hq]))]
       rw [add_assoc, hτ_smul, ← hC_smul, hC_smul_eq, ← hsum_s (M := 𝔼 m) (fun z ↦ w_s z • z), hwx]
     have hdiff_sum : ∑ v : σ, (d v - c v) = 0 := by
       have : ∀ f : 𝔼 m → ℝ, ∑ v : σ, f v = ∑ v ∈ σ, f v := fun f ↦ Finset.sum_coe_sort σ f
@@ -2204,7 +2204,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
           exact (hw'_pos q (List.mem_filter.mp hq).1).le
         have hle := List.single_le_sum hnn (w' p) (List.mem_map.mpr ⟨p, hmem_f, rfl⟩)
         linarith [hw'_pos p hp]
-      dsimp [l₂]; rw [if_pos hlt]; simp [hp2]
+      dsimp [l₂]; rw [ite_eq_left hlt]; simp
     | some w =>
       have hw := hp2_some_mem p hp w hp2
       have hmem_pos : some w ∈ l₂_pos := List.mem_map.mpr ⟨w, (Finset.mem_sort ord.le).mpr hw, rfl⟩
@@ -2290,7 +2290,7 @@ private lemma negCutFace_canonical {m : ℕ} (ord : LinearOrder (𝔼 m))
           obtain ⟨q, hq, rfl⟩ := List.mem_map.mp hr
           have hq2 : q.2 = some z := by simpa using (List.mem_filter.mp hq).2
           exact div_nonneg (hw'_pos q (List.mem_filter.mp hq).1).le ((hC_mem q (hC'_sub q (List.mem_filter.mp hq).1)).2.2 z hq2).2.le
-        dsimp [d]; rw [if_pos hzτ]; linarith
+        dsimp [d]; rw [ite_eq_left hzτ]; linarith
       · apply Finset.mem_union_left
         obtain ⟨p, hp, rfl⟩ := List.mem_map.mp (List.mem_toFinset.mp hzC)
         exact List.mem_toFinset.mpr (List.mem_map.mpr ⟨p, List.mem_filter.mpr ⟨hp, decide_eq_true hzw⟩, rfl⟩)
@@ -2328,7 +2328,7 @@ private lemma negCutFace_canonical_same {m : ℕ} (ord : LinearOrder (𝔼 m))
     (hx₁₂ : x ∈ convexHull ℝ ((σ₁ ∩ σ₂ : Finset (𝔼 m)) : Set (𝔼 m))) :
     x ∈ convexHull ℝ ((s₁ ∩ s₂ : Finset (𝔼 m)) : Set (𝔼 m)) := by
   classical
-  letI := ord
+  let := ord
   rw [Finset.convexHull_eq] at hx₁₂
   obtain ⟨c₀, hc₀0, hc₀sum, hc₀x⟩ := hx₁₂
   rw [Finset.centerMass_eq_of_sum_1 _ _ hc₀sum] at hc₀x
@@ -2421,7 +2421,7 @@ private lemma negCutFace_canonical_opp {m : ℕ} (ord : LinearOrder (𝔼 m))
     (hx₁₂ : x ∈ convexHull ℝ ((σ₁ ∩ σ₂ : Finset (𝔼 m)) : Set (𝔼 m))) :
     x ∈ convexHull ℝ ((s₁ ∩ s₂ : Finset (𝔼 m)) : Set (𝔼 m)) := by
   classical
-  letI := ord
+  let := ord
   have hle1 : h x ≤ 0 := isNegCutFace_sign ord h hs₁ x hx₁
   have hle2 : (-h) x ≤ 0 := isNegCutFace_sign ord (-h) hs₂ x hx₂
   have hx0 : h x = 0 := le_antisymm hle1 (neg_nonpos.mp (by simpa using hle2))
@@ -2620,7 +2620,7 @@ private lemma negCutFace_canonical_opp {m : ℕ} (ord : LinearOrder (𝔼 m))
     have hm := hmem₁ p hp
     refine ⟨hm.1, ?_, hm.2.2⟩
     have h2 := hm.2.1
-    rw [if_neg hl₂_cond] at h2
+    rw [ite_eq_right hl₂_cond] at h2
     exact h2
   have hsnd₁' : ∀ y ∈ l₂, ((C₁.filter (fun p ↦ p.2 == y)).map w₁).sum = b y := fun y hy ↦ by
     have hy' : y ∈ (if B < A then none :: l₂ else l₂) := by simpa [hl₂_cond] using hy

@@ -131,6 +131,7 @@ def point (J : MarkedJoin p q U) : E := barycenter J.weight J.source
 
 def image (J : MarkedJoin p q U) : F := barycenter J.weight J.target
 
+omit [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in
 theorem internal_exact (J : MarkedJoin p q U) :
     ∀ i j, 0 < J.weight i → 0 < J.weight j →
       ‖J.source i-J.source j‖ = ‖J.target i-J.target j‖ := by
@@ -141,6 +142,7 @@ theorem internal_exact (J : MarkedJoin p q U) :
   · simpa [source, target, norm_sub_rev] using (J.contact _ hi).symm
   · exact J.rigid _ _ hi hj
 
+omit [InnerProductSpace ℝ E] [InnerProductSpace ℝ F] in
 theorem cross_short (J K : MarkedJoin p q U)
     (hmarks : ∀ i j, ‖q i-q j‖ ≤ ‖p i-p j‖)
     (hext : ‖U J.y-U K.y‖ ≤ ‖J.y-K.y‖) :
@@ -155,7 +157,7 @@ theorem cross_short (J K : MarkedJoin p q U)
 /-- The simultaneous join inequality (26) for actual marked configurations. -/
 theorem exterior_defect (J K : MarkedJoin p q U)
     (hmarks : ∀ i j, ‖q i-q j‖ ≤ ‖p i-p j‖)
-    (c : ℝ) (hc₀ : 0 ≤ c) (hc₁ : c ≤ 1)
+    (c : ℝ) (_hc₀ : 0 ≤ c) (hc₁ : c ≤ 1)
     (hc : ‖U J.y-U K.y‖ ≤ c*‖J.y-K.y‖) :
     J.weight none*K.weight none*(1-c^2)*‖J.y-K.y‖^2 ≤
       ‖J.point-K.point‖^2-‖J.image-K.image‖^2 := by
@@ -198,6 +200,7 @@ theorem exterior_unique (J K : MarkedJoin p q U)
   have hprod := mul_pos (mul_pos (mul_pos hJ hK) hcoef) (sq_pos_of_pos hpos)
   nlinarith [sq_nonneg ‖J.image-K.image‖]
 
+omit [InnerProductSpace ℝ F] in
 /-- The exterior weight is unique when every participating mark lies in a
 common hyperplane. No affine independence of the marks is required. -/
 theorem weight_unique (J K : MarkedJoin p q U)
@@ -238,8 +241,8 @@ theorem image_at_boundary (J : MarkedJoin p q U) (hzero : J.weight none = 0)
 /-- The joined graph on its represented domain is single valued and short.
 This constructs the map, rather than postulating an extension. Surjectivity
 onto the desired simplex remains a separate geometric problem. -/
-noncomputable def joinedMap (hmarks : ∀ i j, ‖q i-q j‖ ≤ ‖p i-p j‖)
-    (hU : LipschitzWith 1 U) :
+noncomputable def joinedMap (_hmarks : ∀ i j, ‖q i-q j‖ ≤ ‖p i-p j‖)
+    (_hU : LipschitzWith 1 U) :
     {x : E // ∃ J : MarkedJoin p q U, J.point = x} → F :=
   fun x => (Classical.choose x.property).image
 

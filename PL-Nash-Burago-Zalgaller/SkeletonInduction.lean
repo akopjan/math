@@ -1,4 +1,4 @@
-import Mathlib
+import MathlibImports
 
 noncomputable section
 
@@ -14,7 +14,7 @@ open scoped BigOperators
 for `a, b ≥ 0` and `0 ≤ γ₁ < 1 / 20`,
 `√(a² / 4 + b²) - γ₁ (a + b) ≥ (1 / √5 - γ₁) (a + b) ≥ (1 / 4) (a + b)`. -/
 theorem independent_height_separation (a b γ₁ : ℝ)
-    (ha : 0 ≤ a) (hb : 0 ≤ b) (hγ0 : 0 ≤ γ₁) (hγ1 : γ₁ < 1 / 20) :
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (_hγ0 : 0 ≤ γ₁) (hγ1 : γ₁ < 1 / 20) :
     Real.sqrt (a ^ 2 / 4 + b ^ 2) - γ₁ * (a + b) ≥ (1 / Real.sqrt 5 - γ₁) * (a + b) ∧
     (1 / Real.sqrt 5 - γ₁) * (a + b) ≥ (1 / 4) * (a + b) := by
   have hcs : a + b ≤ Real.sqrt 5 * Real.sqrt (a ^ 2 / 4 + b ^ 2) := by
@@ -51,7 +51,7 @@ def markBoundSeq (stepBound : ℕ → ℕ) : ℕ → ℕ
 
 theorem markBoundSeq_mono (stepBound : ℕ → ℕ) :
     Monotone (markBoundSeq stepBound) :=
-  monotone_nat_of_le_succ fun k ↦ Nat.le_add_right _ _
+  monotone_nat_of_le_succ fun _k ↦ Nat.le_add_right _ _
 
 /-- Geometric error budget for the skeleton induction (§13):
 for any `ε > 0` and any finite number of steps `k`, the sum of step budgets
@@ -68,7 +68,7 @@ theorem geometric_error_budget (ε : ℝ) (hε : 0 < ε) (k : ℕ) :
       ε * ∑ j ∈ Finset.range k, ((1 / 2 : ℝ) ^ (j + 1)) := by
     rw [Finset.mul_sum]
     refine Finset.sum_congr rfl fun j _ ↦ ?_
-    simp [div_eq_mul_inv, one_div]
+    simp [div_eq_mul_inv]
   rw [heq, hsum]
   have hpos : (0 : ℝ) < (1 / 2 : ℝ) ^ k := by positivity
   nlinarith

@@ -1,4 +1,4 @@
-import Mathlib
+import MathlibImports
 import Preparation
 import SecantGeometry
 
@@ -15,7 +15,7 @@ open scoped BigOperators
 /-- The explicit numerical margin from §6: for `0 ≤ η ≤ 1/4` and `0 ≤ ε ≤ 1/4`,
 `(1 - η²) / 2 - ε η - η² (1 + ε η) / (1 - η²) ≥ 161 / 480 > 1 / 3`. -/
 theorem secant_numerical_margin (η ε : ℝ)
-    (hη0 : 0 ≤ η) (hη1 : η ≤ 1 / 4) (hε0 : 0 ≤ ε) (hε1 : ε ≤ 1 / 4) :
+    (hη0 : 0 ≤ η) (hη1 : η ≤ 1 / 4) (_hε0 : 0 ≤ ε) (hε1 : ε ≤ 1 / 4) :
     (1 - η ^ 2) / 2 - ε * η - η ^ 2 * (1 + ε * η) / (1 - η ^ 2) ≥ 161 / 480 ∧
     (161 / 480 : ℝ) > 1 / 3 := by
   have hden : 0 < 1 - η ^ 2 := by nlinarith

@@ -17,7 +17,7 @@ noncomputable def metricAddition (M : E →L[ℝ] E) (S : Submodule ℝ E)
   (1-ξ)*‖Sᗮ.orthogonalProjectionOnto (M x)‖^2
 
 theorem metricAddition_bounds (M : E →L[ℝ] E) (S : Submodule ℝ E)
-    [S.HasOrthogonalProjection] (ξ : ℝ) (hξ : 0 ≤ ξ) (hξ' : ξ ≤ 1) (x : E) :
+    [S.HasOrthogonalProjection] (ξ : ℝ) (_hξ : 0 ≤ ξ) (hξ' : ξ ≤ 1) (x : E) :
     0 ≤ metricAddition M S ξ x ∧
       ξ*‖M x‖^2 ≤ ‖M x‖^2-metricAddition M S ξ x := by
   have h := Submodule.norm_sq_eq_add_norm_sq_projection (M x) S
@@ -38,7 +38,7 @@ theorem metricAddition_vanishes (M : E →L[ℝ] E) (S : Submodule ℝ E)
 controlled by the size of the projection onto the contact subspace. -/
 theorem metricAddition_residual (M : E →L[ℝ] E) (S : Submodule ℝ E)
     [S.HasOrthogonalProjection] (ξ c : ℝ) (hξ : 0 < ξ) (hξ' : ξ ≤ 1)
-    (hc : 0 ≤ c) (hM : Function.Injective M)
+    (_hc : 0 ≤ c) (hM : Function.Injective M)
     (hn : ∀ x, ‖M x‖ ≤ ‖x‖)
     (hp : ∀ x, ‖S.orthogonalProjectionOnto (M x)‖ ≤ c*‖x‖)
     (x : E) (hx : x ≠ 0) :

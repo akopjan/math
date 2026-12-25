@@ -12,6 +12,7 @@ variable {E F : Type*}
   [NormedAddCommGroup E] [InnerProductSpace ℝ E] [CompleteSpace E]
   [NormedAddCommGroup F] [InnerProductSpace ℝ F] [CompleteSpace F]
 
+omit [CompleteSpace E] [CompleteSpace F] in
 /-- Polarization of the metric-defect identity, used in the numerical
 separation argument in §6. -/
 theorem defect_polarization (D : E →L[ℝ] F) (H : E →L[ℝ] E)
