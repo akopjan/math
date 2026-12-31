@@ -119,7 +119,7 @@ For further mathematical details and file-by-file comparisons, see [`COMPARISON_
 ├── Solution.lean                   # Verified proof of theorem1
 ├── comparator.json                 # Palomar comparator configuration
 ├── formalization.yaml              # Palomar v0.4 metadata specification
-├── LICENSE                         # Apache License 2.0
+├── LICENSE                         # MIT License
 ├── lakefile.toml                   # Lake project configuration (Lean 4.35)
 ├── lean-toolchain                  # leanprover/lean4:v4.35.0
 ├── COMPARISON_WITH_PAPER.md        # Extended mathematical comparison with the paper
@@ -159,4 +159,4 @@ Co-authored-by: Aristotle (Harmonic) <aristotle-harmonic@harmonic.fun>
 
 ## License
 
-This project is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full license text.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full license text.

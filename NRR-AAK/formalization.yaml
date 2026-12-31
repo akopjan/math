@@ -7,7 +7,7 @@ project:
     convex figure in the plane can be partitioned into n convex pieces having equal area and equal perimeter for any n≥1.
   authors:
     - "Arseniy Akopyan"
-  license: "Apache-2.0"
+  license: "MIT"
   responsible_maintainers:
     - "Arseniy Akopyan"
 

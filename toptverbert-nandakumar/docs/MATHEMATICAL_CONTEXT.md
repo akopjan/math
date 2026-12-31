@@ -130,7 +130,7 @@ Arseniy Akopyan is the sole human author of both the mathematical manuscript
 ([`paper/manuscript.tex`](../paper/manuscript.tex)) and the complete Lean 4
 formalization (both the earlier baseline development and the subsequent
 $d > 17$ completion), as well as the responsible human maintainer of this
-repository under the `Apache-2.0` license ([`LICENSE`](../LICENSE)).
+repository under the `MIT` license ([`LICENSE`](../LICENSE)).
 
 - **Manuscript vs. strengthened Lean theorem**: In [`paper/manuscript.tex`](../paper/manuscript.tex),
   Theorem A states the almost-six embedding $\Delta^{35} \to \mathbb{R}^6$,

@@ -16,7 +16,7 @@ project:
     70 vertices. All vertices can be chosen to have rational coordinates.
   authors: ["Arseniy Akopyan"]
   responsible_maintainers: ["Arseniy Akopyan"]
-  license: "Apache-2.0"
+  license: "MIT"
 
 classification:
   arxiv: ["math.MG", "cs.CG"]

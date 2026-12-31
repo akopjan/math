@@ -51,7 +51,7 @@ All proofs are machine-checked in **Lean 4.35.0-rc2** with **Mathlib**, with **z
   * `BallPlankFinal.lean`: Geometric reductions to crosspolytopes and the main theorems.
 * **`lakefile.toml`**: Lake build configuration pinned to Lean 4.35.0-rc2 and Mathlib.
 * **`lean-toolchain`**: Pinned to `leanprover/lean4:v4.35.0-rc2`.
-* **`LICENSE`**: Apache-2.0 license.
+* **`LICENSE`**: MIT license.
 
 ---
 

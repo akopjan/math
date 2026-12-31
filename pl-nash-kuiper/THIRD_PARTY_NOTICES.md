@@ -3,7 +3,7 @@
 The Lean 4 formalization in this repository—including `Challenge.lean`,
 `Solution.lean`, `BrehmApprox/`, `PLGeometry/`, and `Compatibility/`—was
 developed by Arseniy Akopyan (with the assistance of ChatGPT and Gemini) and is
-licensed under the Apache License 2.0 (see [`LICENSE`](LICENSE)).
+licensed under the MIT License (see [`LICENSE`](LICENSE)).
 
 The project uses Lean and Mathlib at the exact revisions recorded in
 `lean-toolchain` and `lake-manifest.json`. Their original notices and licences

@@ -969,7 +969,7 @@ Root submission metadata in `formalization.yaml` records the confirmed human
 author and responsible maintainer (Arseniy Akopyan, who authored the
 manuscript `paper/manuscript.tex` and directed both the initial Lean
 formalization with Aristotle and Gemini and the $d > 17$ completion with
-GPT-6 Astra Pro), the `Apache-2.0` project license, the distinction between
+GPT-6 Astra Pro), the `MIT` project license, the distinction between
 the manuscript's $d \ge 24$ Theorem B and the strengthened $d > 17$ theorem,
 and the relationship to the earlier Lean baseline in `Solution.lean`.
 

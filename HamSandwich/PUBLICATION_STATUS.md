@@ -12,7 +12,7 @@ The repository contains a Lean-checked formal proof of:
 - The measure-theoretic Ham-Sandwich theorem under a hyperplane-null assumption.
 - The discrete point-set Ham-Sandwich bisection theorem.
 
-The project compiles cleanly from a clean state and passes all automated checks. It has been refactored under the library name `HamSandwich`, has had all `.DS_Store` files removed, includes an Apache 2.0 LICENSE, and features a complete GitHub Actions CI configuration.
+The project compiles cleanly from a clean state and passes all automated checks. It has been refactored under the library name `HamSandwich`, has had all `.DS_Store` files removed, includes an MIT LICENSE, and features a complete GitHub Actions CI configuration.
 
 ---
 
@@ -51,4 +51,4 @@ lake env lean test/HamSandwichAxiomCheck.lean
   The files in `test/` print axiom dependencies for manual/publication audit. The expected output should list only `[propext, Classical.choice, Quot.sound]`.
 * **Definitional Integrity**: Custom definitions (e.g. `Sphere`, `IsOddMap`, `degreeOfIso`, `posHalf`) have been printed and verified to represent mathematically honest structures. The nonexistent `negHalf` check was corrected to check the valid negative-halfspace API lemma `posHalf_neg`.
 * **CI Integration**: The repository is equipped with a GitHub Actions workflow `.github/workflows/lean.yml` that performs all verification steps automatically on push/pull requests.
-* **Licensing**: Configured under the Apache License 2.0.
+* **Licensing**: Configured under the MIT License.

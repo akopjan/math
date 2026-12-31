@@ -11,7 +11,7 @@ project:
     congruence.
   authors:
     - "Arseniy Akopyan"
-  license: "Apache-2.0"
+  license: "MIT"
   responsible_maintainers:
     - "Arseniy Akopyan"
 

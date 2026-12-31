@@ -110,4 +110,4 @@ All Lean components compile with `set_option warningAsError true` and are verifi
 
 ## License
 
-This project is licensed under the Apache License, Version 2.0. See the `LICENSE` file for details.
+This project is licensed under the MIT License; see the `LICENSE` file for details. Four Mathlib backport modules under `HamSandwich/SphereOddDegree/AlgebraicTopology/Backports/` retain their upstream Apache License 2.0 (see `LICENSES/Apache-2.0.txt`).

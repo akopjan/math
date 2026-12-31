@@ -87,7 +87,7 @@ lake build
 
 - Lean: `leanprover/lean4:v4.34.0-rc2`
 - Mathlib: `141f6b6455959bfeb0b2a6b04118031191d62683`
-- License: Apache-2.0
+- License: MIT
 
 ## Source relationship
 

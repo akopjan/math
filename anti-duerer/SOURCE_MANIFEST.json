@@ -1530,8 +1530,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 11357,
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      "bytes": 1072,
+      "sha256": "0bf09d317ba225c5b9707e29d09a000bb1959af66e30147de7be7b68c12810df"
     },
     {
       "path": "PROOF.md",
@@ -1610,8 +1610,8 @@
     },
     {
       "path": "formalization.yaml",
-      "bytes": 13946,
-      "sha256": "df3de6f383eb5e5942423a5187e9903052fde659d945cb2d6b699fdbc25edcf5"
+      "bytes": 13939,
+      "sha256": "a9c03801cd99e624c55e72eff27e6131ec985a273d3518a99cc7942a2fe629aa"
     },
     {
       "path": "lake-manifest.json",

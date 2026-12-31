@@ -14,7 +14,7 @@ project:
     of a homothet K/(n+1) from n hyperplanes).
   authors:
     - "Arseniy Akopyan"
-  license: "Apache-2.0"
+  license: "MIT"
   responsible_maintainers:
     - "Arseniy Akopyan"
 

@@ -9,7 +9,7 @@ abstract: >-
   Lean formalization of a convex-body strengthening/variant of Pablo Soberón's
   2026 four-hyperplane mass-partition counterexample in R^4. The obstructed mass
   is uniform Lebesgue volume on a convex body with nonempty interior.
-license: Apache-2.0
+license: MIT
 references:
   - type: article
     title: "Four hyperplanes do not always equipartition a mass in R^4"

@@ -51,5 +51,5 @@ The CI workflow runs these checks and validates `formalization.yaml` via
 Keep public documentation and comments in English. Maintain the actual scope,
 sources, automation provenance, axiom list, and review status in
 `formalization.yaml`. The repository is authored and maintained by Arseniy
-Akopyan and distributed under the Apache License 2.0 (`LICENSE`); third-party
+Akopyan and distributed under the MIT License (`LICENSE`); third-party
 notices are recorded in `THIRD_PARTY_NOTICES.md`.
