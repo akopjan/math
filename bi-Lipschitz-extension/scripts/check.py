@@ -30,7 +30,7 @@ assert config == {"challenge_module":"Challenge", "solution_module":"Solution",
     "permitted_axioms":["propext","Quot.sound","Classical.choice"]}
 assert len(read("Challenge.lean").splitlines()) <= 1000
 assert (root/"Challenge.lean").stat().st_size <= 100 * 1024
-assert digest(root / "LICENSE") == "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+assert digest(root / "LICENSE") == "0bf09d317ba225c5b9707e29d09a000bb1959af66e30147de7be7b68c12810df"
 for f in [*root.glob("*.lean"), *(root/"BiLipschitzExtension").rglob("*.lean")]:
     s = f.read_text(encoding="utf-8")
     assert not f.is_symlink() and s.startswith("module\n") and len(s.splitlines()) <= 10000, f

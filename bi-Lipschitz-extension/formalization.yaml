@@ -10,7 +10,7 @@ project:
     supplies the frozen Lean statement, a complete Lean proof, and an English manuscript.
   authors: ["Arseniy Akopyan"]
   responsible_maintainers: ["Arseniy Akopyan"]
-  license: "Apache-2.0"
+  license: "MIT"
 classification:
   arxiv: ["math.MG"]
   msc2020: ["30L05", "51F30"]

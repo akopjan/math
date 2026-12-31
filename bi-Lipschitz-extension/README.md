@@ -58,4 +58,4 @@ The repository layout follows the [Palomar policy](https://github.com/PalomarReg
 
 ## License
 
-This project is licensed under the **Apache License 2.0** (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The five vendored cubical Sperner and Brouwer fixed-point files under `BiLipschitzExtension/Topology/Sperner/` are ported from [harfe/fixed-point-theorems-lean4](https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c) and remain under the **MIT License** with their original copyright and license headers preserved in each file.
+This project is licensed under the **MIT License** (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The five vendored cubical Sperner and Brouwer fixed-point files under `BiLipschitzExtension/Topology/Sperner/` are ported from [harfe/fixed-point-theorems-lean4](https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c) are likewise under the **MIT License**, with their original copyright and license headers preserved in each file.
