@@ -6,8 +6,7 @@ project:
     The target states that in each Euclidean dimension n at least two, any
     H-bi-Lipschitz map from an r-separated, R-dense subset into the same
     Euclidean space extends to a bi-Lipschitz homeomorphism onto that space.
-    One bound works for fixed n, H and an upper bound for R/r. This repository
-    supplies the frozen Lean statement, a complete Lean proof, and an English manuscript.
+    One bound works for fixed n, H and an upper bound for R/r.
   authors: ["Arseniy Akopyan"]
   responsible_maintainers: ["Arseniy Akopyan"]
   license: "MIT"

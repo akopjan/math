@@ -1,12 +1,12 @@
 # Bi-Lipschitz extension from Delone sets
 
+Every bi-Lipschitz map from a Delone set can be extended to the whole space.
+
 **Arseniy Akopyan · v0.3.0 · Lean 4 formalization**
 
-[Statement](Challenge.lean) · [Proof PDF](docs/bi-Lipschitz-extension-manuscript-v0.1.0.pdf) · [Manuscript source](docs/Manuscript.md) · [Lean implementation plan](docs/Implementation.md) · [Phase-two proof and build record](docs/Phase2.md) · [Phase-one build record](docs/Build.md)
+[Statement](Challenge.lean) · [Solution](Solution.lean) · [Proof PDF](docs/bi-Lipschitz-extension-manuscript-v0.1.0.pdf) · [Manuscript source](docs/Manuscript.md) · [Lean implementation plan](docs/Implementation.md) · [Phase-two proof and build record](docs/Phase2.md) · [Phase-one build record](docs/Build.md)
 
-The English manuscript and the complete Lean proof are included. [Solution.lean](Solution.lean) proves exactly the statement in [Challenge.lean](Challenge.lean).
-
-## The result
+## Theorem
 
 Fix a dimension $n\ge2$, a distortion bound $H\ge1$ and $D>0$. A single constant $C(n,H,D)$ works for every $r$-separated, $R$-dense subset $S$ of Euclidean $n$-space with $R/r\le D$. Every $H$-bi-Lipschitz map from $S$ to that space admits a $C$-bi-Lipschitz homeomorphism of the entire space onto itself that agrees with the map on $S$.
 
@@ -58,4 +58,4 @@ The repository layout follows the [Palomar policy](https://github.com/PalomarReg
 
 ## License
 
-This project is licensed under the **MIT License** (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The five vendored cubical Sperner and Brouwer fixed-point files under `BiLipschitzExtension/Topology/Sperner/` are ported from [harfe/fixed-point-theorems-lean4](https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c) are likewise under the **MIT License**, with their original copyright and license headers preserved in each file.
+This project is licensed under the **MIT License** (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The five vendored cubical Sperner and Brouwer fixed-point files under `BiLipschitzExtension/Topology/Sperner/` are ported from [harfe/fixed-point-theorems-lean4](https://github.com/harfe/fixed-point-theorems-lean4/tree/93a3eed3364281a9dbf9652bb52356a8db65057c) and are likewise under the **MIT License**, with their original copyright and license headers preserved in each file.
