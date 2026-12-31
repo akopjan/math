@@ -1,0 +1,17 @@
+bi-Lipschitz-extension (Bi-Lipschitz extension from Delone sets)
+Copyright 2026 Arseniy Akopyan
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components retain their original copyright and license notices:
+
+* BiLipschitzExtension/Topology/Sperner/apply_cubical_sperner.lean
+* BiLipschitzExtension/Topology/Sperner/brouwer.lean
+* BiLipschitzExtension/Topology/Sperner/convex_homeos.lean
+* BiLipschitzExtension/Topology/Sperner/cubical_sperner.lean
+* BiLipschitzExtension/Topology/Sperner/cubical_sperner_prep.lean
+
+Ported from https://github.com/harfe/fixed-point-theorems-lean4
+Revision: 93a3eed3364281a9dbf9652bb52356a8db65057c
+Copyright (c) 2026 harfe
+License: MIT License (full notice included in each file above)

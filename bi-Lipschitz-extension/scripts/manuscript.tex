@@ -1,0 +1,26 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools}
+\usepackage[margin=25mm,top=25mm,bottom=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,xcolor,fancyhdr,needspace,titlesec}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Extending a bi-Lipschitz map from a Euclidean Delone set},pdfauthor={Arseniy Akopyan}}
+\definecolor{ink}{HTML}{163B4B}
+\definecolor{teal}{HTML}{08766D}
+\titleformat{\section}{\needspace{7\baselineskip}\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\needspace{6\baselineskip}\large\bfseries\color{teal}}{}{0pt}{}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\footnotesize\sffamily\color{ink} ARSENIY AKOPYAN}\fancyhead[R]{\footnotesize\sffamily\color{ink} BI-LIPSCHITZ EXTENSION}
+\fancyfoot[L]{\footnotesize\sffamily\color{teal} INFORMAL PROOF\quad / \quad v0.1.0}\fancyfoot[R]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt}\setlength{\emergencystretch}{2em}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}}
+\newcommand{\passthrough}[1]{#1}
+\let\oldsection\section
+\begin{document}
+\thispagestyle{plain}
+{\sffamily\bfseries\color{teal} METRIC GEOMETRY\quad / \quad INFORMAL PROOF\par}
+\vspace{4pt}
+{\LARGE\bfseries\color{ink} Extending a bi-Lipschitz map from a\\[3pt] Euclidean Delone set\par}
+{\large Arseniy Akopyan\enspace $\cdot$ \enspace v0.1.0\par}
+\medskip
+\input{body.tex}
+\end{document}

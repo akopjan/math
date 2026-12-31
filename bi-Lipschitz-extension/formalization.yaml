@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+project:
+  name: "Bi-Lipschitz extension from Delone sets"
+  description: >-
+    The target states that in each Euclidean dimension n at least two, any
+    H-bi-Lipschitz map from an r-separated, R-dense subset into the same
+    Euclidean space extends to a bi-Lipschitz homeomorphism onto that space.
+    One bound works for fixed n, H and an upper bound for R/r. This repository
+    supplies the frozen Lean statement, a complete Lean proof, and an English manuscript.
+  authors: ["Arseniy Akopyan"]
+  responsible_maintainers: ["Arseniy Akopyan"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["30L05", "51F30"]
+sources:
+  - title: "Compactness and bi-Lipschitz stability of Alexandrov spaces"
+    authors: ["Nina Lebedeva"]
+    type: "preprint"
+    id: "arXiv:2612.29362v1"
+    location: "https://arxiv.org/html/2612.29362v1#S14"
+    relationship: "independently-proves"
+    note: >-
+      The target is the uniform-existence consequence of Theorem 14.1.
+      The manuscript follows the reduction in Section 14, supplies an elementary
+      local construction, and does not claim the polynomial rate. The formalization proves this target using the manuscript's local construction.
+  - title: "PIGTIKAL (puzzles in geometry that I know and love)"
+    authors: ["Anton Petrunin"]
+    type: "book"
+    location: "https://amathr.org/wp-content/uploads/2025/01/Petrunin_AMRResMonograghs2Ed2Pr.pdf#page=96"
+    relationship: "background"
+    note: "Chapter 5, p. 94, on local models of Euclidean quasi-isometries."
+  - title: "Planar bilipschitz extension from separated nets"
+    authors: ["Michael Dymond", "Vojtěch Kaluža"]
+    type: "article"
+    id: "doi:10.1112/jlms.70540"
+    location: "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.70540"
+    relationship: "background"
+  - title: "Extending Bilipschitz Mappings between Separated Nets"
+    authors: ["Michael Dymond", "Vojtěch Kaluža"]
+    type: "preprint"
+    id: "arXiv:2507.22007v3"
+    location: "https://arxiv.org/abs/2507.22007v3"
+    relationship: "background"
+  - title: "Lipschitz and quasiconformal approximation and extension"
+    authors: ["Pekka Tukia", "Jussi Väisälä"]
+    type: "article"
+    location: "https://www.acadsci.fi/mathematica/Vol06/vol06pp303-342.pdf"
+    relationship: "background"
+    note: "Section 3 motivates the change of scale in the product correction."
+status:
+  scope: >-
+    Complete Lean proof of BiLipschitzExtension.extension in Solution. The frozen Challenge
+    has the expected statement hole. The proof axiom audit uses only the
+    three standard axioms permitted by comparator.json. Comparator isolation
+    is blocked in the cloud environment. See docs/Phase2.md.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex (GPT-6)"]
+      framework: "ChatGPT"
+      tool_setup: "Mathematical drafting and self-audit, literature and source checks, Lean project preparation."
+      prompting_notes: "Give an elementary construction, preserve the uniform bound and prepare a first-phase Lean checkpoint."
+    - method: "agent"
+      models: ["OpenAI Codex (GPT-6.2 Sol)"]
+      framework: "ChatGPT"
+      tool_setup: "Kernel-checked Lean implementation. Scoped Sol tasks implemented the topology, dyadic windows, corrugations, cubical filling and lift, grid gluing and point matching. The canonical workspace was used for integration and proof verification."
+  spend_usd: "not tracked"
+  notes: >-
+    Arseniy Akopyan posed the problem and specified the scope and proof constraints.
+    The agents developed and audited the manuscript and implemented its quantitative proof in Lean.
+fidelity:
+  divergences: >-
+    No polynomial estimate or other result about Alexandrov spaces is claimed.
+    R/r is bounded above by D before quantifying over the data. The source map
+    has the subtype of the Delone set as domain.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Internal mathematical review and verification of the complete Lean proof. Independent human review is pending."
+alignment:
+  namespace: "BiLipschitzExtension"
+  statements:
+    - source: "Lebedeva, Theorem 14.1, uniform existence consequence"
+      lean: "BiLipschitzExtension.extension"
+      module: "Solution"
+      status: "proved"
+      note: "Both Delone hypotheses are explicit. The ambient map is a homeomorphism with both distortion inequalities."
+acknowledgements: "Lean, Mathlib, harfe for the MIT-licensed cubical Sperner proof, and the works cited in the README."
